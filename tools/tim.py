@@ -30,7 +30,9 @@ def decode(b, ci=0):
         cw = clut[2]
         n = 16 if bpp == 4 else 256
         raw = clut[4][ci * cw * 2:]
+        n = min(n, cw, len(raw) // 2)  # some 8-bpp TIMs carry a short CLUT (64 colours)
         pal = [rgb(struct.unpack_from('<H', raw, 2 * i)[0]) for i in range(n)]
+        pal += [(0, 0, 0, 255)] * (256 - n)
     for yy in range(h):
         row = pix[yy * w * 2:(yy + 1) * w * 2]
         for xx in range(W):

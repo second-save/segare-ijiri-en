@@ -43,7 +43,7 @@ def load(b):
     im = np.array(tim.decode(b).convert('RGB'))
     pal = None
     if clut and bpp < 16:
-        n = 16 if bpp == 4 else 256
+        n = min(16 if bpp == 4 else 256, clut[2], len(clut[4]) // 2)  # short CLUTs exist (64 colours)
         pal = np.array([tim.rgb(struct.unpack_from('<H', clut[4], 2 * i)[0])[:3] for i in range(n)])
     return im, pal, bpp
 
@@ -139,8 +139,8 @@ def fit(lines, area, size, jp_lines, font):
         s -= 1
 
 
-def draw_block(im, row):
-    """-> (new rgb, problems list)."""
+def erase_plan(im, row):
+    """Text pixels of one row, found on the original image -> (core, colour, outline, erase mask, problems)."""
     box = tuple(map(int, row['box'].split(',')))
     o = row['opts']
     hint = parse_color(row['color'])
@@ -160,7 +160,14 @@ def draw_block(im, row):
     t = bbox(core) or box
     clip = np.zeros_like(mask); clip[max(0, t[1] - 6):t[1] + t[3] + 6, max(0, t[0] - 6):t[0] + t[2] + 6] = True
     mask &= clip
-    out = inpaint(im, mask)
+    return core, col, outline, mask, probs
+
+
+def draw_block(out, row, plan):
+    """Draw one row's English onto the already erased image -> (new rgb, problems list)."""
+    box = tuple(map(int, row['box'].split(',')))
+    o = row['opts']
+    core, col, outline, _, probs = plan
     en = row['en']
     if en == '-' or not en:
         return out, probs
@@ -211,8 +218,12 @@ def nearest(px, pal):
 def redraw(b, rows):
     im, pal, bpp = load(b)
     probs = []
-    for r in rows:
-        im, p = draw_block(im, r)
+    # erase every row first (detected on the original), then draw: a row's erase never wipes another's English
+    plans = [erase_plan(im, r) for r in rows]
+    if plans:
+        im = inpaint(im, np.logical_or.reduce([p[3] for p in plans]))
+    for r, plan in zip(rows, plans):
+        im, p = draw_block(im, r, plan)
         probs += p
     if pal is not None:
         im = pal[nearest(im.reshape(-1, 3), pal)].reshape(im.shape).astype(np.uint8)

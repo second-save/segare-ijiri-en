@@ -14,7 +14,8 @@ brrr) unless it is a name. No honorifics. No abbreviations to save space.
 
 ## Read first
 1. `glossary.md` - use these names exactly (せがれ = Sonny, ママ = Mom).
-2. `tools/gfx.py` docstring - the row format and options.
+2. `tools/gfx.py` docstring - the row format and options. The shared terms other directories already use are
+   in the glossary section "Graphics terms" (Ride, Flyer, Diver, Digger, Gadget, Floater, Kudan, Dream Door...).
 3. The pilot: rows for `HS1A.BIN/*` in `text/gfx/MYHOME.tsv`. Copy their approach.
 
 ## Your files
@@ -38,6 +39,11 @@ brrr) unless it is a name. No honorifics. No abbreviations to save space.
    - Vertical Japanese, or a block too small for English: draw it elsewhere with `to=x,y,w,h` (an empty area of a
      plain or blurry background near it). Vertical text: the English goes horizontal.
    - Furigana (tiny reading above kanji): its own row with English `-` (erase only).
+   - Row order doesn't matter: every row's text is found on the original image and erased first, then all the
+     English is drawn, so overlapping boxes never wipe each other's English.
+   - Vertical, outlined or shadowed text often leaves a faint ghost: give `pad=5` or `pad=6`.
+   - Several colours in one line: one row per colour. A `to=` box for vertical text that's narrow makes tiny
+     text: break the English one word per line or pick a wider empty area.
    - Several speakers in one image: one row per balloon/block.
    - Sound effects drawn as big art letters: translate them too when they're plain coloured letters; when they're
      painted art (gradient, 3D), translate only if the generator handles it well, else leave and list in report.

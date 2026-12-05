@@ -9,3 +9,25 @@
 | ことばのかけら | Word Scrap | collectible word fragments |
 | テキストミックス | Text Mix | extras menu |
 | ママ | Mom | the giraffe mother |
+
+## Graphics terms (from the panel redraws)
+
+| Japanese | English | Note |
+|---|---|---|
+| とびモノ | Flyer | |
+| もぐりモノ | Diver | |
+| ほりモノ | Digger | |
+| べんりモノ | Gadget | |
+| うきモノ | Floater | |
+| ゆめのふすま | Dream Door | ふすま alone = Door |
+| ワープマップ | Warp Map | |
+| くだん | Kudan | half-man half-cow |
+| ことはじめ | Kotohajime | pyramid-head, a name |
+| まいまい | Maimai | the snail |
+| うきわ(ちゃん) | Ukiwa | float creature |
+| うんこクリエイター | Poop Creator | うんクリ = Poo-Cre |
+| やじるし | Arrow | |
+| さくぶん | essay | |
+| むすめさん | the girl | |
+| アタリ / ハズレ | WIN!! / MISS!! | |
+| はくばのおうじさま | Prince on a White Horse | T03 title pun |
