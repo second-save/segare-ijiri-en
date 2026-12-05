@@ -13,7 +13,9 @@ Spec: text/gfx/<DIR>.tsv, one row per text block, blocks of one image applied in
 
 gfx.py grid TIM OUT.png                    2x view with a 20 px coordinate grid (for writing boxes)
 gfx.py preview DIR [IMAGE..] --out O.png   original | redrawn pairs for the rows of text/gfx/DIR.tsv
-gfx.py check DIR                           every row parses, every box finds text, every English fits
+gfx.py check DIR                           every row parses, every box finds text, every English fits,
+                                           every image has rows or a 'none' line (IMAGE<TAB>none)
+gfx.py todo DIR                            images with no rows and no 'none' line yet
 Images keep their palette: new pixels map to the nearest existing CLUT colour.
 """
 import os, struct, sys
@@ -126,13 +128,14 @@ def detect_outline(im, core, col):
 
 def fit(lines, area, size, jp_lines, font):
     x, y, w, h = area
-    cap = size or max(MIN_SIZE, int(h / max(jp_lines, 1) * 1.15))
+    n = max(jp_lines, 1)
+    cap = size or max(MIN_SIZE, int(h / n * (1.2 if n == 1 else 1.1)))  # em size of the Japanese glyphs
     s = cap
     while True:
         f = ImageFont.truetype(font, s)
         lh = int(s * 0.95)
         if (max(f.getlength(l) for l in lines) <= w + 2 and lh * len(lines) <= h + s * 0.3) or s <= MIN_SIZE:
-            return f, s, lh
+            return f, s, lh, cap
         s -= 1
 
 
@@ -163,10 +166,16 @@ def draw_block(im, row):
         return out, probs
     lines = en.split('{n}')
     tight = bbox(core) or box
-    area = tuple(map(int, o['to'].split(','))) if 'to' in o else tight
-    font, s, lh = fit(lines, area, int(o.get('size', 0)), len(row['jp'].split('{n}')), FONTS[o.get('font', '')])
+    if 'to' in o:
+        area = tuple(map(int, o['to'].split(',')))
+    else:  # the text's own lines vertically; the wider of text and box horizontally
+        x0, x1 = min(tight[0], box[0]), max(tight[0] + tight[2], box[0] + box[2])
+        area = (x0, tight[1], x1 - x0, tight[3])
+    font, s, lh, cap = fit(lines, area, int(o.get('size', 0)), len(row['jp'].split('{n}')), FONTS[o.get('font', '')])
     if s <= MIN_SIZE and max(font.getlength(l) for l in lines) > area[2] + 2:
         probs.append(f'English too wide at {MIN_SIZE}px')
+    elif s < cap * 0.75:
+        probs.append(f'shrunk to {s}px (original ~{cap}px): shorten or give to=')
     x, y, w, h = area
     th = lh * len(lines)
     va = o.get('valign', 'c')
@@ -241,6 +250,9 @@ def load_spec(d):
             continue
         c = line.rstrip('\n').split('\t')
         c += [''] * (6 - len(c))
+        if c[1] == 'none':  # checked: no Japanese text in this image
+            out.setdefault(c[0], [])
+            continue
         opts = {}
         for t in c[5].split():
             k, _, v = t.partition('=')
@@ -297,6 +309,21 @@ def preview(d, images, out):
     return report
 
 
+def todo(d):
+    """Images of directory d that the spec doesn't mention yet."""
+    spec = load_spec(d)
+    root = os.path.join(ROOT, 'work', 'unpacked', d)
+    out = []
+    for p in sorted(os.listdir(root)):
+        if not os.path.isdir(os.path.join(root, p)):
+            continue
+        for f in sorted(os.listdir(os.path.join(root, p))):
+            image = f'{p}/{f[:-4]}'
+            if image not in spec and open(os.path.join(root, p, f), 'rb').read(4) == b'\x10\0\0\0':
+                out.append(image)
+    return out
+
+
 def check(d):
     spec = load_spec(d)
     bad = []
@@ -327,7 +354,9 @@ if __name__ == '__main__':
         rest = [x for x in a[2:] if x not in ('--out', out)]
         for line in preview(a[1], rest, out):
             print(line)
+    elif a[0] == 'todo':
+        print('\n'.join(todo(a[1])) or 'none')
     elif a[0] == 'check':
-        bad = check(a[1])
+        bad = check(a[1]) + [f'{i}: no row and no "none" line' for i in todo(a[1])]
         print('\n'.join(bad) or 'ok')
         sys.exit(1 if bad else 0)
