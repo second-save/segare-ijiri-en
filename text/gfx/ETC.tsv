@@ -215,3 +215,6 @@ TVCM.BIN/015	43,15,24,44	8C1818	迎春	Happy{n}New Year	to=4,6,60,30
 TVCM.BIN/016	60,2,32,74	black	脱力系{n}ＣＧの老舗	Slacker CG{n}for ages	to=2,4,64,36
 TVCM.BIN/017	12,8,22,66	black	秋元きつね	Akimoto{n}Kitsune	to=2,55,66,24
 TVCM.BIN/017	72,2,34,76	black	今年もよろしく{n}お願い致します	Best wishes{n}again this year	to=4,1,100,20 align=c outline=none
+DEMAETIM.BIN/000	0,4,64,17	green	ヒヤシチュウカ	Cold Noodles	size=10
+DEMAETIM.BIN/001	24,30,30,12	yellow	ソバ	SOBA	size=8
+DEMAETIM.BIN/002	8,35,36,13	white	スシ	SUSHI	size=9
