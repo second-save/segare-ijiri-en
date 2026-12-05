@@ -482,6 +482,11 @@ def main():
     pool = patch_code(exe)
     errors = patch_strings(exe, load_strings(os.path.join(ROOT, 'text', 'exe.tsv')), pool, marker)
     print(f'free: cave {pool[1] - pool[0]} bytes, slot gaps {pool[2]} bytes')
+    if not marker:
+        import script_codec
+        serr, sstats = script_codec.apply(exe, encode_en)
+        print(f"script: {sstats['translated']} strings, {sstats['tails']} overflow tails, {sstats['free']} bytes free")
+        errors += serr
     if errors:
         print('\n'.join(errors)); sys.exit(1)
     font = patch_font({'SGRTIMAZ.BIN': disc.read_file('SGRTIMAZ.BIN')})

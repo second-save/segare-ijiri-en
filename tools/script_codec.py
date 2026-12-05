@@ -11,7 +11,7 @@ import extract_script as xs
 
 BASE, TABLE, FILE0 = xs.BASE, xs.TABLE, xs.FILE0
 DECODER, DECODER_END = 0x80025FD4, 0x8002608C
-NCODES = 0xF6 - 2   # 244 codes, 0x02..0xF5
+NCODES = 0xFF - 2   # 253 codes, 0x02..0xFE
 JUMP = 0xFF
 MAXLEN = 8
 
@@ -68,33 +68,34 @@ jump:
 """
 
 
-def build_dict(corpus, n=NCODES):
-    """Greedy (lazy) choice of n byte strings that save the most; corpus = list of bytes."""
-    SEP = b'\x00'
-    text = SEP.join(corpus)
-    cand = {}
-    for s in corpus:
-        for i in range(len(s)):
-            for L in range(1, MAXLEN + 1):
-                if i + L <= len(s):
-                    cand[s[i:i + L]] = 0
-    def gain(c, t):
-        k = t.count(c)
-        return k * (len(c) - 1 if len(c) > 1 else 1) - (len(c) + 2)  # minus its own storage
-    heap = [(-gain(c, text), c) for c in cand]
-    heapq.heapify(heap)
-    chosen = []
-    while heap and len(chosen) < n:
-        g, c = heapq.heappop(heap)
-        ng = gain(c, text)
-        if heap and -ng > heap[0][0]:  # stale: push back with the fresh score
-            heapq.heappush(heap, (-ng, c)); continue
-        if ng <= 0:
+def build_dict(corpus, n=NCODES, singles=60):
+    """The commonest single bytes plus BPE merges (pairs of tokens, up to MAXLEN bytes), most used first."""
+    import collections
+    uniq = list(dict.fromkeys(corpus))
+    seqs = [[bytes([b]) for b in c] for c in uniq]
+    for _ in range(4 * n):
+        cnt = collections.Counter()
+        for q in seqs:
+            for x, y in zip(q, q[1:]):
+                if len(x) + len(y) <= MAXLEN:
+                    cnt[(x, y)] += 1
+        if not cnt:
             break
-        chosen.append(c)
-        if len(c) > 1:
-            text = text.replace(c, SEP)
-    return chosen
+        (x, y), c = cnt.most_common(1)[0]
+        if c < 2:
+            break
+        m = x + y
+        for q in seqs:
+            i = 0
+            while i < len(q) - 1:
+                if q[i] == x and q[i + 1] == y:
+                    q[i:i + 2] = [m]
+                i += 1
+    use = collections.Counter(t for q in seqs for t in q)
+    one = collections.Counter(b for c in uniq for b in c)
+    words = [bytes([b]) for b, _ in one.most_common(singles)]
+    words += [t for t, _ in use.most_common() if len(t) > 1][:n - len(words)]
+    return words
 
 
 def encode(out, d):
@@ -160,7 +161,10 @@ def layout(exe, rows, outputs):
     """rows: extract_script rows; outputs: {addr: (kind, bytes)} target output per string ('raw'/'ascii'/'bin'
     = literal bytes kept as is). Writes text, dictionary and table into exe. Returns (report lines, stats)."""
     corpus = [o for k, o in outputs.values() if k == 'code']
-    words = build_dict(corpus)
+    slots = {a: n for a, h, k, n, jp in rows}
+    # a 2-byte slot holds one code + NUL: its whole text must be a dictionary entry
+    forced = list(dict.fromkeys(o for a, (k, o) in outputs.items() if k == 'code' and slots[a] <= 2 and len(o) > 1))
+    words = forced + [w for w in build_dict(corpus, NCODES - len(forced)) if w not in forced]
     d = {w: 2 + i for i, w in enumerate(words)}
     enc = {a: encode(o, d) if k == 'code' else None for a, (k, o) in outputs.items()}
     blocks = {}
@@ -170,7 +174,7 @@ def layout(exe, rows, outputs):
     ends = heads[1:] + [xs.TEXT_HI]
     lo, hi = xs.TEXT_LO, xs.TEXT_HI
     exe[lo - FILE0:hi - FILE0] = bytes(hi - lo)
-    space, tails, errors = Space(), [], []
+    space, tails, errors, placed = Space(), [], [], {}
     for h, end in zip(heads, ends):
         p = h
         members = blocks[h]
@@ -181,7 +185,13 @@ def layout(exe, rows, outputs):
                 data = o + b'\0'
             else:
                 data = b''.join(enc[a]) + b'\0'
+            if enc[a] is not None and last and o in placed and end - p >= 4:  # same text already placed: jump to it
+                struct.pack_into('<BHB', exe, p - FILE0, JUMP, (placed[o] - BASE) // 2, 0)
+                p += 4
+                continue
             if p + len(data) <= end or (enc[a] is None):
+                if enc[a] is not None and not p & 1 and p + len(data) <= end:
+                    placed.setdefault(o, p)
                 if p + len(data) > end:
                     errors.append(f'{a:08x}: {kind} string does not fit its block'); data = data[:end - p]
                 exe[p - FILE0:p - FILE0 + len(data)] = data
@@ -191,6 +201,8 @@ def layout(exe, rows, outputs):
                 errors.append(f'{a:08x}: list string overflows block {h:08x} (shorten it or its siblings)')
                 # still write what fits, jump tail so it stays readable
             room = end - p - 4  # keep JUMP lo hi NUL
+            if room < 0:
+                errors.append(f'{a:08x}: no room even for a jump in block {h:08x}'); p = end; continue
             units, used, k_ = enc[a], 0, 0
             while k_ < len(units) and used + len(units[k_]) <= room:
                 used += len(units[k_]); k_ += 1
@@ -201,13 +213,16 @@ def layout(exe, rows, outputs):
         space.add(p, end)
     # dictionary entries
     table = bytearray(2 * NCODES)
+    tab_at = space.alloc(len(table))
+    if tab_at is None:
+        errors.append('no room for the code table'); tab_at = TABLE
     for i, w in enumerate(words):
         a = space.alloc(len(w) + 1)
         if a is None:
             errors.append('no room for the dictionary'); break
         exe[a - FILE0:a - FILE0 + len(w) + 1] = bytes([len(w)]) + w
         struct.pack_into('<H', table, 2 * i, (a - BASE) // 2)
-    exe[TABLE - FILE0:TABLE - FILE0 + len(table)] = table
+    exe[tab_at - FILE0:tab_at - FILE0 + len(table)] = table
     # overflow tails: JUMP to a piece, chaining when no span holds the rest
     for at, rest in tails:
         while True:
@@ -229,10 +244,10 @@ def layout(exe, rows, outputs):
                 break
             at, rest = a + len(piece), nxt
     free = sum(s[1] - s[0] for s in space.spans)
-    return errors, {'dict': len(words), 'tails': len(tails), 'free': free}
+    return errors, {'dict': len(words), 'tails': len(tails), 'free': free, 'table': tab_at}
 
 
-def emulate(exe, addr):
+def emulate(exe, addr, table=TABLE):
     """Decode one string with the new decoder's rules."""
     out, p = bytearray(), addr
     while exe[p - FILE0]:
@@ -243,7 +258,7 @@ def emulate(exe, addr):
             lo_, hi_ = exe[p - FILE0 + 1], exe[p - FILE0 + 2]
             p = BASE + 2 * (hi_ << 8 | lo_)
         else:
-            idx = struct.unpack_from('<H', exe, TABLE - FILE0 + 2 * (b - 2))[0]
+            idx = struct.unpack_from('<H', exe, table - FILE0 + 2 * (b - 2))[0]
             e = BASE + 2 * idx
             n = exe[e - FILE0]
             out += exe[e - FILE0 + 1:e - FILE0 + 1 + n]; p += 1
@@ -264,9 +279,9 @@ def next_string(exe, addr):
     return p + 1
 
 
-def patch_decoder(exe):
+def patch_decoder(exe, table):
     import mips
-    code, _ = mips.assemble(DECODER_ASM, DECODER, {'TABLE': TABLE, 'BASE': BASE})
+    code, _ = mips.assemble(DECODER_ASM, DECODER, {'TABLE': table, 'BASE': BASE})
     assert len(code) <= DECODER_END - DECODER, len(code)
     exe[DECODER - FILE0:DECODER - FILE0 + len(code)] = code
 
@@ -294,11 +309,11 @@ def outputs_from_tsv(encode_en):
 def apply(exe, encode_en):
     rows, outs, en = outputs_from_tsv(encode_en)
     errors, stats = layout(exe, rows, outs)
-    patch_decoder(exe)
+    patch_decoder(exe, stats['table'])
     # verify: every string decodes to its target, and list order survives
     for a, h, k, n, jp in rows:
         if k == 'code':
-            got = emulate(exe, a)
+            got = emulate(exe, a, stats['table'])
             if got != outs[a][1]:
                 errors.append(f'{a:08x}: decodes wrong')
         else:
