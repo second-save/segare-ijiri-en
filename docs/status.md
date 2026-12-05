@@ -1,4 +1,4 @@
-# Status (2026-12-05)
+# Status (2026-12-06)
 
 ## Done
 - Recon: disc layout (`tools/disc.py`), LZW codec byte-exact with the original (`tools/lzw.py`), packs = TIMs
@@ -24,10 +24,11 @@
   in-game (needs a debug route).
 
 ## Next
-1. Graphics: all groups dispatched; done: MYHOME MYHOME2 OPED T01-T04 T06 T08 T10-T19 T21 T32 ETC.
-   Agents report: erase grows along connected same-colour strokes (eats outlines; T2115 left Japanese) -> add
-   a no-grow option, then revisit; 3D/painted lettering left Japanese (listed in agent reports).
-   Then full build (all images re-render: gfx.py changed) + visual QA.
+1. Graphics: every directory has a spec (1958 images). Full build ok (446 packs, track 1 +470 sectors), boots to
+   the house; load menu English. Left Japanese on purpose: 3D/painted/rotated lettering (agent reports), T2115
+   (erase eats outlines), rainbow-letter T20 images. Generator follow-up: a no-grow erase option (strokes touching
+   same-colour art), separate English colour, then revisit those. 305 "shrunk" warnings, mostly pinned/accepted.
+   Next: in-game visual QA (needs the debug tool: blind routes drift, runs are not deterministic).
 2. FMV (239 STR, ~468 MB, intro and many scenes are text panels): needs an MDEC re-encoder. jPSXdec
    (tools/jpsxdec, downloaded) was blocked by the permission checker: user decision pending.
 3. AN2 animations (57): frame 0 = play order, frames = RLE line art (0x80-0xBF skip, 0xC0-0xFF ink). Likely no text.
