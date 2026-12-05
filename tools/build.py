@@ -349,8 +349,10 @@ def relocate(exe, old, new):
 
 
 def patch_strings(exe, rows, pool, marker=False):
-    """pool: [next_free_addr, end_addr] for strings that outgrow their slot (moved, references rewritten)."""
-    errors = []
+    """Write each string in its slot. One that outgrows its slot moves (references rewritten) into free
+    space: the unused tail of other slots, the old slots of moved strings, then the code cave pool
+    ([next_free, end])."""
+    errors, gaps, movers = [], [], []
     for i, (addr, cap, jp, en) in enumerate(rows):
         jb = decode_jp(jp)
         orig = exe_get(exe, addr, len(jb))
@@ -363,15 +365,25 @@ def patch_strings(exe, rows, pool, marker=False):
             continue
         b = encode_en(en)
         if len(b) + 1 > cap:
-            need = (len(b) + 4) & ~3
-            if pool[0] + need > pool[1]:
-                errors.append(f'{addr:08x}: "{en}" is {len(b)} bytes, slot holds {cap - 1}, pool full'); continue
-            new = pool[0]; pool[0] += need
-            exe_put(exe, new, b + bytes(need - len(b)))
-            relocate(exe, addr, new)
-            exe_put(exe, addr, bytes(cap))
-            continue
+            movers.append((addr, cap, en, b)); continue
         exe_put(exe, addr, b + bytes(cap - len(b)))
+        gaps.append([addr + len(b) + 1, addr + cap])
+    for addr, cap, en, b in sorted(movers, key=lambda m: -len(m[3])):
+        need = len(b) + 1
+        fit = [g for g in gaps if g[1] - g[0] >= need]
+        if fit:
+            g = min(fit, key=lambda g: g[1] - g[0])
+            new = g[0]; g[0] += need
+        else:
+            need = (need + 3) & ~3
+            if pool[0] + need > pool[1]:
+                errors.append(f'{addr:08x}: "{en}" is {len(b)} bytes, slot holds {cap - 1}, no free space'); continue
+            new = pool[0]; pool[0] += need
+        relocate(exe, addr, new)
+        exe_put(exe, addr, bytes(cap))
+        exe_put(exe, new, b + b'\0')
+        gaps.append([addr, addr + cap])
+    pool.append(sum(g[1] - g[0] for g in gaps))
     return errors
 
 
@@ -421,7 +433,7 @@ def main():
     exe = bytearray(disc.read_file(EXE_NAME))
     pool = patch_code(exe)
     errors = patch_strings(exe, load_strings(os.path.join(ROOT, 'text', 'exe.tsv')), pool, marker)
-    print(f'string pool: {pool[1] - pool[0]} bytes left')
+    print(f'free: cave {pool[1] - pool[0]} bytes, slot gaps {pool[2]} bytes')
     if errors:
         print('\n'.join(errors)); sys.exit(1)
     font = patch_font({'SGRTIMAZ.BIN': disc.read_file('SGRTIMAZ.BIN')})
