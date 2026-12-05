@@ -507,6 +507,9 @@ def main():
             w.write(name, data)
         shift = w.finish()
     print(f'graphics: {len(packs)} packs; track 1 grew {shift} sectors')
+    if '--no-fmv' not in sys.argv:
+        import fmv  # frames come from `fmv.py render` (work/fmv/out); jPSXdec patches them in place
+        fmv.apply(out)
     print('built', out)
 
 
