@@ -6,3 +6,219 @@ HS1A.BIN/003	148,128,135,38	white	えっ！？{n}じゃあなんなの？	Huh!?{
 HS1A.BIN/004	25,25,140,22	white	ただのあそびヨ。	It's just a game.	
 HS1A.BIN/004	75,84,130,40	white	ふーん{n}よくわかったヨ	Hmm...{n}Got it.	
 HS1A.BIN/004	35,148,135,42	white	かんがえるだけ{n}ムダなのヨ	Thinking about it{n}gets you nowhere.	
+HS1B.BIN/000	40,128,190,75	white	せがれ、{n}いろんなモノ{n}ちゃんといじってる？	Sonny,{n}are you poking{n}everything?	
+HS1B.BIN/001	30,98,110,48	white	ポチポチね。{n}ところで・・・	So-so, huh.{n}By the way...	
+HS1B.BIN/004	32,118,155,48	white	なーんだ、{n}きづかなかったよ！	Aw, I didn't{n}even notice!	
+HS1C.BIN/000	155,44,150,48	white	もうすこし{n}おおきくなったら	Once you grow a{n}little bigger,	
+HS1C.BIN/000	165,96,82,32	yellow	くだん	Kudan	
+HS1C.BIN/000	190,136,115,26	white	がうまれるヨ	will be born!	
+HS1C.BIN/001	135,36,155,56	white	くだん{n}ってなに？	What's a{n}Kudan?	
+HS1C.BIN/002	24,26,190,86	white	あたまがヒトで{n}からだがウシの{n}ようかいで・・・	Human head,{n}cow body,{n}a monster...	
+HS1C.BIN/002	230,66,50,30	black	ヒト	Human	
+HS1C.BIN/002	244,122,48,24	black	ウシ	Cow	
+HS1C.BIN/002	68,160,80,15	black	じんめんうし	-	
+HS1C.BIN/002	52,178,115,32	black	（人面牛）	(Man-Faced{n}Cow)	
+HS1C.BIN/003	44,24,35,18	pink	やま	-	pad=6
+HS1C.BIN/003	46,38,26,34	pink	山	-	
+HS1C.BIN/003	148,36,95,34	C8D850	ノリモノ	-	
+HS1C.BIN/004	38,88,128,48	white	ふーん。{n}がんばるヨ！	Hmm.{n}I'll do my best!	
+HS1B.BIN/002	98,60,52,24	30E0C0	はじめて	-	pad=6
+HS1B.BIN/002	96,36,195,72	white	どうして{n}はじめていじると{n}ママがおおきくなるの？	Why does{n}first poking{n}make Mom grow?	
+HS1B.BIN/003	98,46,130,46	white	ルールよ	That's{n}the rule.	align=c
+HS1C.BIN/003	72,36,208,36	gray	へいくノリモノよ。	A Ride to{n}the mountains.	to=60,24,220,48 align=c
+HS2A.BIN/000	30,32,190,34	white	ちょうしはどう？	How's it going?	
+HS2A.BIN/000	122,108,158,32	white	ま、ボチボチだね	Well, so-so.	
+HS2A.BIN/001	24,44,160,30	white	くだんはどう？	How's Kudan?	
+HS2A.BIN/001	194,92,110,40	white	ボチボチ・・・{n}かな。	So-so...{n}I guess.	
+HS2A.BIN/002	146,72,148,40	white	ママはどう？	How about{n}you, Mom?	
+HS2A.BIN/003	128,26,155,58	white	まあ{n}ボチボチだわね	Well,{n}so-so.	
+HS2A.BIN/003	163,100,120,42	white	そっか。じゃあ{n}ボチボチねるよ	I see. Then{n}I'm off to bed.	
+HS2A.BIN/004	38,18,268,48	white	そうね。ボチボチねて、{n}あしたボチボチやりなさい	Right. Go to bed,{n}and poke away tomorrow.	
+HS2B.BIN/000	144,38,126,86	white	たまには{n}おてつだい{n}しなさいヨ	Help out{n}once in{n}a while!	
+HS2B.BIN/001	156,72,148,56	white	なにを{n}てつだうの？	Help with{n}what?	
+HS2B.BIN/002	98,16,208,92	white	イロイロあるでしょ！{n}そうじとか{n}せんたくとか{n}かたもみとか	Lots to do!{n}Cleaning,{n}laundry,{n}shoulder rubs...	align=r
+HS2B.BIN/002	170,150,130,26	yellow	か・・・かた？	Sh...shoulders?	
+HS2B.BIN/003	14,18,292,184	white	くつみがきとか　はげみがきとか{n}さんぽとか　はなこドキドキロボとか{n}かわくだりとか　やまのぼりとか{n}ひみつきちとか　おにごっことか{n}スキーとか　じゅうたいとか{n}バンジージャンプとか{n}まつたけがりとか　おいなりさんとか{n}げきからあまとうじごくとか{n}せがれいじりとか　ひのいためとか	Shoe shining, bald polishing,{n}walks, Thump-Thump Hanako Bot,{n}river descents, mountain climbs,{n}secret bases, tag,{n}skiing, traffic jams,{n}bungee jumping,{n}mushroom hunts, inari sushi,{n}spicy-sweet hell,{n}poking Sonny, stir-fried fire...	align=r
+HS2B.BIN/004	118,16,164,56	white	くだん、{n}アンクも・・・	Kudan,{n}you too...	size=22
+HS2B.BIN/004	198,84,60,24	white	あら？	Oh?	
+HS2B.BIN/004	154,120,56,24	yellow	あら？	Oh?	
+HS2C.BIN/000	104,18,185,28	white	もうちょっといじったら	Poke a bit more and	
+HS2C.BIN/000	140,83,148,24	white	をうんであげるヨ	will be born!	
+HS2C.BIN/000	136,46,118,34	white	ペンギン	a Penguin	align=l
+HS2C.BIN/001	18,16,160,66	white	ペンギン！？{n}なにそれ。	A Penguin!?{n}What's that?	
+HS2C.BIN/001	104,140,80,42	white	なに？{n}なに？	What?{n}What?	
+HS2C.BIN/002	132,38,135,30	white	とびモノよ。	It's a Flyer.	
+HS2C.BIN/002	190,104,108,32	white	とびモノ？	A Flyer?	
+HS2C.BIN/002	84,154,192,32	white	そらをとぶモノ！	Flies in the sky!	
+HS2C.BIN/003	150,44,148,52	white	なーんだ、そっか{n}なるほどねぇ	Oh, I see.{n}Makes sense.	
+HS2C.BIN/003	44,122,95,28	white	トーゼンです	Of course.	
+HS2C.BIN/003	134,156,64,28	white	わかったの？	Got it?	
+HS3A.BIN/000	16,16,175,84	white	なんでコイツ{n}ペンギンなのに{n}とべるわけー？	Why can this{n}guy fly if he's{n}a Penguin?!	
+HS3A.BIN/001	144,78,160,70	white	かたちとなまえは{n}ペンギンだけど{n}ちがうのよ	He has a Penguin's{n}shape and name,{n}but he's different.	
+HS3A.BIN/002	74,54,80,30	white	へえー	Huh.	
+HS3A.BIN/003	126,78,144,50	white	よのなか{n}いろいろだネ	The world's{n}got all kinds.	
+HS3A.BIN/003	203,139,62,30	white	そうヨ	Yep.	
+HS3A.BIN/004	16,16,196,50	white	かたちとか なまえに{n}だまされちゃダメよ	Don't let shapes{n}and names fool you!	
+HS3A.BIN/004	158,118,64,26	white	はーい。	Okay.	
+HS3B.BIN/000	138,40,152,62	white	そーらぁーはぁ{n}ひろいーなぁ{n}おおきーいいなぁー	The sky is~{n}so wide, oh~{n}so big and grand~	
+HS3B.BIN/001	16,108,200,48	white	アンタそれ{n}ぜんっぜんちがうわヨ	That's totally{n}wrong, you know!	
+HS3B.BIN/001	84,160,130,36	white	ママがうたうから{n}きいてなさい	I'll sing, so{n}listen up.	
+HS3B.BIN/002	28,38,262,108	white	ウゥーニィーはぁ{n}くさいーがぁー{n}おいしいーなぁー	Sea urchin is~{n}smelly but~{n}so yummy~	
+HS3B.BIN/002	118,168,88,32	white	でしょ！	Right!	
+HS3B.BIN/003	94,54,200,84	yellow	モーレツに{n}ちがうねっ	That's totally{n}different!	
+HS3B.BIN/003	156,152,130,30	white	わるいけど	Sorry, but.	
+HS3B.BIN/004	16,16,164,30	white	ちがくないです！	It's not wrong!	
+HS3B.BIN/004	60,52,110,30	white	ちげーよ	It is wrong.	
+HS3B.BIN/004	216,88,80,28	white	いいえ！	No!	
+HS3B.BIN/004	132,140,150,50	white	いいよ！{n}もうねるっ！	Fine!{n}I'm going to bed!	
+HS3BA.BIN/000	108,136,162,30	white	むかしはねぇ・・・	Long ago...	
+HS3BA.BIN/001	none
+HS3BA.BIN/002	none
+HS3BA.BIN/003	none
+HS3BA.BIN/004	100,126,115,50	white	ママ、{n}はらへった。	Mom,{n}I'm hungry.	
+HS3BB.BIN/000	150,20,155,66	white	ワープマップの{n}つかいかたは{n}おぼえたかしら？	Do you remember{n}how to use the{n}Warp Map?	
+HS3BB.BIN/001	33,64,124,28	white	ボチボチだね	So-so.	
+HS3BB.BIN/002	118,26,166,50	white	たしかにはやくて{n}べんりよね？	It's certainly fast{n}and handy, isn't it?	
+HS3BB.BIN/002	84,156,80,28	white	でも・・・	But...	
+HS3BB.BIN/003	16,94,160,70	white	このゲームは{n}いそいでやっても{n}いみないわ	There's no point{n}in rushing through{n}this game.	
+HS3BB.BIN/004	26,96,116,30	white	わかった？	Got it?	
+HS3BB.BIN/004	200,44,80,24	white	キミキミ	Hey, you.	
+HS3BC.BIN/000	104,16,160,60	white	もうちょっと{n}がんばったら	If you try{n}a bit harder,	
+HS3BC.BIN/001	16,16,194,56	white	もぐりモノ？{n}それ、なにモノ？	A Diver?{n}What kind of thing?	
+HS3BC.BIN/002	96,124,208,30	white	みずにもぐるモノよ	It dives underwater.	
+HS3BC.BIN/003	40,44,246,56	white	いまも　みずかきで{n}ボチボチもぐれるよ？	I can already dive{n}so-so with webbing!	
+HS3BC.BIN/004	16,16,76,26	white	そうね。	Right.	
+HS3BC.BIN/004	78,44,44,26	white	でも	But	
+HS3BC.BIN/004	160,42,146,70	white	もぐりモノだと{n}もっとふかく{n}もぐれるのよ	With a Diver{n}you can go{n}even deeper!	
+HS3BC.BIN/000	154,104,146,62	90F0F0	もぐりモノを{n}あげるわ。	I'll give you{n}a Diver.	tol=90
+HS3C.BIN/000	56,118,200,48	white	とおいところに{n}いくのはたいへんでしょ	Going somewhere far{n}away is a hassle, right?	
+HS3C.BIN/001	16,66,206,50	white	ま、それはそれで{n}ボチボチたのしいけどね	Well, there's fun in{n}taking it slow, too.	
+HS3C.BIN/002	138,52,98,26	white	こんどは	This time	
+HS3C.BIN/002	276,76,28,28	white	を	-	
+HS3C.BIN/002	138,78,164,26	30E0A0	ワープマップ	a Warp Map	
+HS3C.BIN/002	206,104,98,28	white	あげるわ	is for you.	
+HS3C.BIN/002	96,148,118,28	white	ワープマップ？	Warp Map?	pad=6 tol=90
+HS3C.BIN/003	16,16,188,70	white	いっしゅんで{n}すきなモノへいける{n}べんりモノよ	In a flash{n}you can go anywhere.{n}A handy thing!	
+HS3C.BIN/003	158,86,68,26	white	いいなぁ	Nice~	
+HS3C.BIN/004	16,16,218,50	white	だからもうちょっと{n}がんばっておいでなさい	So try a bit harder{n}and come back.	
+HS3C.BIN/004	150,148,116,30	white	リョーカイ！	Roger!	
+HS4A.BIN/000	110,84,172,58	white	おつかれさま。{n}ごはんにする？	Good work today.{n}Want dinner?	
+HS4A.BIN/001	44,104,156,72	white	それとも{n}おふろ？	Or a{n}bath?	
+HS4A.BIN/002	150,42,125,58	white	ねる。	Sleep.	
+HS4B.BIN/000	16,114,224,82	white	うみはね、{n}いきモノがうまれた{n}ところなのよ	The sea is where{n}living things{n}were born.	
+HS4B.BIN/001	68,24,216,82	white	へぇー、{n}そいじゃママも{n}うみでうまれたの？	Huh! So, Mom,{n}were you born{n}in the sea too?	
+HS4B.BIN/002	24,160,260,40	F0F890	アタリマエでしょ！	Of course!	
+HS4B.BIN/003	16,16,166,76	white	でもまいまいは{n}ママから{n}うまれたよね	But Maimai{n}was born{n}from Mom, right?	
+HS4B.BIN/004	116,48,108,24	white	しょーがないコね	Honestly, kid.	
+HS4B.BIN/004	116,72,180,72	white	まいまいは{n}いきモノじゃなくて{n}もぐりモノでしょ！	Maimai isn't a{n}living thing,{n}it's a Diver!	
+HS4B.BIN/004	148,158,96,26	white	あ、そっか。	Oh, right.	
+HS4C.BIN/000	28,32,94,30	white	ありゃ？	Huh?	
+HS4C.BIN/000	148,18,156,54	white	ことはじめ！？{n}どしたの？	Kotohajime!?{n}What's wrong?	
+HS4C.BIN/001	18,18,232,84	white	さいきん{n}かまってもらえなくて{n}さびしいらしいわよ	Lately he's not{n}getting any attention,{n}so he seems lonely.	
+HS4C.BIN/001	174,104,104,44	A8B8D8	そーなのヨ	It's true!	to=176,112,100,28
+HS4C.BIN/002	46,16,260,86	white	だって、{n}おなじさくぶんしたって{n}つまんないじゃんかー	Because{n}writing the same essay{n}is so boring!	
+HS4C.BIN/002	116,110,82,36	white	そんな・・・	Aw...	pad=6
+HS4C.BIN/003	none
+HS4C.BIN/004	30,28,98,36	white	そうね。	Right.	
+HS5A.BIN/000	16,16,170,66	white	つちのなかは{n}まわりがみえなくて{n}つまんないなぁ	It's boring{n}underground. I can't{n}see anything around.	
+HS5A.BIN/001	70,94,226,66	white	バカねぇ。{n}ぜんぶみえちゃうと{n}つまんないこともあるのヨ！	Silly.{n}Sometimes seeing everything{n}is boring, too!	
+HS5A.BIN/002	34,38,250,34	white	そっかー、ナルホドねぇ	Oh, I see. Makes sense.	
+HS5A.BIN/003	138,86,166,88	white	まえにもいったけど{n}たいくつなときは{n}ロボタンを{n}おしてみなさい	Like I said before,{n}when you're bored,{n}press the Square{n}button.	
+HS5A.BIN/004	16,16,148,56	white	あ、ソレ、{n}わすれてたヨ	Oh, that.{n}I forgot!	
+HS5A.BIN/004	24,108,168,26	white	こんどおしてみる。	I'll try it next time.	
+HS5B.BIN/000	146,16,158,86	white	せがれ、{n}あんた、{n}うんこ、すき？	Sonny,{n}do you{n}like poop?	
+HS5B.BIN/000	130,138,130,44	white	なんだよー、{n}とうとつにー	What?! So{n}sudden!	
+HS5B.BIN/001	56,54,136,54	white	まぁ、{n}ボチボチね。	Well,{n}so-so.	
+HS5B.BIN/002	28,36,244,80	white	いきモノはみんな{n}うんこをつくるために{n}いきているのヨ！	All living things{n}exist to make{n}poop!	
+HS5B.BIN/002	88,136,148,44	white	そうか！{n}みんなするもんネ！	Oh! Everyone{n}does it, right!	
+HS5B.BIN/003	40,38,124,24	white	じゃあみんな	So everyone	
+HS5B.BIN/003	40,60,212,28	orange	うんこクリエイター	is a Poop Creator	
+HS5B.BIN/003	140,88,112,24	white	なんだね！	right!	
+HS5B.BIN/003	52,130,116,26	white	そのとーり！	That's right!	
+HS5B.BIN/004	18,48,188,64	white	りゃくすと{n}「うんクリ」ね	For short,{n}"Poo-Cre", right?	
+HS5B.BIN/004	48,148,96,24	white	ナルホドー！	Gotcha!	
+HS5C.BIN/000	108,16,178,72	white	そういやアンタ{n}まだうちゅうに{n}いってないわね。	Come to think of it,{n}you haven't been{n}to space yet.	
+HS5C.BIN/000	144,136,152,28	white	うん、いきたーい！	Yeah, I wanna go!	
+HS5C.BIN/001	138,56,22,26	orange	う	-	
+HS5C.BIN/001	206,56,62,28	orange	ちゅう	-	
+HS5C.BIN/001	44,38,240,72	white	うちゅうはいいわよぉ！{n}なにしろ「う」の「ちゅう」{n}ですもんね！	Space is wonderful!{n}After all, it's where the{n}stars "kiss" the sky!	
+HS5C.BIN/001	130,124,80,24	FF40A0	イクワー	I'm going~	font=hand
+HS5C.BIN/001	56,156,214,46	white	あぁ、なんて{n}ロマンチックなひびき・・・	Ah, how romantic{n}it sounds...	
+HS5C.BIN/002	34,38,212,28	white	よくわかんないけど・・・	I don't really get it, but...	
+HS5C.BIN/002	78,106,118,30	white	いきたーい！	I wanna go!	
+HS5C.BIN/003	76,104,182,30	white	どうすればいいの？	What should I do?	
+HS5B.BIN/004	144,118,150,54	white	さ、うんこして{n}ねなさい	Now, go poop,{n}then sleep.	
+HS5C.BIN/004	26,46,142,40	white	うきわちゃん	Ukiwa	size=30 valign=t
+HS5C.BIN/004	68,86,240,18	white	がうまれるまでいじりなさい	Keep poking until it's born!	pad=1
+HS6A.BIN/000	10,62,50,26	white	しかく	-	
+HS6A.BIN/000	24,16,200,56	white	うちゅうで{n}ロボタンをおしてると	In space, if you{n}press the Square{n}button...	
+HS6A.BIN/001	16,70,150,92	white	うきわちゃんが{n}こうふんして{n}かいてんが{n}はやくなるわよ	Ukiwa gets{n}so excited{n}that it spins{n}faster!	
+HS6A.BIN/002	118,30,148,50	white	なんか{n}いみがあるの？	Does that{n}mean anything?	
+HS6A.BIN/002	74,168,76,30	white	ないわ。	Nope.	
+HS6A.BIN/003	24,18,238,50	white	うちゅうによっては{n}サーチライトがつくわヨ！	Depending on the space,{n}a searchlight turns on!	
+HS6A.BIN/004	148,36,148,50	white	なんか{n}いみがあるの？	Does that{n}mean anything?	
+HS6A.BIN/004	56,126,74,30	white	ないわ。	Nope.	
+HS6A.BIN/004	98,166,142,30	white	なんなんだよ！	What the heck!	
+HS6B.BIN/000	116,16,188,86	white	ママ、{n}うちゅうはなんで{n}くろいの？	Mom,{n}why is space{n}so black?	
+HS6B.BIN/001	136,16,140,60	white	しろかったら{n}へんでしょ。	If it were white,{n}that'd be weird.	
+HS6B.BIN/001	70,164,136,26	white	そりゃそうだけど	Well, sure, but...	
+HS6B.BIN/002	134,16,170,56	white	だからくろいの？{n}へんだから？	So it's black{n}because it's weird?	
+HS6B.BIN/002	40,134,148,30	white	アタリマエです	Of course.	
+HS6B.BIN/003	134,16,166,52	white	もういい。{n}ママってへんだね	Forget it.{n}Mom, you're weird.	
+HS6B.BIN/003	84,138,104,74	white	ナマイキ{n}いうんじゃ{n}ありません	Don't{n}talk back{n}to me!	
+HS6B.BIN/004	132,16,170,56	white	だって{n}へんじゃないか	But it{n}is weird!	
+HS6B.BIN/004	50,148,170,54	white	アンタだって{n}やじるしでへんよ	You're weird too,{n}with an arrow head!	
+HS6C.BIN/000	118,16,186,74	white	アンタちょっと{n}みないあいだに{n}ちいさくなったわね	You got a little{n}smaller while I{n}wasn't looking.	
+HS6C.BIN/000	110,128,100,30	white	はぁー？	Huh?	
+HS6C.BIN/001	16,16,214,56	white	ママがおおきく{n}なったんじゃないか	Mom's the one{n}who got bigger!	
+HS6C.BIN/001	60,114,152,26	white	なにいってんだよー	What are you saying?	
+HS6C.BIN/002	16,16,204,52	white	とおいモノは{n}ちいさくみえるんだヨ	Faraway things{n}look small, you know!	
+HS6C.BIN/002	90,154,132,42	white	まったくなんにも{n}しらないんだから。	You really don't{n}know anything.	
+HS6C.BIN/003	104,154,110,34	white	でも・・・	But...	
+HS6C.BIN/004	46,16,230,32	white	こういうこともある。	This happens too.	
+HS6C.BIN/004	34,180,162,34	white	ホントにちいさい	Really tiny	font=hand
+HS7A.BIN/000	130,16,176,86	white	セケンがかなり{n}にぎやかに{n}なってきたわね	The world has{n}gotten pretty{n}lively, hasn't it?	
+HS7A.BIN/001	46,46,110,66	white	でしょ？{n}でしょ？	Right?{n}Right?	
+HS7A.BIN/002	44,38,160,52	white	どこからいじるか{n}まよっちゃうわね	It's hard to decide{n}where to poke first!	
+HS7A.BIN/003	16,90,114,96	white	でしょ？{n}でしょ？{n}でしょ？	Right?{n}Right?{n}Right?	
+HS7A.BIN/004	138,94,148,70	white	あきちゃったら{n}いじってないで{n}ねなさい	If you get bored,{n}stop poking and{n}go to bed.	
+HS7B.BIN/000	18,18,194,56	white	くだん、{n}かおいろわるいヨ	Kudan,{n}you look pale!	
+HS7B.BIN/001	120,30,170,70	white	さいきん{n}ペピなのよ	Lately I've{n}been Pepi.	
+HS7B.BIN/002	16,18,170,84	white	どーせまた{n}へんなモノ{n}たべたんでしょ	You probably{n}ate something{n}weird again!	
+HS7B.BIN/002	236,62,24,76	F0A0A0	へんなかお	Weird face	to=206,62,100,22
+HS7B.BIN/003	16,32,158,38	white	う・・・うん。	Y...yeah.	
+HS7B.BIN/004	none
+HS7C.BIN/000	46,36,152,48	white	オレもうみに{n}いってみたいな	I want to go{n}to the sea, too.	
+HS7C.BIN/000	240,60,24,70	white	ムリムリ	No way!	to=204,58,98,28
+HS7C.BIN/001	18,18,152,60	white	つちのなかも{n}たのしそう！	Underground{n}looks fun, too!	
+HS7C.BIN/001	60,168,96,42	FFFF90	けっこう{n}たいへんヨ	Pretty{n}tough!	
+HS7C.BIN/002	22,22,146,60	white	そらも{n}たのしそう！	The sky{n}looks fun, too!	
+HS7C.BIN/002	193,56,84,30	white	ムリだね	No way.	
+HS7C.BIN/003	26,26,104,48	white	うちゅうも{n}いいなぁ	Space{n}sounds nice.	
+HS7C.BIN/003	116,160,96,42	white	ちょっと{n}ムリだねぇ	A little{n}impossible.	
+HS7C.BIN/004	46,24,254,42	white	やまは・・・{n}べつにいいや	Mountains...{n}Nah, forget it.	
+HS7C.BIN/004	28,158,184,46	white	なんだよー{n}さびしいじゃんかよー	Aw, come on!{n}That's lonely!	
+HS8A.BIN/000	34,143,132,48	white	ママ、どんどん{n}おおきくなるね	Mom, you keep{n}getting bigger.	
+HS8A.BIN/001	148,42,134,62	white	このおうちじゃ{n}せまいから{n}そのうち・・・	This house is{n}too small, so{n}soon...	
+HS8A.BIN/002	16,16,148,50	white	べつのおうちに{n}ひっこすわヨ	I'm moving to{n}another house.	
+HS8A.BIN/002	154,66,124,50	white	そんなぁ・・・{n}ココにいてヨ	Aw, no...{n}Stay here!	
+HS8A.BIN/003	16,114,216,50	white	ママだってさびしいわ{n}でもしょうがないでしょ	I'm lonely too.{n}But it can't be helped.	
+HS8A.BIN/004	16,20,154,26	white	そうなったら・・・	In that case...	
+HS8A.BIN/004	16,158,196,46	white	とおくから{n}アナタをみまもるわ。	I'll watch over{n}you from afar.	
+HS8B.BIN/000	30,48,144,48	white	ママー、オレ、{n}ゲームホシイ！	Mom, I want{n}a game!	
+HS8B.BIN/000	208,82,62,22	white	ボクも！	Me too!	
+HS8B.BIN/001	146,28,104,38	white	なんのゲームが{n}ホシイの？	What game{n}do you want?	
+HS8B.BIN/001	124,138,126,42	white	「せがれいじり」{n}いじりたーい！	"Segare Ijiri"{n}I wanna poke it!	
+HS8B.BIN/002	16,16,166,68	white	バカねぇ{n}あんたら、いま、{n}いじられてるのヨ	Silly!{n}Right now, you're{n}being poked	
+HS8B.BIN/002	144,141,104,24	white	だ、だれに！？	B-by who!?	
+HS8B.BIN/003	16,16,182,30	white	よくみてごらん。	Take a good look.	
+HS8B.BIN/004	18,16,118,30	white	ホントだ！	It's true!	
+HS8B.BIN/004	156,46,84,28	white	あらやだ	Oh my!	
+HS8B.BIN/004	60,108,200,26	white	ビックリぎょうてんざます	My word, I'm stunned!	
+HS8B.BIN/004	44,174,158,30	white	キミはだれ！？	Who are you!?	
+HS8C.BIN/000	20,72,114,36	white	せがれ、{n}もうちょっとよ。	Sonny,{n}just a bit more.	
+HS8C.BIN/000	98,146,64,24	white	なにが？	What?	
+HS8C.BIN/001	20,72,164,36	white	もうちょっといじって{n}ママがおおきくなったら	If you poke a bit more{n}and Mom gets bigger...	
+HS8C.BIN/002	20,72,164,38	white	むすめさんへのふすまを{n}みつけてあげるわ。	I'll find you a door to{n}a nice young lady.	
+HS8C.BIN/003	38,148,122,38	white	ホント！？{n}はやくあいたいな	Really!?{n}Can't wait to meet her.	
+HS8C.BIN/004	20,72,138,38	white	セケンを{n}いじりたおしなさい	Go poke the world{n}to your heart's content.	

@@ -1,0 +1,217 @@
+CHA.BIN/000	44,20,56,22	yellow	わきやく	Supporting	size=11 valign=c
+CHA.BIN/000	202,33,66,18	orange	なまえ	Name	size=13 pad=1 valign=c
+CHA.BIN/000	205,48,100,26	black	たろうくん	Taro	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/000	202,69,66,18	orange	せいべつ	Sex	size=13 pad=1 valign=c
+CHA.BIN/000	205,82,100,26	black	おとこ	Male	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/000	202,106,66,18	orange	スキ	Likes	size=13 pad=1 valign=c
+CHA.BIN/000	205,118,100,26	black	はなこさん	Hanako	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/000	202,141,66,18	orange	キライ	Dislikes	size=13 pad=1 valign=c
+CHA.BIN/000	205,153,100,26	black	ヒト	Humans	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/001	44,20,56,22	yellow	わきやく	Supporting	size=11 valign=c
+CHA.BIN/001	202,33,66,18	orange	なまえ	Name	size=13 pad=1 valign=c
+CHA.BIN/001	205,48,100,26	black	はなこさん	Hanako	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/001	202,69,66,18	orange	せいべつ	Sex	size=13 pad=1 valign=c
+CHA.BIN/001	205,82,100,26	black	おんな	Female	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/001	202,106,66,18	orange	スキ	Likes	size=13 pad=1 valign=c
+CHA.BIN/001	205,118,100,26	black	たろうくん	Taro	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/001	202,141,66,18	orange	キライ	Dislikes	size=13 pad=1 valign=c
+CHA.BIN/001	205,153,100,26	black	ひょうたん	Gourds	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/002	44,20,56,22	purple	わきやく	Supporting	size=11 valign=c
+CHA.BIN/002	202,33,66,18	purple	なまえ	Name	size=13 pad=1 valign=c
+CHA.BIN/002	205,48,100,26	black	やじゅう	Brute	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/002	202,69,66,18	purple	せいべつ	Sex	size=13 pad=1 valign=c
+CHA.BIN/002	205,82,100,26	black	ケモノ	Beast	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/002	202,106,66,18	purple	スキ	Likes	size=13 pad=1 valign=c
+CHA.BIN/002	205,118,100,26	black	おしいれ	Closets	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/002	202,141,66,18	purple	キライ	Dislikes	size=13 pad=1 valign=c
+CHA.BIN/002	205,153,100,26	black	くらいとこ	Dark places	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/003	44,20,56,22	yellow	わきやく	Supporting	size=11 valign=c
+CHA.BIN/003	202,33,66,18	orange	なまえ	Name	size=13 pad=1 valign=c
+CHA.BIN/003	205,48,100,26	black	ヒト	Human	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/003	202,69,66,18	orange	せいべつ	Sex	size=13 pad=1 valign=c
+CHA.BIN/003	205,82,100,26	black	なし	None	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/003	202,106,66,18	orange	スキ	Likes	size=13 pad=1 valign=c
+CHA.BIN/003	205,118,100,26	black	ロンリ	Logic	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/003	202,141,66,18	orange	キライ	Dislikes	size=13 pad=1 valign=c
+CHA.BIN/003	205,153,100,26	black	フシギ	Mysteries	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/004	44,20,56,22	yellow	わきやく	Supporting	size=11 valign=c
+CHA.BIN/004	202,33,66,18	orange	なまえ	Name	size=13 pad=1 valign=c
+CHA.BIN/004	205,48,100,26	black	ホッシー	Hossy	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/004	202,69,66,18	orange	せいべつ	Sex	size=13 pad=1 valign=c
+CHA.BIN/004	205,82,100,26	black	ほし	Star	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/004	202,106,66,18	orange	スキ	Likes	size=13 pad=1 valign=c
+CHA.BIN/004	205,118,100,26	black	イワシ	Sardines	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/004	202,141,66,18	orange	キライ	Dislikes	size=13 pad=1 valign=c
+CHA.BIN/004	205,153,100,26	black	タワシ	Scrub brushes	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/005	44,20,56,22	green	わきやく	Supporting	size=11 valign=c
+CHA.BIN/005	202,33,66,18	green	なまえ	Name	size=13 pad=1 valign=c
+CHA.BIN/005	205,48,100,26	black	もうじゅう	Wild Beast	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/005	202,69,66,18	green	せいべつ	Sex	size=13 pad=1 valign=c
+CHA.BIN/005	205,82,100,26	black	ケモノ	Beast	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/005	202,106,66,18	green	スキ	Likes	size=13 pad=1 valign=c
+CHA.BIN/005	205,118,100,26	black	くらやみ	Darkness	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/005	202,141,66,18	green	キライ	Dislikes	size=13 pad=1 valign=c
+CHA.BIN/005	205,153,100,26	black	ひるま	Daytime	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/006	44,20,56,22	green	わきやく	Supporting	size=11 valign=c
+CHA.BIN/006	202,33,66,18	green	なまえ	Name	size=13 pad=1 valign=c
+CHA.BIN/006	205,48,100,26	black	なんでもアリ	Anything Ant	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/006	202,69,66,18	green	せいべつ	Sex	size=13 pad=1 valign=c
+CHA.BIN/006	205,82,100,26	black	ムシ	Bug	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/006	202,106,66,18	green	スキ	Likes	size=13 pad=1 valign=c
+CHA.BIN/006	205,118,100,26	black	あめだま	Candy	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/006	202,141,66,18	green	キライ	Dislikes	size=13 pad=1 valign=c
+CHA.BIN/006	205,153,100,26	black	アリクイ	Anteaters	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/007	44,20,56,22	blue	わきやく	Supporting	size=11 valign=c
+CHA.BIN/007	202,33,66,18	20D8E8	なまえ	Name	size=13 pad=1 valign=c
+CHA.BIN/007	205,48,100,26	black	ネプチュナ	Neptuna	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/007	202,69,66,18	20D8E8	せいべつ	Sex	size=13 pad=1 valign=c
+CHA.BIN/007	205,82,100,26	black	メス	Female	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/007	202,106,66,18	20D8E8	スキ	Likes	size=13 pad=1 valign=c
+CHA.BIN/007	205,118,100,26	black	もずくす	Mozuku salad	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/007	202,141,66,18	20D8E8	キライ	Dislikes	size=13 pad=1 valign=c
+CHA.BIN/007	205,153,100,26	black	ウナギ	Eels	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/008	44,20,56,22	orange	わきやく	Supporting	size=11 valign=c
+CHA.BIN/008	202,33,66,18	red	なまえ	Name	size=13 pad=1 valign=c
+CHA.BIN/008	205,48,100,26	black	のーたりん	Airhead	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/008	202,69,66,18	red	せいべつ	Sex	size=13 pad=1 valign=c
+CHA.BIN/008	205,82,100,26	black	なし	None	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/008	202,106,66,18	red	スキ	Likes	size=13 pad=1 valign=c
+CHA.BIN/008	205,118,100,26	black	ヘリクツ	Hair-splitting	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/008	202,141,66,18	red	キライ	Dislikes	size=13 pad=1 valign=c
+CHA.BIN/008	205,153,100,26	black	フーセン	Balloons	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/009	44,20,56,22	18B0B8	わきやく	Supporting	size=11 valign=c
+CHA.BIN/009	202,33,66,18	green	なまえ	Name	size=13 pad=1 valign=c
+CHA.BIN/009	205,48,100,26	black	キュウ	Kyu	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/009	202,69,66,18	green	せいべつ	Sex	size=13 pad=1 valign=c
+CHA.BIN/009	205,82,100,26	black	オス	Male	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/009	202,106,66,18	green	スキ	Likes	size=13 pad=1 valign=c
+CHA.BIN/009	205,118,100,26	black	タイヨウ	The sun	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/009	202,141,66,18	green	キライ	Dislikes	size=13 pad=1 valign=c
+CHA.BIN/009	205,153,100,26	black	よる	Night	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/010	44,20,56,22	orange	わきやく	Supporting	size=11 valign=c
+CHA.BIN/010	202,33,66,18	red	なまえ	Name	size=13 pad=1 valign=c
+CHA.BIN/010	205,48,100,26	black	コギャル	Kogal	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/010	202,69,66,18	red	せいべつ	Sex	size=13 pad=1 valign=c
+CHA.BIN/010	205,82,100,26	black	ギャル	Gal	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/010	202,106,66,18	red	スキ	Likes	size=13 pad=1 valign=c
+CHA.BIN/010	205,118,100,26	black	カネ	Money	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/010	202,141,66,18	red	キライ	Dislikes	size=13 pad=1 valign=c
+CHA.BIN/010	205,153,100,26	black	オタク	Nerds	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/011	44,20,56,22	yellow	わきやく	Supporting	size=11 valign=c
+CHA.BIN/011	202,33,66,18	orange	なまえ	Name	size=13 pad=1 valign=c
+CHA.BIN/011	205,48,100,26	black	ウシのヒト	Cow Guy	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/011	202,69,66,18	orange	せいべつ	Sex	size=13 pad=1 valign=c
+CHA.BIN/011	205,82,100,26	black	なし	None	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/011	202,106,66,18	orange	スキ	Likes	size=13 pad=1 valign=c
+CHA.BIN/011	205,118,100,26	black	まきば	Pastures	font=hand size=16 tol=110 pad=1 valign=c
+CHA.BIN/011	202,141,66,18	orange	キライ	Dislikes	size=13 pad=1 valign=c
+CHA.BIN/011	205,153,100,26	black	はなわ	Nose rings	font=hand size=16 tol=110 pad=1 valign=c
+CONST.BIN/000	112,80,168,46	F01868	本ソフトは開発中の為、{n}不具合が発生しても{n}ソフトの交換等は行いません	This game is still in{n}development, so we can't{n}replace it if it has bugs.	
+HB.BIN/000	45,60,220,38	black	「せがれいじり」	"Segare Ijiri"	size=28 valign=t
+HB.BIN/000	45,100,220,34	black	6月3日発売予定！	Out June 3!	
+HB.BIN/000	45,142,225,26	black	価格5800円(予定・税別)	Price: ¥5,800 (tax excl.)	
+HOMEBG.BIN/000	100,88,70,20	yellow	どうする？	Now what?	to=85,88,110,20 size=14
+HOMEBG.BIN/001	95,58,125,18	white	いじるのやめる？	Quit poking?	
+HOMEBG.BIN/002	35,18,245,62	pink	ただいま！	I'm home!	
+MQBG.BIN/000	96,14,166,36	FF90F0	ママクエスト	Mom Quest	pad=6 valign=c
+JUTIMAZ.BIN/000	none
+JUTIMAZ.BIN/001	none
+JUTIMAZ.BIN/002	none
+JUTIMAZ.BIN/003	none
+JUTIMAZ.BIN/004	none
+JUTIMAZ.BIN/005	none
+JUTIMAZ.BIN/006	none
+JUTIMAZ.BIN/007	none
+MAITIMAZ.BIN/000	none
+MAITIMAZ.BIN/001	none
+MAITIMAZ.BIN/002	none
+MAITIMAZ.BIN/003	none
+OT10TIM.BIN/000	100,36,120,28	black	イヤーン	Eek!	font=hand size=22 pad=1
+OT10TIM.BIN/000	100,188,150,26	4C9A20	きがえちゅう。	Changing clothes.	font=hand
+OT10TIM.BIN/001	118,38,130,28	black	みたな！	You looked!	font=hand size=22 pad=1
+OT10TIM.BIN/001	100,188,150,26	black	きがえちゅう。	Changing clothes.	font=hand size=15
+OT10TIM.BIN/002	128,168,52,34	black	ん？	Hm?	
+OT10TIM.BIN/003	130,164,95,36	white	しまだ！	An island!	
+OT10TIM.BIN/004	55,85,225,65	C8F020	みるな	Don't look!	pad=8 size=44
+OT10TIM.BIN/005	none
+OT32TIM.BIN/000	none
+OT32TIM.BIN/001	none
+OT32TIM.BIN/002	none
+OT32TIM.BIN/003	none
+OT32TIM.BIN/004	none
+OT37TIM.BIN/000	10,48,272,125	white	ねがいが{n}かなった！	My wish{n}came true!	pad=8 font=hand size=26 outline=none to=20,72,215,90
+OT39TIM.BIN/000	none
+OT39TIM.BIN/001	none
+OT39TIM.BIN/002	none
+OT39TIM.BIN/003	none
+OT39TIM.BIN/004	none
+OT50TIM.BIN/000	78,14,152,32	7040C8	おといじり	Sound Poking	
+OT50TIM.BIN/000	80,46,155,38	black	それぞれボタンをおすと{n}いろいろおとがでるよ！	Press each button{n}for all kinds of sounds!	
+OT50TIM.BIN/000	56,206,210,22	black	-やめるときはSTARTボタン-	-Press START to quit-	
+PENKARA1.BIN/000	62,42,122,22	white	みんなでうたおう	Let's all sing	
+PENKARA1.BIN/000	60,64,125,32	white	ペンギン	PENGUIN	
+PENKARA1.BIN/000	155,114,120,36	white	さくしさっきょく{n}あきもときつね	Words and music{n}Akimoto Kitsune	
+PENKARA1.BIN/001	none
+PENKARA1.BIN/002	none
+PENKARA1.BIN/003	none
+PENKARA2.BIN/000	60,39,130,18	white	みんなでうたおう！	Let's all sing!	outline=506058
+PENKARA2.BIN/000	60,64,152,28	white	ペンギン２	PENGUIN 2	outline=506058
+PENKARA2.BIN/000	165,148,120,38	white	さくしさっきょく{n}あきもときつね	Words and music{n}Akimoto Kitsune	
+PENKARA2.BIN/001	none
+PENKARA2.BIN/002	none
+PENKARA2.BIN/003	none
+PENKARA3.BIN/000	134,119,150,92	white	みんなでうたおう{n}ペンギン３{n}さくしさっきょく{n}あきもときつね	Let's all sing{n}PENGUIN 3{n}Words and music{n}Akimoto Kitsune	outline=505858
+PENKARA3.BIN/001	none
+PENKARA3.BIN/002	none
+PENKARA3.BIN/003	none
+SAVEBG.BIN/000	168,177,114,24	black	セーブしちゃう	Save it	shadow
+SAVEBG.BIN/000	168,200,114,24	black	やっぱりやめる	Never mind	shadow
+SAVEBG.BIN/000	180,62,56,26	black	セーブ	Save	
+SAVEBG.BIN/001	168,177,114,24	black	ロードしちゃう	Load it	shadow
+SAVEBG.BIN/001	168,200,114,24	black	やっぱりやめる	Never mind	shadow
+SAVEBG.BIN/001	190,48,56,34	00D000	ロード	Load	
+SAVEBG.BIN/002	none
+SENKOTIM.BIN/000	none
+SENKOTIM.BIN/001	none
+SENKOTIM.BIN/002	none
+SENKOTIM.BIN/003	none
+SENKOTIM.BIN/004	none
+SENKOTIM.BIN/005	none
+SENKOTIM.BIN/006	none
+SENKOTIM.BIN/007	none
+SENKOTIM.BIN/008	none
+SENKOTIM.BIN/009	none
+SENKOTIM.BIN/010	none
+SENKOTIM.BIN/011	none
+SENKOTIM.BIN/012	none
+SENKOTIM.BIN/013	none
+STAFF.BIN/000	none
+STAFF.BIN/001	none
+STAFF.BIN/002	none
+STAFF.BIN/003	none
+STAFF.BIN/004	none
+STAFF.BIN/005	none
+STAFF.BIN/006	none
+TVCM.BIN/000	none
+TVCM.BIN/001	none
+TVCM.BIN/002	none
+TVCM.BIN/003	none
+TVCM.BIN/004	none
+TVCM.BIN/005	none
+TVCM.BIN/006	none
+TVCM.BIN/007	none
+TVCM.BIN/009	none
+TVCM.BIN/010	none
+TVCM.BIN/011	none
+TVBG.BIN/000	18,14,50,16	black	がめん	-	
+TVBG.BIN/000	148,14,66,16	black	ごうせい	-	
+TVBG.BIN/000	18,28,225,24	black	画面はハメコミ合成です	This screen is a composite	
+TVBG.BIN/000	240,208,50,26	white	もどる	Back	
+TVCM.BIN/008	8,63,95,16	white	スタジオ エッグ	Studio Egg	
+TVCM.BIN/012	none
+TVCM.BIN/014	none
+TVCM.BIN/013	10,27,42,16	503068	こちら	Here	
+TVCM.BIN/015	43,15,24,44	8C1818	迎春	Happy{n}New Year	to=4,6,60,30
+TVCM.BIN/016	60,2,32,74	black	脱力系{n}ＣＧの老舗	Slacker CG{n}for ages	to=2,4,64,36
+TVCM.BIN/017	12,8,22,66	black	秋元きつね	Akimoto{n}Kitsune	to=2,55,66,24
+TVCM.BIN/017	72,2,34,76	black	今年もよろしく{n}お願い致します	Best wishes{n}again this year	to=4,1,100,20 align=c outline=none

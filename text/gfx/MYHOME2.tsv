@@ -1,0 +1,121 @@
+GKDN.BIN/000	110,85,195,70	red	せがれ、{n}がんばったわね	Sonny,{n}nice going.	
+GMAP.BIN/000	110,85,195,70	red	せがれ、{n}がんばったわね	Sonny,{n}nice going.	
+GMAP.BIN/002	100,80,170,26	yellow	ママがおしえる	Mom explains:	
+GMAP.BIN/002	90,108,215,70	blue	ワープマップの{n}つかいかた	How to use{n}the Warp Map	
+GMAP.BIN/003	60,15,240,75	blue	セケンを{n}あるいてるとき	When in town,{n}press the	pad=5
+GMAP.BIN/003	168,164,135,36	blue	をおします	button.	
+GMAP.BIN/006	108,32,160,46	blue	わかった？	Got it?	
+GMAP.BIN/006	148,138,100,24	blue	ボチボチね	Take it slow.	
+GKDN.BIN/001	112,85,190,34	orange	ノリモノを	Have a Ride	tol=100 pad=5
+GKDN.BIN/001	112,120,190,36	red	あげましょう	on me!	
+GKDN.BIN/002	40,12,62,34	purple	やま	Mountain	to=22,14,100,26
+GKDN.BIN/002	163,12,66,34	purple	ふすま	Door	to=165,14,70,26
+GKDN.BIN/002	112,55,65,38	purple	への	's	
+GKDN.BIN/002	220,55,32,38	purple	が	has	
+GKDN.BIN/002	148,110,145,38	purple	うまれたヨ！	been born!	
+GMAP.BIN/001	112,88,190,34	orange	べんりモノを	Have a Gadget	tol=100 pad=5
+GMAP.BIN/001	128,122,170,36	red	あげましょう	on me!	
+GMAP.BIN/004	15,18,150,32	yellow	いきたい	-	
+GMAP.BIN/004	10,18,300,55	blue	いきたいモノをえらんで{n}○ボタンでワープよ！	Pick a spot, press{n}○ to warp!	size=24 to=10,18,300,48
+GMAP.BIN/005	60,18,170,26	green	いじってないモノ	-	
+GMAP.BIN/005	12,12,300,62	blue	まだいじってないモノは{n}ワープできません	Untouched things{n}can't be warped to.	
+GMM.BIN/000	110,85,195,70	red	せがれ、{n}がんばったわね	Sonny,{n}nice going.	
+GMM.BIN/001	112,85,190,34	orange	もぐりモノを	Have a Diver	tol=100 pad=5
+GMM.BIN/001	128,120,170,36	red	あげましょう	on me!	
+GMM.BIN/002	40,12,70,34	48E0A0	うみ	Sea	to=30,14,70,26
+GMM.BIN/002	163,12,66,34	48E0A0	ふすま	Door	to=165,14,70,26
+GMM.BIN/002	112,55,65,38	48E0A0	への	's	
+GMM.BIN/002	220,55,32,38	48E0A0	が	has	
+GMM.BIN/002	148,110,145,38	48E0A0	うまれたヨ！	been born!	
+GMMZ.BIN/000	110,85,195,70	5048E0	せがれ、{n}がんばったわね	Sonny,{n}nice going.	
+GMMZ.BIN/001	112,85,190,34	A040E0	ほりモノを	Have a Digger	tol=100 pad=5
+GMMZ.BIN/001	118,120,190,36	5048E0	あげましょう	on me!	
+GMMZ.BIN/002	40,12,70,34	F8B820	つち	Earth	to=30,14,70,26
+GMMZ.BIN/002	163,12,66,34	F8B820	ふすま	Door	to=165,14,70,26
+GMMZ.BIN/002	112,55,65,38	F8B820	への	's	
+GMMZ.BIN/002	220,55,32,38	F8B820	が	has	
+GMMZ.BIN/002	148,110,145,38	F8B820	うまれたヨ！	been born!	
+GPG.BIN/000	110,85,195,70	5048E0	せがれ、{n}がんばったわね	Sonny,{n}nice going.	
+GPG.BIN/001	112,85,190,34	A040E0	とびモノを	Have a Flyer	tol=100 pad=5
+GPG.BIN/001	118,120,190,36	5048E0	あげましょう	on me!	
+GPG.BIN/002	118,55,120,52	F01860	あいつす！	That guy!	font=hand
+GPG.BIN/003	18,40,155,95	C070F0	こえが{n}ちいさーい！！	His voice{n}is so tiny!!	font=hand to=12,40,150,70
+GPG.BIN/004	65,35,220,90	F01860	あいつす！	That guy!	font=hand to=65,30,200,62
+GPG.BIN/005	18,48,150,120	C070F0	まだ{n}げんきを{n}だせないん！！	He still{n}lacks pep!!	font=hand to=12,45,130,80
+GPG.BIN/006	none
+GPG.BIN/007	40,12,70,34	F86018	そら	Sky	to=30,14,70,26
+GPG.BIN/007	163,12,66,34	F86018	ふすま	Door	to=165,14,70,26
+GPG.BIN/007	112,55,65,38	F86018	への	's	
+GPG.BIN/007	220,55,32,38	F86018	が	has	
+GPG.BIN/007	148,110,145,38	F86018	うまれたヨ！	been born!	
+GUKW1.BIN/000	122,42,148,34	6030F0	うきモノを	A Floater	
+GUKW1.BIN/000	120,74,182,104	black	あげるから、{n}くだんを{n}よびなさい	is yours if{n}you call{n}Kudan.	
+GUKW1.BIN/001	42,50,150,36	black	なんでー？	Why~?	
+GUKW1.BIN/001	14,148,140,38	black	いいから。	Just do it.	
+GUKW1.BIN/002	42,78,148,68	black	おーい、{n}くだーん！	Hey,{n}Kudaaan!	
+GUKW1.BIN/003	52,48,115,50	black	なんだよ！{n}うっせーなぁ	What is it!{n}Quit yelling.	
+GUKW1.BIN/003	216,60,82,22	black	ちょっときて。	Come here{n}a sec.	to=205,60,100,36
+GUKW1.BIN/004	14,16,155,62	black	せがれ、{n}くだんのあたまを{n}たたきなさい	Sonny,{n}smack Kudan{n}on the head.	
+GUKW1.BIN/004	55,108,75,26	black	なに！？	What!?	
+GUKW1.BIN/004	234,66,62,22	black	はーい	Okay~	
+GUKW2.BIN/000	80,24,162,36	28B0E0	いのりなさい	Pray.	
+GUKW2.BIN/001	none
+GUKW2.BIN/002	35,42,210,45	F8A020	なにをいのるの？	What are you{n}praying for?	font=hand
+GUKW2.BIN/003	40,24,240,34	28B0E0	だまっていのりなさい	Be quiet and pray.	
+GUKW2.BIN/004	25,30,270,60	F8A020	おこづかいが{n}アップしますように	Please let my{n}allowance go up!	font=hand
+GUKW2.BIN/005	35,12,70,34	F82878	うちゅう	Space	to=30,14,70,26
+GUKW2.BIN/005	163,12,66,34	F82878	ふすま	Door	to=165,14,70,26
+GUKW2.BIN/005	112,55,65,38	F82878	への	's	
+GUKW2.BIN/005	220,55,32,38	F82878	が	has	
+GUKW2.BIN/005	148,110,145,38	F82878	うまれたヨ！	been born!	
+HS9A.BIN/000	236,12,50,190	10D8E8	せがれ！！	Sonny!!	to=112,16,110,30
+HS9A.BIN/000	176,12,60,225	white	ゆめのふすまが{n}みえたわヨ！	I see the Dream{n}Door, y'know!	to=108,48,190,42
+HS9A.BIN/001	140,38,155,62	white	ありゃ！？{n}ママ・・・	Huh!?{n}Mom...	
+HS9A.BIN/002	96,18,208,60	white	ずいぶんおおきく{n}なっちゃったね	You've gotten{n}really big, huh.	
+HS9A.BIN/003	34,34,68,24	white	せがれ、	Sonny,	size=15
+HS9A.BIN/003	166,54,140,44	white	そんなことは{n}いいから・・・	Never mind{n}that...	size=15
+HS9A.BIN/004	16,28,200,54	white	ゆめのふすまを{n}みつけにいきなさい	Go find the{n}Dream Door.	
+HS9A.BIN/004	152,152,80,24	white	わかったよ	Okay.	
+HS9BG.BIN/000	124,62,175,46	white	ゆめのふすまで{n}むすめさんにあえるわ。	You'll meet a girl{n}in the Dream Door.	
+HS9BG.BIN/001	138,16,52,18	3030F0	いっぴき	-	
+HS9BG.BIN/001	146,30,50,34	red	匹	-	
+HS9BG.BIN/001	38,28,244,36	7010F0	こどもが1匹うまれた	One kid was born!	
+HS9BG.BIN/002	98,104,125,32	7010F0	ごくろうさん	Nice work.	
+HS9BG.BIN/003	146,56,26,126	white	いじりおわり	Poking's Over	to=12,22,135,40
+HS9BG.BIN/004	108,46,82,40	3030F0	ひゃくはっぴき108匹	-	
+HS9BG.BIN/004	18,24,282,66	F01058	ぜんぶハナマルだから{n}こどもが108匹うまれたんだ	Everything earned a gold star,{n}so 108 kids were born!	
+HS9BG.BIN/004	100,174,62,20	black	なんでー？	Why~?	
+HS9BG.BIN/004	164,171,52,20	black	いいのっ！	It's fine!	
+HS9BG.BIN/005	60,106,200,30	F01058	おつかれさまでしたー	Nice work, everyone!	
+HS9BG.BIN/006	108,142,126,28	white	いじりおわり	Poking's Over	
+HS9D.BIN/000	26,22,186,52	white	ここ、{n}なんにもないんだね	There's nothing{n}here, is there?	
+HS9D.BIN/001	136,38,160,58	pink	そうなの。{n}さびしかったわ	Yes. It was{n}so lonely.	
+HS9D.BIN/001	104,124,76,28	white	そっかー	I see.	
+HS9D.BIN/002	18,24,174,84	white	たのしいモノが{n}ふえたから{n}うちにおいでよ！	I've got more fun{n}stuff now, so{n}come over!	
+HS9D.BIN/002	220,78,70,44	pink	わぁ！{n}ホント！？	Wow!{n}Really!?	
+HS9D.BIN/003	14,18,266,56	white	じゃあボクは{n}さきにかえってまってるヨ	Then I'll go home{n}first and wait for you!	
+HS9D.BIN/003	140,142,130,44	pink	わかった。{n}あとでいくわ！	Okay.{n}I'll come later!	
+HS9F.BIN/000	112,22,52,34	black	せがれ	Sonny	to=112,26,52,24
+HS9F.BIN/000	164,42,40,24	black	へ。	-	
+HS9F.BIN/000	16,80,24,32	black	ママ	Mom	to=0,86,38,22
+HS9F.BIN/000	56,78,245,54	black	はおおきくなったので{n}ひっこしました	got too big, so{n}she moved out.	
+HS9F.BIN/000	68,150,50,36	black	むすめ{n}さん	Girl	to=66,156,44,22
+HS9F.BIN/000	144,138,156,34	black	となかよくね！	Be friends!	
+HS9F.BIN/001	56,32,134,54	pink	せがれ！{n}どうしたの？	Sonny!{n}What's wrong?	
+HS9F.BIN/002	58,80,114,30	white	ママが・・・	Mom is...	
+HS9F.BIN/003	48,38,224,32	white	そしてラブラブになった	And then they got{n}all lovey-dovey.	to=40,34,240,44
+HS9F.BIN/004	78,40,162,28	black	そしてつぎのあさ	The next morning	to=60,38,200,30
+HSEX.BIN/000	96,34,136,32	F0C040	ただいま！	I'm home!	
+HSEX.BIN/000	40,84,162,28	40D8D0	おかえりなさい！	Welcome back!	
+HSEX.BIN/001	94,22,86,34	red	はなまる	-	
+HSEX.BIN/001	138,46,82,16	5040E0	ひゃくななひき	-	
+HSEX.BIN/001	134,58,170,30	red	107匹	-	
+HSEX.BIN/001	14,22,292,68	7020E0	ぜんぶはなまるなので{n}こどもが107匹うまれた	Full marks on everything,{n}so 107 kids were born!	to=14,24,290,60
+HSEX.BIN/002	62,42,196,66	black	これでせがれ、{n}子ボンノー108匹	Now Sonny's a{n}proud papa of 108!	
+HSEX.BIN/002	160,108,66,22	black	イェーイ	Yay!	
+HSEX.BIN/003	56,26,138,36	F0D060	ただいま！	I'm home!	
+HSEX.BIN/003	118,128,164,30	40D0C8	おかえりなさい！	Welcome back!	
+MQ.BIN/000	108,44,174,52	F08060	やったね！	You did it!	
+MQ.BIN/000	76,106,228,102	FFF020	アタリ！！	WIN!!	
+MQ.BIN/001	136,38,148,58	F08848	ざんねん！	Too bad!	
+MQ.BIN/001	96,108,190,96	F89050	ハズレ！！	MISS!!	

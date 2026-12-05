@@ -1,0 +1,47 @@
+T0102.BIN/000	20,16,235,118	black	ママのむすめー！	Mom's daughter!	font=hand to=15,20,230,50
+T0102.BIN/001	22,136,64,24	black	ん！？	Huh!?	font=hand
+T0102.BIN/002	118,20,185,100	red	ママにむかって{n}「うえめー」とは{n}なにごとです！	How dare you say{n}"Mom's a dog-ter"{n}to my face!	font=hand
+T0102.BIN/003	22,38,190,50	black	ききまちがいダヨ	You misheard!	font=hand
+T0102.BIN/003	155,98,145,34	red	ちゃんときいてました！	I heard you{n}perfectly well!	font=hand
+T0102.BIN/003	28,152,76,26	red	いいえ	No.	font=hand
+T0102.BIN/004	16,24,222,28	black	「むすめ」っていったのに	I said "daughter"...	font=hand
+T0102.BIN/004	42,56,260,70	red	またそうやっていいわけして！{n}まったくアンタってこは…	There you go, making{n}excuses again! Honestly,{n}you're such a...	font=hand
+T0102.BIN/004	62,132,54,20	black	ちがうョ	-	
+T0102.BIN/004	14,138,52,62	red	ち	No!	font=hand to=8,150,60,36
+T0102.BIN/004	78,194,136,28	red	こまったこね！	What a handful!	font=hand
+T0103.BIN/000	138,30,150,62	white	ボクのママは{n}キリンだよ	My Mom is{n}a giraffe.	
+T0103.BIN/002	156,190,76,24	white	でかいね	Big, huh.	
+T0103.BIN/003	112,26,100,40	white	へー	Wow~	
+T0103.BIN/001	200,40,60,34	pink	んこ	-	tol=100
+T0103.BIN/001	128,20,174,82	white	だから{n}ママのうんこは{n}こんなの。	So Mom's poop{n}looks like{n}this.	
+T0104.BIN/000	176,16,54,188	5A3010	「せがれのむすこは{n}こうしてうまれます	This is how{n}Sonny's son{n}is born.	to=150,40,160,72
+T0104.BIN/001	22,18,60,92	black	いやぁ、{n}てれるなぁ	Aw, how{n}embarrassing~	font=hand to=4,12,98,44
+T0104.BIN/001	236,50,30,62	black	ふふふ	Hehe	font=hand to=248,48,66,24
+T0104.BIN/001	138,18,42,206	5A3010	おおきくなって{n}ふたりがさいかいします	They grow up and{n}the two meet again.	to=104,10,140,64
+T0104.BIN/002	34,14,48,66	3060D0	超	-	
+T0104.BIN/002	36,14,46,206	5A3010	超ラブラブになります	become super lovey-dovey	to=82,6,232,26
+T0104.BIN/002	256,26,28,76	5A3010	ふたりは	The two	to=14,6,66,26
+T0104.BIN/003	60,26,40,84	black	うまれたヨ	He's born!	font=hand to=14,28,90,28
+T0104.BIN/003	230,32,50,152	5A3010	むすこの{n}たんじょうです	A son{n}is born!	to=218,40,98,50
+T0104.BIN/004	212,32,62,168	5A3010	このゲームを{n}さいごまでいじれば{n}みられます	Play this game{n}to the end and{n}you'll see it.	to=162,30,148,80
+T0105.BIN/000	30,30,168,66	black	むすめさん{n}なにしてるのかな…	I wonder what{n}the girl is doing...	font=hand
+T0105.BIN/001	60,30,208,64	black	ハクショーーン！	ACHOO!!	
+T0105.BIN/002	98,16,210,104	black	あら。だれか{n}うわさしてる。{n}せがれかしら…	Oh my. Someone's{n}talking about me.{n}Is it Sonny...?	font=hand
+T0105.BIN/003	36,38,225,64	black	ハクショーーン！	ACHOO!!	
+T0105.BIN/004	24,26,118,34	black	むすめさんかな…	Is it the{n}girl...?	font=hand to=24,22,110,40
+T0105.BIN/004	188,28,110,32	black	ハクショーン！	ACHOO!	
+T0105.BIN/004	26,138,118,30	black	ハクショーン！	ACHOO!	to=20,132,118,26
+T0105.BIN/004	176,138,122,40	black	せがれ{n}かしら…	Is it{n}Sonny...?	font=hand
+T0106.BIN/000	204,38,34,38	red	＊	-	
+T0106.BIN/000	110,114,22,24	red	＊	-	
+T0106.BIN/000	22,38,276,38	7020D0	せがれのう＊こ！！	Sonny's po*p!!	
+T0106.BIN/000	58,96,196,70	black	さてもんだいです。{n}この「＊」には{n}なにがはいるでしょう	Now, a quiz.{n}What goes into{n}this "*"?	
+T0106.BIN/000	36,201,182,24	F02870	10びょうかんがえてから	Think for 10 seconds, then	to=36,201,182,24 pad=1
+T0106.BIN/001	124,24,70,26	red	こたえ	Answer	
+T0106.BIN/001	30,48,96,52	black	せがれのう	Behind Sonny,	to=30,50,140,26
+T0106.BIN/001	76,82,200,106	red	しろの2つみぎの{n}3つまえのすぐみぎの{n}うしろの4つひだりの{n}まえの2つうしろは{n}へんなおんなの	2 to the right,{n}3 forward, 1 right, 1 back,{n}4 left, 2 forward, 2 back{n}is a weird	
+T0106.BIN/001	214,166,56,34	black	こ！！	girl!!	to=176,168,100,28
+T0106.BIN/001	120,200,90,24	F02870	おぼえたら	Memorize it, then	to=98,200,110,24 pad=1
+T0106.BIN/002	none
+T0106.BIN/003	30,16,262,66	F8E020	せがれのうしろの2つみぎの{n}3つまえのすぐみぎのうしろの{n}4つひだりのまえの2つうしろ	Behind Sonny, 2 to the right,{n}3 forward, 1 right, 1 back,{n}4 left, 2 forward, 2 back	
+T0106.BIN/004	none

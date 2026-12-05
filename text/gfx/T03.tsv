@@ -1,0 +1,144 @@
+T0301.BIN/000	60,78,200,30	black	キミにぴったりの	Let me show you	shadow
+T0301.BIN/000	60,106,125,30	7A14F0	おとこのこ	the boy	shadow pad=3
+T0301.BIN/000	180,106,26,30	black	を	-	shadow
+T0301.BIN/000	60,132,200,32	black	おみせしましょう	perfect for you	shadow
+T0301.BIN/001	210,22,95,168	7030F0	ハカマの{n}おうさま	Hakama{n}King	align=c valign=c pad=6
+T0302.BIN/000	60,78,200,30	black	キミにぴったりの	Let me show you	shadow
+T0302.BIN/000	60,106,125,30	7A14F0	おとこのこ	the boy	shadow pad=3
+T0302.BIN/000	180,106,26,30	black	を	-	shadow
+T0302.BIN/000	60,132,200,32	black	おみせしましょう	perfect for you	shadow
+T0302.BIN/001	225,25,75,170	F0205A	ハカマの{n}おうマン	Hakama{n}Kingman	align=c valign=c pad=6
+T0302.BIN/001	168,35,32,70	blue	ヨロシク	Nice to{n}meet you	to=190,20,60,50 pad=5
+T0303.BIN/000	60,78,200,30	black	キミにぴったりの	Let me show you	shadow
+T0303.BIN/000	60,106,125,30	7A14F0	おとこのこ	the boy	shadow pad=3
+T0303.BIN/000	180,106,26,30	black	を	-	shadow
+T0303.BIN/000	60,132,200,32	black	おみせしましょう	perfect for you	shadow
+T0303.BIN/001	240,20,70,180	10C050	ハカマの{n}おうタマ	Hakama{n}King{n}Tama	align=c valign=c pad=6 to=222,20,88,170
+T0303.BIN/001	50,40,70,30	black	たま！	Tama!	size=16 pad=5
+T0303.BIN/001	183,42,28,42	black	にゃん	Meow	to=183,45,45,25 pad=5
+T0304.BIN/000	60,78,200,30	black	キミにぴったりの	Let me show you	shadow
+T0304.BIN/000	60,106,125,30	7A14F0	おとこのこ	the boy	shadow pad=3
+T0304.BIN/000	180,106,26,30	black	を	-	shadow
+T0304.BIN/000	60,132,200,32	black	おみせしましょう	perfect for you	shadow
+T0304.BIN/001	210,18,85,150	2060F0	ハカマの{n}おうじさま	Hakama{n}Prince	align=c valign=c pad=6
+T0304.BIN/001	60,36,26,48	black	ハロー	Hello	to=40,35,60,25 pad=5
+T0305.BIN/000	60,78,200,30	black	キミにぴったりの	Let me show you	shadow
+T0305.BIN/000	60,106,125,30	7A14F0	おとこのこ	the boy	shadow pad=3
+T0305.BIN/000	180,106,26,30	black	を	-	shadow
+T0305.BIN/000	60,132,200,32	black	おみせしましょう	perfect for you	shadow
+T0305.BIN/001	40,22,70,128	2040E0	ハカマの{n}おうじマン	Hakama{n}Princeman	align=c valign=c pad=6 to=10,22,95,125
+T0306.BIN/000	60,78,200,30	black	キミにぴったりの	Let me show you	shadow
+T0306.BIN/000	60,106,125,30	7A14F0	おとこのこ	the boy	shadow pad=3
+T0306.BIN/000	180,106,26,30	black	を	-	shadow
+T0306.BIN/000	60,132,200,32	black	おみせしましょう	perfect for you	shadow
+T0306.BIN/001	122,15,150,52	3020E0	ハカマの{n}おうじタマ	Hakama{n}Prince Tama	align=c valign=c pad=6
+T0307.BIN/000	60,78,200,30	black	キミにぴったりの	Let me show you	shadow
+T0307.BIN/000	60,106,125,30	7A14F0	おとこのこ	the boy	shadow pad=3
+T0307.BIN/000	180,106,26,30	black	を	-	shadow
+T0307.BIN/000	60,132,200,32	black	おみせしましょう	perfect for you	shadow
+T0307.BIN/001	45,28,60,125	A03000	ハカマの{n}おじさま	Hakama{n}Uncle	align=c valign=c pad=6 to=10,25,90,125 shadow
+T0308.BIN/000	60,78,200,30	black	キミにぴったりの	Let me show you	shadow
+T0308.BIN/000	60,106,125,30	7A14F0	おとこのこ	the boy	shadow pad=3
+T0308.BIN/000	180,106,26,30	black	を	-	shadow
+T0308.BIN/000	60,132,200,32	black	おみせしましょう	perfect for you	shadow
+T0308.BIN/001	210,22,60,145	A03000	ハカマの{n}おじマン	Hakama{n}Uncleman	align=c valign=c pad=6 to=205,20,100,140 shadow
+T0308.BIN/001	58,38,32,68	black	さあ{n}こい！	Come{n}on!	to=55,38,50,50 pad=5
+T0309.BIN/000	60,78,200,30	black	キミにぴったりの	Let me show you	shadow
+T0309.BIN/000	60,106,125,30	7A14F0	おとこのこ	the boy	shadow pad=3
+T0309.BIN/000	180,106,26,30	black	を	-	shadow
+T0309.BIN/000	60,132,200,32	black	おみせしましょう	perfect for you	shadow
+T0309.BIN/001	162,22,60,148	B01010	ハカマの{n}おじタマ	Hakama{n}Uncle Tama	align=c valign=c pad=6 to=155,25,150,140 shadow
+T0310.BIN/000	42,82,175,30	black	キミのもとめる	Your ideal	to=45,82,170,32 align=l size=26 shadow pad=5
+T0310.BIN/000	42,113,125,33	FF5010	おとこのこ	boy	to=45,112,60,34 align=l size=26 shadow pad=3
+T0310.BIN/000	160,113,125,33	black	はコレだ！	is this one!	to=102,112,180,34 align=l size=26 shadow pad=3
+T0310.BIN/001	225,22,70,152	2030E0	はくばの{n}おうさま	White{n}Horse{n}King	align=c valign=c pad=6 to=208,25,95,130
+T0311.BIN/000	42,82,175,30	black	キミのもとめる	Your ideal	to=45,82,170,32 align=l size=26 shadow pad=5
+T0311.BIN/000	42,113,125,33	FF5010	おとこのこ	boy	to=45,112,60,34 align=l size=26 shadow pad=3
+T0311.BIN/000	160,113,125,33	black	はコレだ！	is this one!	to=102,112,180,34 align=l size=26 shadow pad=3
+T0311.BIN/001	30,28,170,32	F01880	はくばの{n}おうマン	White Horse{n}Kingman	align=c valign=c pad=6
+T0311.BIN/001	240,60,48,30	black	ヒヒーン	Neigh!	pad=5
+T0312.BIN/000	42,82,175,30	black	キミのもとめる	Your ideal	to=45,82,170,32 align=l size=26 shadow pad=5
+T0312.BIN/000	42,113,125,33	FF5010	おとこのこ	boy	to=45,112,60,34 align=l size=26 shadow pad=3
+T0312.BIN/000	160,113,125,33	black	はコレだ！	is this one!	to=102,112,180,34 align=l size=26 shadow pad=3
+T0312.BIN/001	240,20,60,140	6030E0	はくばの{n}おうタマ	White Horse{n}King Tama	align=c valign=c pad=6 to=4,4,88,46
+T0312.BIN/001	92,20,62,24	black	ニャー	Meow	to=92,20,60,24 pad=5
+T0313.BIN/000	42,82,175,30	black	キミのもとめる	Your ideal	to=45,82,170,32 align=l size=26 shadow pad=5
+T0313.BIN/000	42,113,125,33	FF5010	おとこのこ	boy	to=45,112,60,34 align=l size=26 shadow pad=3
+T0313.BIN/000	160,113,125,33	black	はコレだ！	is this one!	to=102,112,180,34 align=l size=26 shadow pad=3
+T0313.BIN/001	232,22,60,170	F01070	はくばの{n}おうじさま	White{n}Horse{n}Prince	align=c valign=c pad=6 to=215,25,92,150
+T0314.BIN/000	42,82,175,30	black	キミのもとめる	Your ideal	to=45,82,170,32 align=l size=26 shadow pad=5
+T0314.BIN/000	42,113,125,33	FF5010	おとこのこ	boy	to=45,112,60,34 align=l size=26 shadow pad=3
+T0314.BIN/000	160,113,125,33	black	はコレだ！	is this one!	to=102,112,180,34 align=l size=26 shadow pad=3
+T0314.BIN/001	82,28,55,125	000000	はくばの{n}おうじマン	White Horse{n}Princeman	align=c valign=c pad=6 to=5,28,125,125
+T0315.BIN/000	42,82,175,30	black	キミのもとめる	Your ideal	to=45,82,170,32 align=l size=26 shadow pad=5
+T0315.BIN/000	42,113,125,33	FF5010	おとこのこ	boy	to=45,112,60,34 align=l size=26 shadow pad=3
+T0315.BIN/000	160,113,125,33	black	はコレだ！	is this one!	to=102,112,180,34 align=l size=26 shadow pad=3
+T0315.BIN/001	235,22,65,155	1030E0	はくばの{n}おうじタマ	White{n}Horse{n}Prince{n}Tama	align=c valign=c pad=6 to=215,20,92,150
+T0316.BIN/000	42,82,175,30	black	キミのもとめる	Your ideal	to=45,82,170,32 align=l size=26 shadow pad=5
+T0316.BIN/000	42,113,125,33	FF5010	おとこのこ	boy	to=45,112,60,34 align=l size=26 shadow pad=3
+T0316.BIN/000	160,113,125,33	black	はコレだ！	is this one!	to=102,112,180,34 align=l size=26 shadow pad=3
+T0316.BIN/001	32,20,68,128	F01060	はくばの{n}おじさま	White Horse{n}Uncle	align=c valign=c pad=4 to=3,5,150,50
+T0317.BIN/000	42,82,175,30	black	キミのもとめる	Your ideal	to=45,82,170,32 align=l size=26 shadow pad=5
+T0317.BIN/000	42,113,125,33	FF5010	おとこのこ	boy	to=45,112,60,34 align=l size=26 shadow pad=3
+T0317.BIN/000	160,113,125,33	black	はコレだ！	is this one!	to=102,112,180,34 align=l size=26 shadow pad=3
+T0317.BIN/001	235,20,65,155	108020	はくばの{n}おじマン	White{n}Horse{n}Uncleman	align=c valign=c pad=6 to=225,20,85,150
+T0318.BIN/000	42,82,175,30	black	キミのもとめる	Your ideal	to=45,82,170,32 align=l size=26 shadow pad=5
+T0318.BIN/000	42,113,125,33	FF5010	おとこのこ	boy	to=45,112,60,34 align=l size=26 shadow pad=3
+T0318.BIN/000	160,113,125,33	black	はコレだ！	is this one!	to=102,112,180,34 align=l size=26 shadow pad=3
+T0318.BIN/001	250,18,50,180	000000	はくばの{n}おじタマ	White{n}Horse{n}Uncle{n}Tama	align=c valign=c pad=6 to=235,20,72,170
+T0319.BIN/000	32,98,230,26	black	キミがえらんだサイコウの	Meet the best	to=35,98,220,30 align=l size=22 valign=t shadow pad=5
+T0319.BIN/000	32,119,100,30	FF0090	おとこのこ	boy	to=35,122,60,30 align=l size=24 shadow pad=2
+T0319.BIN/000	125,127,170,22	black	をしょうかいしよう	you picked!	to=85,122,200,30 align=l size=24 shadow pad=2
+T0319.BIN/000	195,114,105,14	black	をしょうかいしよう	-	shadow pad=3
+T0319.BIN/001	245,22,60,175	F01060	やくばの{n}おうさま	Town{n}Hall{n}King	align=c valign=c pad=6 to=240,22,66,175
+T0319.BIN/001	52,56,90,45	black	おまたせ{n}しました	Sorry for{n}the wait!	pad=5
+T0320.BIN/000	32,98,230,26	black	キミがえらんだサイコウの	Meet the best	to=35,98,220,30 align=l size=22 valign=t shadow pad=5
+T0320.BIN/000	32,119,100,30	FF0090	おとこのこ	boy	to=35,122,60,30 align=l size=24 shadow pad=2
+T0320.BIN/000	125,127,170,22	black	をしょうかいしよう	you picked!	to=85,122,200,30 align=l size=24 shadow pad=2
+T0320.BIN/000	195,114,105,14	black	をしょうかいしよう	-	shadow pad=3
+T0320.BIN/001	245,22,55,155	D020C0	やくばの{n}おうマン	Town{n}Hall{n}Kingman	align=c valign=c pad=6 to=240,20,66,160
+T0320.BIN/001	148,82,70,26	black	できた！	Done!	pad=5
+T0321.BIN/000	32,98,230,26	black	キミがえらんだサイコウの	Meet the best	to=35,98,220,30 align=l size=22 valign=t shadow pad=5
+T0321.BIN/000	32,119,100,30	FF0090	おとこのこ	boy	to=35,122,60,30 align=l size=24 shadow pad=2
+T0321.BIN/000	125,127,170,22	black	をしょうかいしよう	you picked!	to=85,122,200,30 align=l size=24 shadow pad=2
+T0321.BIN/000	195,114,105,14	black	をしょうかいしよう	-	shadow pad=3
+T0321.BIN/001	28,38,110,55	7020E0	やくばの{n}おうタマ	Town Hall{n}King Tama	align=c valign=c pad=6
+T0322.BIN/000	32,98,230,26	black	キミがえらんだサイコウの	Meet the best	to=35,98,220,30 align=l size=22 valign=t shadow pad=5
+T0322.BIN/000	32,119,100,30	FF0090	おとこのこ	boy	to=35,122,60,30 align=l size=24 shadow pad=2
+T0322.BIN/000	125,127,170,22	black	をしょうかいしよう	you picked!	to=85,122,200,30 align=l size=24 shadow pad=2
+T0322.BIN/000	195,114,105,14	black	をしょうかいしよう	-	shadow pad=3
+T0322.BIN/001	255,18,50,160	E01010	やくばの{n}おうじさま	Town{n}Hall{n}Prince	align=c valign=c pad=6 to=252,18,58,165
+T0322.BIN/001	142,20,28,45	black	ハーイ	Hey!	pad=5
+T0322.BIN/001	110,32,30,95	black	できたよー	Done!	to=100,30,40,30 pad=5
+T0323.BIN/000	32,98,230,26	black	キミがえらんだサイコウの	Meet the best	to=35,98,220,30 align=l size=22 valign=t shadow pad=5
+T0323.BIN/000	32,119,100,30	FF0090	おとこのこ	boy	to=35,122,60,30 align=l size=24 shadow pad=2
+T0323.BIN/000	125,127,170,22	black	をしょうかいしよう	you picked!	to=85,122,200,30 align=l size=24 shadow pad=2
+T0323.BIN/000	195,114,105,14	black	をしょうかいしよう	-	shadow pad=3
+T0323.BIN/001	72,38,68,138	black	やくばは{n}ワタシに{n}まかせろ！	Leave Town{n}Hall to me!	to=8,55,135,70 pad=5
+T0323.BIN/001	262,18,45,150	F04010	やくばの{n}おうじマン	Town Hall{n}Princeman	align=c valign=c pad=6 to=5,5,140,45
+T0324.BIN/000	32,98,230,26	black	キミがえらんだサイコウの	Meet the best	to=35,98,220,30 align=l size=22 valign=t shadow pad=5
+T0324.BIN/000	32,119,100,30	FF0090	おとこのこ	boy	to=35,122,60,30 align=l size=24 shadow pad=2
+T0324.BIN/000	125,127,170,22	black	をしょうかいしよう	you picked!	to=85,122,200,30 align=l size=24 shadow pad=2
+T0324.BIN/000	195,114,105,14	black	をしょうかいしよう	-	shadow pad=3
+T0324.BIN/001	48,18,170,42	F01090	やくばの{n}おうじタマ	Town Hall{n}Prince Tama	align=c valign=c pad=6 shadow to=40,8,240,45
+T0324.BIN/001	255,68,18,26	black	ハイ	Yes!	to=250,66,45,26 pad=5
+T0324.BIN/001	78,68,60,24	black	コピー	Copy	pad=5
+T0325.BIN/000	32,98,230,26	black	キミがえらんだサイコウの	Meet the best	to=35,98,220,30 align=l size=22 valign=t shadow pad=5
+T0325.BIN/000	32,119,100,30	FF0090	おとこのこ	boy	to=35,122,60,30 align=l size=24 shadow pad=2
+T0325.BIN/000	125,127,170,22	black	をしょうかいしよう	you picked!	to=85,122,200,30 align=l size=24 shadow pad=2
+T0325.BIN/000	195,114,105,14	black	をしょうかいしよう	-	shadow pad=3
+T0325.BIN/001	248,22,40,160	4010E0	やくばの{n}おじさま	Town{n}Hall{n}Uncle	align=c valign=c pad=6 to=245,20,65,160
+T0325.BIN/001	48,42,24,75	blue	がんばれー	Go for it!	to=10,40,75,50 pad=5
+T0326.BIN/000	32,98,230,26	black	キミがえらんだサイコウの	Meet the best	to=35,98,220,30 align=l size=22 valign=t shadow pad=5
+T0326.BIN/000	32,119,100,30	FF0090	おとこのこ	boy	to=35,122,60,30 align=l size=24 shadow pad=2
+T0326.BIN/000	125,127,170,22	black	をしょうかいしよう	you picked!	to=85,122,200,30 align=l size=24 shadow pad=2
+T0326.BIN/000	195,114,105,14	black	をしょうかいしよう	-	shadow pad=3
+T0326.BIN/001	85,150,150,28	A020F0	やくばの{n}おじマン	Town Hall Uncleman	align=c valign=c pad=6 to=40,148,240,32
+T0326.BIN/001	88,48,142,26	black	なんのごようで…？	What do you need...?	to=70,48,190,24 pad=5
+T0326.BIN/001	215,88,90,36	black	いいえ{n}なにも…	No,{n}nothing...	to=212,88,90,40 size=15 pad=5
+T0327.BIN/000	32,98,230,26	black	キミがえらんだサイコウの	Meet the best	to=35,98,220,30 align=l size=22 valign=t shadow pad=5
+T0327.BIN/000	32,119,100,30	FF0090	おとこのこ	boy	to=35,122,60,30 align=l size=24 shadow pad=2
+T0327.BIN/000	125,127,170,22	black	をしょうかいしよう	you picked!	to=85,122,200,30 align=l size=24 shadow pad=2
+T0327.BIN/000	195,114,105,14	black	をしょうかいしよう	-	shadow pad=3
+T0327.BIN/001	225,22,70,148	1030E0	やくばの{n}おじタマ	Town{n}Hall{n}Uncle{n}Tama	align=c valign=c pad=6 to=225,22,80,148
+T0327.BIN/001	76,34,28,58	black	パソ？	PC?	to=65,45,40,25 pad=5
