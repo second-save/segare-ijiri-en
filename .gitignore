@@ -1,0 +1,12 @@
+rom/
+build/
+work/
+dist/
+release/
+.venv/
+__pycache__/
+tools/pcsx-redux/
+tools/armips
+*.state
+*.mcd
+.DS_Store
