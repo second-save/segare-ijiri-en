@@ -13,10 +13,21 @@
   that outgrows its sectors to the end of track 1 (CD-DA records shifted). Pilot: MYHOME HS1A.
   Graphics agents (docs/graphics-brief.md) translating per directory; `gfx.py todo DIR` / `check DIR`.
 
+- Scene script (2538 strings, text/script.tsv): all English, by agents (docs/script-brief.md), then a
+  shortening pass (docs/shorten-brief.md) and auto-restore of fuller wording where it fits.
+  `tools/script_codec.py`: new decoder at 0x80025FD4 (same size): BPE dictionary (244 codes, index at the old
+  table 0x80083790, entries in text holes or EXE slot gaps <0x80020000), 01 xx escape, FF/FE jumps (BASE/LOW
+  relative) for overflow tails and duplicate strings. Blocks keep start+size; list members shift. The text region
+  ends at 0x800CE678 (anim tables follow: rewriting them crashed with "AnimObj index range error").
+  Checks: `script_codec.py` self-test, `tools/check_decoder.py` (runs the patched MIPS decoder on every block).
+  `build.py --no-gfx` = 6 s build for text tests. Boot to house verified (no crash); script text not yet seen
+  in-game (needs a debug route).
+
 ## Next
-1. Graphics agents, remaining groups after wave 1 (MYHOME, MYHOME2+OPED+T01, ETC, T02+T03):
-   T04+T06+T12+T19, T07+T22+T23+T28+T30, T08+T14, T09, T10+T21, T11+T18, T13, T15+T16, T17+T32, T20+T36,
-   T24, T27, T35+T40, T39+T25. Then build + visual QA of in-game shots.
+1. Graphics: all groups dispatched; done: MYHOME MYHOME2 OPED T01-T04 T06 T08 T10-T19 T21 T32 ETC.
+   Agents report: erase grows along connected same-colour strokes (eats outlines; T2115 left Japanese) -> add
+   a no-grow option, then revisit; 3D/painted lettering left Japanese (listed in agent reports).
+   Then full build (all images re-render: gfx.py changed) + visual QA.
 2. FMV (239 STR, ~468 MB, intro and many scenes are text panels): needs an MDEC re-encoder. jPSXdec
    (tools/jpsxdec, downloaded) was blocked by the permission checker: user decision pending.
 3. AN2 animations (57): frame 0 = play order, frames = RLE line art (0x80-0xBF skip, 0xC0-0xFF ink). Likely no text.
