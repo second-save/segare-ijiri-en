@@ -1,14 +1,17 @@
 # addr	capacity(bytes incl. NUL)	japanese	english  -- English is ASCII; each byte draws 8 px
-800128c8	20	さくぶん後%s%s回	
+800128b8	16	さくぶん後%s回	%s more, essay
+800128c8	20	さくぶん後%s%s回	%s%s more, essay
 800128dc	12	○すすむ	○ Next
 800128e8	12	＊もどる	＊ Back
 800128f4	12	上下えらぶ	上下 Pick
+8001469c	12	ミニゲーム	Mini-games
 800146a8	12	おんがく	Music
 800146b4	16	パラパラアニメ	Flipbook
 800146c4	12	コマまんが	Comics
 800146d0	12	ムービー	Movies
 800146dc	20	テキストミックス	Text Mix
 800146f0	24	０１２３４５６７８９	
+80014718	12	うちゅう	Space
 80014724	12	%sのふすま	%s Door
 800148b4	16	「地震速報」	
 800148c4	56	%s%d時%d分ごろセケン地方で{0a}ハゲしい揺れを感じました。	
@@ -29,6 +32,7 @@
 80014b8c	20	まにあわなかった	Too late!
 80014bac	28	＊ボタンれんだ{01}でにげろ！	Tap ＊ fast{01}to escape!
 80014bc8	16	たすかった！	Saved!
+80014c38	16	ワープでＧＯ！	Warp & GO!
 80014c48	16	そのままもどる	Just go back
 80014c58	20	おきモノのおきば	Trinket spot
 80014c6c	20	おきモノのなまえ	Trinket name
@@ -113,8 +117,8 @@
 800153d8	16	うん、やめる	Yeah, quit
 800153e8	12	やめないよ	No way
 800153f4	12	せってい	Settings
-80015400	12	とちゅう	Keep
-8001540c	12	からいじる	 poking
+80015400	12	とちゅう	Continue
+8001540c	12	からいじる	 & poke!  
 80015440	16	あそびますか？	and play?
 80015450	24	タイトルへもどってから	Back to title
 80015468	16	せがれいじりの	Segare Ijiri
@@ -309,3 +313,22 @@
 80016528	28	はるかにかぞえたヤシのきは	
 8001656c	24	０１２３４５６７８９	
 800165c4	44	フーセンおじさんはただいま{0a}%sを浮遊中です	
+801502d0	8	ぷー	Pfft
+801502d8	8	は～	Haah
+801502e0	8	イヤン	Nooo~
+80150300	8	たらい	Tub time
+80150308	8	はじめ	New game
+8015031c	8	*だいじ	*Key Items
+8015032c	8	*おと	*Sounds
+80150350	8	すすむ	Next
+80150364	8	かべ	Wall
+8015036c	8	つち	Dirt
+80150374	8	そら	Sky
+8015037c	8	みず	Water
+80150384	8	やま	Mountain
+8015038c	8	みなも	Shallows
+80150394	8	じめん	Ground
+8015039c	8	おんも	Outside
+801503b0	8	は～い	Okaaay
+801503f0	8	すすむ	Next
+80150428	8	やめる	Quit

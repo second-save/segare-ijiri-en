@@ -9,14 +9,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXE = os.path.join(ROOT, 'work', 'disc', 'SLPM_862.30')
 BASE = 0x8000F800
 # text region found in recon (docs/re/text.md); the packed word list at 0x800C818E is words.py
-REGIONS = [(0x80010000, 0x80016700)]
+REGIONS = [(0x80010000, 0x80016700), (0x801502C0, 0x80150800)]  # .text strings, gp-relative .sdata
 CHARSET = (0x80012924, 0x80012B24)
 
 
 def strings(d, lo, hi):
     i = lo
     while i < hi:
-        if d[i - 1] != 0 or d[i] == 0:
+        if (d[i - 1] != 0 and i % 4) or d[i] == 0:
             i += 1; continue
         j, jp = i, 0
         while j < hi and d[j]:
