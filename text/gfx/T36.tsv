@@ -1,0 +1,79 @@
+T3602.BIN/000	none
+T3603.BIN/000	16,156,290,32	pink	アジのやっこでございます	Mackerel tofu, at your service	
+T3603.BIN/001	260,35,30,127	black	おいしいヨ！	I'm{n}tasty!	to=246,40,62,120
+T3603.BIN/002	262,35,30,137	black	はやくたべてよ	Eat{n}me{n}now!	to=246,40,58,130
+T3603.BIN/003	36,36,48,135	black	オレ、{n}まだ生だった	Oops,{n}I'm{n}still{n}raw!	to=22,40,72,140
+T3603.BIN/003	44,172,14,10	black	た	-	
+T3604.BIN/000	34,36,80,18	black	こんちは。	Hi there.	
+T3604.BIN/000	196,58,92,20	black	どもども	Hey, hey!	
+T3604.BIN/001	50,40,150,40	black	キミ、まだ{n}ひらいてないじゃん{n}ダセーよ。	You're not even{n}opened up yet?{n}How lame.	
+T3604.BIN/001	34,32,14,16	black	キ	-	
+T3604.BIN/001	198,48,14,16	black	ん	-	
+T3604.BIN/001	100,23,14,10	black	だ	-	
+T3604.BIN/001	50,30,12,12	black	、	-	
+T3604.BIN/001	146,78,18,10	black	ー	-	
+T3604.BIN/002	145,58,147,26	black	としよりくさいヨ	You smell like{n}an old geezer!	to=128,30,166,54
+T3604.BIN/002	130,32,60,26	black	アンタ	-	
+T3604.BIN/003	25,18,78,30	black	なにッ！	What!?	
+T3604.BIN/003	180,78,108,32	black	へへーんだ	Nyah nyah!	
+T3605.BIN/000	72,143,172,30	black	いただきまーす	Let's eeeat!	
+T3605.BIN/001	48,178,170,32	black	わーい、アジだ	Yay, mackerel!	
+T3605.BIN/002	22,18,182,52	pink	オイオイ、{n}オレ、生だよっ！	Hey, hey!{n}I'm raw, you know!	
+T3606.BIN/000	none
+T3606.BIN/001	18,22,166,30	black	とうふでーす！	Here's tofuuu!	
+T3606.BIN/002	20,20,142,30	black	アジでーす！	Here's mackerel!	
+T3607.BIN/000	none
+T3607.BIN/001	none
+T3607.BIN/002	none
+T3607.BIN/003	none
+T3608.BIN/000	55,75,210,95	blue	おにくの{n}いためかた	How to Fry{n}Meat	
+T3608.BIN/001	none
+T3608.BIN/002	none
+T3608.BIN/003	none
+T3608.BIN/004	none
+T3609.BIN/000	18,29,146,34	black	盛りつけ例１	Serving Idea 1	
+T3609.BIN/000	22,16,22,14	black	も	-	
+T3609.BIN/000	112,16,32,14	black	れい	-	
+T3609.BIN/001	18,29,146,34	black	盛りつけ例１	Serving Idea 1	
+T3609.BIN/001	22,16,22,14	black	も	-	
+T3609.BIN/001	112,16,32,14	black	れい	-	
+T3609.BIN/002	18,29,146,34	black	盛りつけ例２	Serving Idea 2	
+T3609.BIN/002	22,16,22,14	black	も	-	
+T3609.BIN/002	112,16,32,14	black	れい	-	
+T3609.BIN/003	18,29,146,34	black	盛りつけ例２	Serving Idea 2	
+T3609.BIN/003	22,16,22,14	black	も	-	
+T3609.BIN/003	112,16,32,14	black	れい	-	
+T3610.BIN/000	50,26,218,34	green	ヒー、うまそう！	Ooh, looks yummy!	
+T3610.BIN/001	18,24,286,64	green	でもなんかちょっと{n}ナマっぽいわね	But it looks{n}kinda raw, huh?	
+T3610.BIN/002	18,22,286,60	green	ま、そうなったら{n}そうなったよね	Well, if it's raw,{n}then it's raw!	
+T3610.BIN/002	52,98,212,34	green	いただきまーす	Let's eeeat!	
+T3611.BIN/000	none
+T3611.BIN/001	18,18,286,30	white	まずやさいいためを・・・	First, the stir-fried veggies...	
+T3611.BIN/002	22,18,192,32	white	とりにくだよーん	It's chickeeen!	
+T3612.BIN/000	14,22,50,182	white	とりにくたち	The{n}chickens	to=2,40,72,60 pad=5
+T3612.BIN/000	246,18,42,140	white	ひややっこ	Cold{n}tofu	to=236,24,82,50 pad=5
+T3612.BIN/001	78,102,166,30	white	いただきまーす！	Let's eeeat!	
+T3613.BIN/000	88,102,146,30	red	さぁたべなさい	Now, eat up!	
+T3613.BIN/001	none
+T3614.BIN/000	none
+T3614.BIN/001	none
+T3614.BIN/002	none
+T3615.BIN/000	none
+T3615.BIN/001	none
+T3615.BIN/002	none
+T3616.BIN/000	none
+T3616.BIN/001	22,22,182,30	white	フォークとナイフで	With a fork and knife,	
+T3616.BIN/001	132,176,136,28	white	じょうひんに。	nice and classy.	
+T3616.BIN/002	32,176,216,30	white	つめたくておいしいよ！	Cold and yummy!	
+T3617.BIN/000	18,18,186,30	white	れいぞうこにあるよ	It's in the fridge.	
+T3617.BIN/001	18,18,140,30	white	あったあった！	There it is!	
+T3617.BIN/002	18,18,146,30	white	ひえてるかなー	Is it cold yet?	
+T3617.BIN/003	18,18,204,30	white	おっ！　いいかんじー	Oh! Looks good!	
+T3618.BIN/000	42,38,42,32	white	あ！	Oh!	
+T3618.BIN/000	88,106,146,28	white	とうふのであい	A tofu encounter	
+T3618.BIN/000	192,176,56,30	white	あっ！	Oh!	
+T3618.BIN/001	50,22,190,48	white	と、とうさん！	D-Dad!	
+T3618.BIN/002	164,22,128,56	white	やっと{n}あえたな	At last{n}we meet.	
+T3618.BIN/002	72,155,72,40	white	うん！	Yeah!	
+T3618.BIN/003	58,102,206,30	black	しょくたくへいこう！	To the dinner table!	
+T3618.BIN/004	none

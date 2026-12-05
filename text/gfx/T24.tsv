@@ -1,0 +1,111 @@
+T2401.BIN/000	170,18,92,14	green	どうこうかい	-	
+T2401.BIN/000	16,32,284,52	green	グリーンベレー同好会{n}の活動	Green Beret Club{n}Activities	
+T2401.BIN/000	240,84,62,16	green	かつどう	-	
+T2401.BIN/001	20,16,108,14	black	ほうそうしつ	-	
+T2401.BIN/001	28,30,150,24	black	放送室をまもる	Guard the{n}Broadcast Room	to=20,10,190,44 size=24
+T2401.BIN/001	121,57,44,16	white	放送中	ON AIR	size=13
+T2401.BIN/002	128,16,124,14	black	しんにゅうしゃ　お	-	
+T2401.BIN/002	158,30,140,26	black	侵入者を追う！	Chase the intruder!	to=120,10,195,44 size=19
+T2401.BIN/002	224,82,26,80	green	まて〜！	Hey,{n}stop!	to=245,85,70,50 size=27
+T2401.BIN/003	50,17,236,14	green	とっくん　こうていにしゅう	-	
+T2401.BIN/003	56,30,230,28	green	特訓だ！　校庭二周！	Training time!{n}Two laps of the yard!	to=20,10,280,50 size=26
+T2401.BIN/004	22,6,34,14	green	よる	-	
+T2401.BIN/004	24,18,150,26	green	夜のパトロール	Night Patrol	size=24
+T2402.BIN/000	16,14,284,58	green	なに！{n}ウシガイドにおちた!?	What!{n}A cow fell down the well!?	pad=5 size=23
+T2402.BIN/000	206,110,58,14	pink	しゅつどう	-	pad=5
+T2402.BIN/000	204,122,84,34	pink	出動！	Move out!	to=202,112,116,44 pad=5 size=24
+T2402.BIN/001	38,38,146,28	black	いまたすけるぞー	Hang on!{n}We're coming!	font=hand to=20,24,170,50 size=22
+T2402.BIN/001	196,42,28,24	black	モ	Moo	font=hand to=190,40,60,26 size=20
+T2402.BIN/002	68,52,50,18	black	モー	Moo	font=hand
+T2402.BIN/002	194,62,94,28	black	オーライ！	Easy does it!	font=hand to=180,58,135,32 size=22
+T2402.BIN/003	122,34,130,26	black	きをつけてろよ！	Watch it, you!	font=hand size=20
+T2402.BIN/003	73,78,50,18	black	モー	Moo	font=hand
+T2402.BIN/004	16,24,288,42	black	キミもはいれ！{n}グリーンベレーきゅうじょたい	Join us, you too!{n}Green Beret Rescue Squad	
+T2402.BIN/004	28,90,134,22	black	なかまになろう！	Be one of us!	font=hand
+T2403.BIN/000	98,22,136,32	black	はーるの〜、	Spri-i-ing...	
+T2403.BIN/001	24,26,284,30	black	うらーあらららら・・・	Ooh-la-ah-la-la-la...	
+T2403.BIN/002	16,26,286,26	black	らららららららららららら	la la la la la la la la la la la la	
+T2403.BIN/003	16,26,290,26	black	らららららららららららら	la la la la la la la la la la la la	
+T2403.BIN/004	16,26,286,26	black	らららららららららららら	la la la la la la la la la la la la	
+T2404.BIN/000	210,28,90,16	006000	どうこうかい	-	pad=6
+T2404.BIN/000	24,20,272,56	006000	ボクらは{n}グリーンぐんだん同好会	We're the{n}Green Corps Club	
+T2404.BIN/001	48,16,268,30	white	なんにんいるかわかるかな？	Can you tell how many there are?	to=8,14,304,32 size=16
+T2404.BIN/002	none
+T2404.BIN/003	24,166,148,34	red	14にんだね！	There are 14!	
+T2405.BIN/000	158,16,32,14	white	もり	-	
+T2405.BIN/000	42,30,240,32	white	もしキミが森で・・・	If you're in the forest...	size=20
+T2405.BIN/001	32,24,276,30	white	もうじゅうにであっても	and a wild beast shows up,	size=21
+T2405.BIN/002	78,174,166,36	white	だいじょうぶ！	Don't worry!	
+T2405.BIN/003	38,20,270,30	black	いつでもたすけるぞ！	We'll always come save you!	size=19
+T2405.BIN/004	38,26,246,30	black	キミもはいらないか？	Why don't you join?	
+T2406.BIN/000	62,32,196,32	f8c848	グリーングリーン	Green, Green	
+T2406.BIN/002	62,32,196,32	f8c848	グリーングリーン	Green, Green	
+T2406.BIN/001	66,28,48,12	black	おんてい	-	
+T2406.BIN/001	16,38,146,20	black	オマエ、音程ちがうよ	You're off-key.	size=20
+T2406.BIN/001	166,22,40,20	black	ザワ	mutter	size=12
+T2406.BIN/001	12,62,42,20	black	ザワ	mutter	size=12
+T2406.BIN/001	248,30,40,20	black	ザワ	mutter	size=12
+T2406.BIN/001	170,52,106,20	black	オマエ、ちがうよ	No, YOU are.	
+T2406.BIN/003	66,28,48,12	black	おんてい	-	
+T2406.BIN/003	16,38,146,20	black	オマエ、音程ちがうよ	You're off-key.	size=20
+T2406.BIN/003	166,22,40,20	black	ザワ	mutter	size=12
+T2406.BIN/003	12,62,42,20	black	ザワ	mutter	size=12
+T2406.BIN/003	248,30,40,20	black	ザワ	mutter	size=12
+T2406.BIN/003	170,52,106,20	black	オマエ、ちがうよ	No, YOU are.	
+T2406.BIN/004	none
+T2407.BIN/000	32,26,256,30	black	ボクらのあこがれ・・・	Our hero...	
+T2407.BIN/001	40,26,244,30	black	はちゃいはかっこいい	Hachi*i is so cool	size=22
+T2407.BIN/002	56,26,206,30	black	はちゃいだいスキ	We love Hachi*i	size=22
+T2407.BIN/003	64,26,190,30	black	キミはどうだい？	How about you?	
+T2408.BIN/000	40,18,232,52	white	なに！{n}カメがいじめられてる？	What!{n}Someone's bullying a turtle?	to=20,16,290,56 size=22
+T2408.BIN/001	74,34,174,28	white	たすけにいくぞっ！	Let's go save it!	
+T2408.BIN/002	160,38,130,28	white	はらへったね	Getting hungry...	to=120,36,195,30 size=21
+T2408.BIN/003	128,56,134,30	white	なにたべる？	What should we eat?	to=90,54,225,32 size=21
+T2408.BIN/004	none
+T2409.BIN/000	none
+T2409.BIN/001	none
+T2409.BIN/002	none
+T2409.BIN/003	none
+T2409.BIN/004	76,40,170,30	e83878	え？　うたうの？	Huh? We're singing?	
+T2410.BIN/000	18,192,56,30	black	あさ	Morning	to=10,190,130,34 size=24
+T2410.BIN/001	18,192,56,30	black	ひる	Noon	to=10,190,130,34 size=24
+T2410.BIN/002	20,192,104,30	white	ゆうがた	Evening	
+T2410.BIN/003	18,192,50,30	white	よる	Night	to=10,190,130,34 size=24
+T2410.BIN/003	38,70,242,24	white	はやくかげをさがしてかくれろ！	Quick, find a shadow and hide!	size=18
+T2411.BIN/000	118,38,84,26	f89898	オレたち	We are	
+T2411.BIN/000	70,153,30,14	f89898	かげ	-	
+T2411.BIN/000	166,153,84,14	f89898	きゅうじょたい	-	
+T2411.BIN/000	70,166,170,30	f89898	影のベレー救助隊	the Shadow Beret{n}Rescue Squad	to=40,160,240,48 size=27
+T2411.BIN/001	76,26,30,14	f89898	かげ	-	
+T2411.BIN/001	78,40,144,26	f89898	影からみんなを	From the shadows,	to=20,30,280,40 size=24
+T2411.BIN/001	96,153,30,14	f89898	まも	-	
+T2411.BIN/001	95,166,130,28	f89898	守ってるんだ。	we protect everyone.	to=20,162,280,36 size=24
+T2411.BIN/002	100,24,34,26	red	ウ	Wee	font=hand size=16
+T2411.BIN/002	194,14,30,26	red	ウ	woo	font=hand size=13
+T2411.BIN/002	244,54,22,20	red	ウ	wee	font=hand size=13
+T2411.BIN/002	142,154,58,14	f89898	さいなん	-	
+T2411.BIN/002	88,167,166,44	f89898	あれは災難の音！	That's the sound of trouble!	to=20,165,280,32 size=19
+T2411.BIN/003	42,48,154,44	f89898	いそげ！	Hurry!	size=23
+T2411.BIN/003	214,96,48,32	f89898	ぴゅ	Zoom	font=hand size=18
+T2411.BIN/004	52,20,70,14	98f8a0	だんちょう	-	pad=6
+T2411.BIN/004	16,34,210,22	98f8a0	だ・・・団長、どうしますか？	C-Captain, what do we do?	size=18
+T2411.BIN/004	162,58,78,22	f89898	ダメだ！	No!	size=20
+T2411.BIN/004	32,162,30,14	f89898	かげ	-	
+T2411.BIN/004	34,175,260,28	f89898	影からでるわけにはいかん！	We can't leave the shadows!	size=20
+T2412.BIN/000	none
+T2412.BIN/001	none
+T2412.BIN/002	none
+T2412.BIN/003	none
+T2412.BIN/004	82,32,156,26	white	くらくてよめない	Too dark to read	
+T2415.BIN/000	28,34,120,52	white	よし。{n}うたおう！	Okay.{n}Let's sing!	font=hand
+T2415.BIN/000	174,80,46,24	white	よし。	Okay.	font=hand
+T2415.BIN/001	36,26,118,34	white	あーるー	One fi-ine	font=hand
+T2415.BIN/001	88,62,126,34	white	はれたー	su-unny	font=hand
+T2415.BIN/001	34,148,268,42	white	ひーるーさがりー	a-afte-er-noo-oon	font=hand
+T2415.BIN/002	164,168,114,28	white	くせもの！	Intruder!	font=hand to=166,170,110,26 size=22
+T2415.BIN/003	38,34,132,30	white	どーする？	What now?	font=hand size=25
+T2415.BIN/003	192,54,108,32	white	やめよっか	Should we quit?	font=hand to=176,50,142,36 size=18
+T2415.BIN/003	66,164,220,42	white	でも・・・{n}せっかくだし・・・	But...{n}since we're here...	font=hand to=40,160,270,46 size=18
+T2415.BIN/004	32,38,62,32	white	ドナ	Donna	font=hand size=20
+T2415.BIN/004	98,62,56,30	white	ドナ	donna	font=hand size=19
+T2415.BIN/004	174,38,110,28	white	ドー・・・	Do-o-o...	font=hand size=25

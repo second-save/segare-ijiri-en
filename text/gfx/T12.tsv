@@ -1,0 +1,40 @@
+T1202.BIN/000	none
+T1203.BIN/000	none
+T1204.BIN/000	none
+T1205.BIN/000	none
+T1206.BIN/000	none
+T1208.BIN/000	none
+T1209.BIN/000	none
+T1211.BIN/000	none
+T1211.BIN/001	none
+T1211.BIN/002	none
+T1212.BIN/000	none
+T1212.BIN/001	none
+T1212.BIN/002	none
+T1213.BIN/000	none
+T1214.BIN/000	none
+T1215.BIN/000	none
+T1217.BIN/000	none
+T1218.BIN/000	none
+T1219.BIN/000	52,118,216,60	black	あしたは、{n}ロープなしジャンプ！	Tomorrow:{n}jumping with no rope!	
+T1220.BIN/000	62,128,196,56	black	あしたの{n}チャンプはキミだ！	Tomorrow's champ{n}is YOU!	
+T1221.BIN/000	58,32,206,36	black	バンジーシャンプー	BUNGEE SHAMPOO	
+T1221.BIN/000	150,138,64,18	black	はつばい	-	
+T1221.BIN/000	92,152,136,36	black	あした発売！	On sale{n}tomorrow!	size=21
+T1222.BIN/000	202,46,46,112	black	ジャンプ{n}するでしょう	Chance{n}of{n}jumping	to=192,40,78,120 pad=4 size=19
+T1222.BIN/000	30,178,155,36	white	あす　　よほう{n}明日のガンジー予報	Tomorrow's{n}Gandhi Forecast	to=24,188,190,46 tol=45 pad=2 outline=none
+T1223.BIN/000	202,40,52,124	black	チャンピオンに{n}なるでしょう	Chance{n}of{n}becoming{n}champ	to=192,36,78,130 pad=4 size=16
+T1223.BIN/000	30,178,155,36	white	あす　　よほう{n}明日のガンジー予報	Tomorrow's{n}Gandhi Forecast	to=24,188,190,46 tol=45 pad=2 outline=none
+T1224.BIN/000	214,48,48,108	black	シャンプー{n}するでしょう	Chance{n}of{n}shampoo	to=196,36,78,84 pad=4 size=16
+T1224.BIN/000	30,178,155,36	white	あす　　よほう{n}明日のガンジー予報	Tomorrow's{n}Gandhi Forecast	to=24,188,190,46 tol=45 pad=2 outline=none
+T1225.BIN/000	144,59,38,18	black	7月	JULY	pad=1 size=13
+T1225.BIN/000	133,169,54,22	black	木曜日	THURSDAY	pad=2 size=14 tol=30 to=118,168,84,20
+T1225.BIN/001	133,169,54,22	black	金曜日	FRIDAY	pad=2 size=14 tol=30 to=118,168,84,20
+T1226.BIN/000	144,59,38,18	black	7月	JULY	pad=1 size=13
+T1226.BIN/000	133,169,54,22	black	木曜日	THURSDAY	pad=2 size=14 tol=30 to=118,168,84,20
+T1226.BIN/001	144,59,38,18	black	7月	JULY	pad=1 size=13
+T1226.BIN/001	133,169,54,22	black	金曜日	FRIDAY	pad=2 size=14 tol=30 to=118,168,84,20
+T1227.BIN/000	144,59,38,18	black	7月	JULY	pad=1 size=13
+T1227.BIN/000	133,169,54,22	black	木曜日	THURSDAY	pad=2 size=14 tol=30 to=118,168,84,20
+T1227.BIN/001	144,59,38,18	black	7月	JULY	pad=1 size=13
+T1227.BIN/001	133,169,54,22	black	金曜日	FRIDAY	pad=2 size=14 tol=30 to=118,168,84,20

@@ -1,0 +1,203 @@
+T1301.BIN/000	125,38,170,100	black	ちょっと{n}でかけて{n}くるわね	I'm popping{n}out for{n}a bit	font=hand outline=none
+T1301.BIN/001	15,25,115,35	black	はーい	Okaaay	font=hand outline=none
+T1301.BIN/002	190,20,75,65	black	ザーザー	Pitter-{n}patter	to=180,20,135,60 size=26 font=hand outline=none pad=4
+T1301.BIN/002	20,155,85,55	black	ガチャ	Click	size=24 font=hand outline=none pad=4
+T1301.BIN/003	85,30,170,80	black	かーさん…{n}あれ？{n}カサ…	Mom...{n}Huh?{n}Your umbrella...	font=hand outline=none
+T1302.BIN/000	212,35,72,38	black	ガチャ	Click	to=205,38,90,32 size=26 pad=5 font=hand outline=none
+T1302.BIN/001	40,30,230,52	black	かーさん！{n}あれ？	Mom!{n}Huh?	size=26 font=hand outline=none
+T1302.BIN/002	100,15,175,65	black	とーさん！	Dad!!	size=34 font=hand outline=none
+T1302.BIN/002	216,82,84,30	black	どしたの？	What's up?	size=20 pad=2 font=hand outline=none
+T1302.BIN/003	140,45,165,110	black	カイシャ{n}会社が{n}トーサン{n}倒産したのダ	The company{n}went{n}bust!	font=hand outline=none
+T1302.BIN/004	15,30,240,30	black	しごとさがしにいくよ。	I'm off to find a job.	size=24 font=hand outline=none
+T1302.BIN/004	120,80,25,45	black	バタン	Slam	to=95,85,60,24 size=18 font=hand outline=none pad=4
+T1303.BIN/000	40,35,70,35	black	ガチャ	Click	font=hand outline=none
+T1303.BIN/001	75,30,155,55	black	かーさん！	Mom!	size=32 font=hand outline=none
+T1303.BIN/002	72,82,66,30	black	あれ？	Huh?	to=20,80,80,30 size=22 font=hand outline=none
+T1303.BIN/003	55,28,160,42	black	ウーババ！	Ubaba!	size=30 font=hand outline=none
+T1303.BIN/003	250,85,50,80	black	せがれ～	Sonny~	to=225,165,90,26 font=hand outline=none pad=5
+T1303.BIN/004	20,65,70,35	black	キャー	Eek!	font=hand outline=none
+T1303.BIN/004	75,20,150,65	black	アイシテルワー{n}まってー	I love youuu!{n}Wait uuup!	size=22 font=hand outline=none
+T1304.BIN/000	230,85,70,75	black	ガチャ	Click	size=26 font=hand outline=none pad=4
+T1304.BIN/001	80,45,170,52	gray	かーさん！	Mom!	size=34 font=hand outline=none tol=100 pad=5
+T1304.BIN/002	22,52,80,36	black	ああ！	Oh!	size=26 font=hand outline=none
+T1304.BIN/002	35,98,120,32	black	かーさん…	Mom...	size=24 font=hand outline=none
+T1304.BIN/002	228,65,65,22	black	よちよち	There, there	to=220,60,100,30 size=16 font=hand outline=none
+T1305.BIN/000	230,85,70,75	black	ガチャ	Click	size=26 font=hand outline=none pad=4
+T1305.BIN/001	80,45,170,52	gray	かーさん！	Mom!	size=34 font=hand outline=none tol=100 pad=5
+T1305.BIN/002	15,68,100,55	black	ああ、{n}とーさん	Oh.{n}Dad.	size=24 font=hand outline=none
+T1305.BIN/002	108,22,195,42	black	なんだ{n}つめたいヤツだな	Well, aren't you{n}a cold one	size=20 font=hand outline=none
+T1306.BIN/000	120,40,145,30	black	かーさーん。	Mo-om.	size=26 font=hand outline=none
+T1306.BIN/000	82,92,58,30	black	ガチャ	Click	size=16 font=hand outline=none
+T1306.BIN/001	25,20,115,70	black	ああ！	Oh!	size=40 font=hand outline=none
+T1306.BIN/002	30,12,160,34	black	ウーババ！	Ubaba!	size=28 font=hand outline=none pad=2
+T1306.BIN/002	205,95,95,50	black	セガレ。{n}アイシテルワ	Sonny.{n}I love you	size=18 font=hand outline=none
+T1306.BIN/003	40,40,165,19	black	オマチニナッテヨ	Wait for meee!	size=20 font=hand outline=none
+T1306.BIN/003	150,105,72,25	black	うわー	Waaah	size=18 font=hand outline=none
+T1307.BIN/000	15,25,75,30	black	ガチャ	Click	size=20 font=hand outline=none
+T1307.BIN/000	110,10,80,205	black	かーさん！	Mo-o-om!	to=104,95,110,36 size=26 font=hand outline=none pad=4
+T1307.BIN/001	196,20,75,175	black	オレ、{n}かーさん。	Me,{n}a mom.	to=198,20,120,60 size=24 font=hand outline=none pad=4
+T1307.BIN/001	15,90,50,25	black	ママー	Mama!	size=16 font=hand outline=none
+T1307.BIN/001	35,155,60,30	black	バブー	Goo-goo	size=16 font=hand outline=none
+T1308.BIN/000	25,20,120,28	black	かーさん。	Mom.	size=24 font=hand outline=none
+T1308.BIN/001	82,22,140,28	black	オレ、とーさん。	Me, a dad.{n}I ride packed trains{n}to work	to=85,15,225,80 size=19 font=hand outline=none
+T1308.BIN/001	98,48,205,30	black	まんいんでんしゃで	-	
+T1308.BIN/001	172,78,132,26	black	つうきんだヨ	-	
+T1308.BIN/001	110,135,100,25	black	キツイわー	So cramped!	size=16 font=hand outline=none
+T1309.BIN/000	135,30,45,140	black	かーさん！	Mom!	to=128,70,74,36 size=22 font=hand outline=none pad=4
+T1309.BIN/000	245,55,70,30	black	ガチャ	Click	size=18 font=hand outline=none
+T1309.BIN/001	40,40,30,115	black	オレ…	Me...	to=20,60,90,40 size=24 font=hand outline=none pad=4
+T1309.BIN/002	118,18,40,30	black	パカ	Pop	size=16 font=hand outline=none
+T1309.BIN/002	50,40,50,130	black	ウババ。	Ubaba.	to=5,90,95,34 size=18 font=hand outline=none pad=4
+T1310.BIN/000	165,50,100,35	black	とーさん。	Dad.	size=24 font=hand outline=none
+T1310.BIN/001	155,25,125,60	black	あれ？{n}かーさん？	Huh?{n}Mom?	size=24 font=hand outline=none
+T1310.BIN/002	20,20,180,60	black	いろはにてるけど{n}ちょっとちがうな。	Right colour,{n}wrong mom.	size=24 font=hand outline=none
+T1311.BIN/000	25,15,175,26	black	こんにちはー！	Hello!	size=24 font=hand outline=none pad=2
+T1311.BIN/000	98,85,65,25	black	ガチャ	Click	size=18 font=hand outline=none
+T1311.BIN/000	121,128,14,14	black	あ	Oh	size=12 font=hand outline=none pad=0
+T1311.BIN/001	25,30,45,85	black	うそ…！	No{n}way!	size=20 font=hand outline=none pad=4
+T1311.BIN/001	135,52,90,60	black	有限会社{n}とっつぁん{n}倒産	Pops Ltd.{n}has gone{n}bust.{n}Sorry!	to=110,48,140,100 size=18 font=hand outline=none pad=2
+T1311.BIN/001	110,105,40,92	black	シマシタ{n}ゴメン	-	pad=1
+T1311.BIN/001	166,190,10,14	black	は	-	pad=1
+T1311.BIN/002	105,15,195,50	black	あれ？とーさん！	Huh? Dad!	size=28 font=hand outline=none
+T1311.BIN/003	15,22,215,30	black	ないたってダメだよ	Crying won't help	size=20 font=hand outline=none
+T1311.BIN/003	28,95,112,58	black	おうちに{n}かえろう	Let's go{n}home	size=24 font=hand outline=none pad=1
+T1312.BIN/000	30,55,105,32	black	とーさん。	Dad.	size=28 font=hand outline=none
+T1312.BIN/000	158,28,60,14	black	ガチャ	Click	size=14 font=hand outline=none pad=1
+T1312.BIN/001	48,47,78,22	black	あれ？	Huh?	size=24 font=hand outline=none
+T1312.BIN/001	245,43,30,64	black	ウババ	Ubaba	to=238,62,80,26 size=16 font=hand outline=none pad=4
+T1312.BIN/002	50,40,225,62	white	まさかこのふたり…{n}ラブラブ！？	No way... are these{n}two lovebirds!?	size=20 font=hand outline=none
+T1312.BIN/003	50,42,205,58	white	と…とーさん！	D-Dad!	size=32 font=hand outline=none tol=90
+T1312.BIN/004	38,28,90,26	black	どーした？	What's up?{n}Sonny, come on in{n}and sit down!	to=30,22,170,76 size=17 align=l font=hand outline=none
+T1312.BIN/004	62,50,165,19	black	せがれ　いけよ	-	
+T1312.BIN/004	62,64,90,34	black	まああがって	-	
+T1313.BIN/000	78,55,65,22	black	ガチャ	Click	size=18 font=hand outline=none pad=2
+T1313.BIN/000	170,52,125,40	black	とーさん！	Dad!	size=30 font=hand outline=none
+T1313.BIN/001	152,32,100,52	black	ああ。{n}かーさん。	Oh.{n}Mom.	size=22 font=hand outline=none
+T1313.BIN/002	134,28,150,72	black	ああ、{n}とはなんですか。{n}まちがってますよ	"Oh"? What kind{n}of hello is that?{n}You've got it wrong.	to=135,25,182,75 size=16 align=l font=hand outline=none
+T1313.BIN/003	138,18,155,80	black	そーいうときは{n}「なーんだ、{n}かーさんか」{n}です。	At times like that,{n}you say: "Oh,{n}it's only Mom."	size=17 font=hand outline=none
+T1313.BIN/003	133,178,55,20	black	ハーイ	Okaaay	size=14 font=hand outline=none
+T1314.BIN/000	10,33,68,62	black	ガチャ	Click	size=18 font=hand outline=none
+T1314.BIN/000	150,80,152,52	black	とーさん！	Dad!	size=40 font=hand outline=none
+T1314.BIN/000	150,80,152,52	purple	とーさん！	-	tol=80
+T1314.BIN/001	113,35,155,49	black	ああ！{n}とーさん！	Oh!{n}Dad!	size=22 font=hand outline=none pad=2
+T1314.BIN/001	90,143,52,22	black	ドシタ？	What's up?	to=85,143,85,22 size=14 font=hand outline=none
+T1314.BIN/002	88,18,215,33	black	ヒゲはえてる…！	You've grown a beard...!	size=20 font=hand outline=none
+T1314.BIN/002	88,18,50,40	green	ヒゲ	-	tol=80
+T1314.BIN/002	186,112,62,20	black	へ……	I-Is it{n}weird?	to=185,118,105,55 size=20 font=hand outline=none
+T1314.BIN/002	203,140,90,28	black	へんか？	-	
+T1314.BIN/002	274,171,8,8	black	。	-	pad=2
+T1314.BIN/003	113,28,155,47	black	ん――{n}ボチボチかな	Hmm...{n}It's so-so.	size=20 font=hand outline=none
+T1314.BIN/003	98,140,90,42	black	ママに{n}きらわれる？	Will Mom{n}hate it?	size=16 font=hand outline=none
+T1314.BIN/004	68,28,45,44	F800F8	変	Weird!	to=60,22,120,44 size=30 font=hand outline=none
+T1314.BIN/004	68,16,32,14	black	へん	-	pad=2
+T1314.BIN/004	113,48,35,20	black	ヨ！	-	pad=2
+T1314.BIN/004	88,73,105,27	black	そりなさい	Shave it off!	size=18 font=hand outline=none
+T1314.BIN/004	155,138,72,30	black	エー、{n}イイじゃーん	Aww, it's{n}fine!	size=13 font=hand outline=none
+T1315.BIN/000	45,58,128,42	black	とーさん！	Dad!	size=30 font=hand outline=none
+T1315.BIN/000	225,45,68,22	black	ガチャ	Click	size=16 font=hand outline=none pad=2
+T1315.BIN/001	15,20,125,80	black	ああ！{n}ウババ！	Oh!{n}Ubaba!	size=28 font=hand outline=none pad=2
+T1315.BIN/002	88,18,88,32	black	まってたヨ	I've been waiting!	to=10,16,165,32 size=18 align=r font=hand outline=none
+T1315.BIN/002	110,46,175,28	black	コタツにおはいり。	Come sit in the kotatsu.	to=60,46,250,28 size=18 font=hand outline=none
+T1315.BIN/003	35,20,225,60	black	とうさんを{n}どこにやった！？	What have you{n}done with Dad!?	size=24 font=hand outline=none
+T1315.BIN/004	25,25,162,50	black	なんだ{n}そこにいたのか	Oh, so that's{n}where you were	size=18 font=hand outline=none pad=2
+T1315.BIN/004	198,25,88,35	black	おっ{n}せがれ！	Oh,{n}Sonny!	size=16 font=hand outline=none
+T1316.BIN/000	92,66,160,88	black	はいけい{n}拝啓{n}とーさん、	Dear{n}Dad,	size=30 shadow pad=8
+T1316.BIN/001	50,28,230,36	black	オレ、かーさん。	Me, a mom.	size=28 shadow pad=8
+T1316.BIN/001	153,103,150,47	black	きょうはやおやに{n}ショッピング。	Today I'm shopping{n}at the greengrocer.	to=150,100,168,50 size=14 shadow pad=8
+T1317.BIN/000	92,66,160,88	black	はいけい{n}拝啓{n}とーさん、	Dear{n}Dad,	size=30 shadow pad=8
+T1317.BIN/001	50,28,230,36	black	オレ、とーさん。	Me, a dad.	size=28 shadow pad=8
+T1317.BIN/001	175,75,100,45	black	きょうは{n}フロそうじ。	Today I'm{n}scrubbing{n}the bath.	to=170,70,145,58 size=15 shadow pad=8
+T1318.BIN/000	43,48,95,34	black	とうさん、	Dad,	size=26 font=hand outline=none
+T1318.BIN/000	183,53,115,42	black	どーした{n}せがれ	What's up,{n}Sonny?	size=20 font=hand outline=none pad=2
+T1318.BIN/001	45,30,175,28	black	オレ、ウババ…	I... Ubaba...	size=22 font=hand outline=none
+T1318.BIN/001	244,22,40,48	black	ガチャ！	Click!	to=235,30,60,40 size=14 font=hand outline=none pad=2
+T1318.BIN/002	25,30,63,195	black	好きなんじゃろ？	You like{n}me, don't{n}you?	to=2,70,112,80 size=18 font=hand outline=none pad=4
+T1318.BIN/002	82,33,12,9	black	す	-	pad=2
+T1318.BIN/002	215,148,25,55	black	ウババ	Ubaba	to=205,175,55,20 size=12 font=hand outline=none pad=2
+T1318.BIN/003	15,45,85,25	black	セガレー！	Sonny!	to=8,40,105,32 size=24 font=hand outline=none
+T1318.BIN/003	15,68,30,30	black	セ	-	
+T1318.BIN/003	143,18,165,55	black	ちがうよ！{n}ウババ{n}にがてなの	No way! I can't{n}stand Ubaba!	size=18 font=hand outline=none
+T1318.BIN/004	40,38,88,24	black	そんな…	But...	size=18 font=hand outline=none
+T1318.BIN/004	148,40,85,32	black	なくなヨ！	Don't cry!	size=17 font=hand outline=none
+T1318.BIN/004	226,63,70,30	black	コラ！{n}せがれ	Hey!{n}Sonny!	size=16 font=hand outline=none
+T1319.BIN/000	48,50,145,35	black	ウーババー	Ubabaaa!	size=26 font=hand outline=none
+T1319.BIN/000	240,68,57,30	black	ガチャ	Click	size=16 font=hand outline=none pad=2
+T1319.BIN/001	33,33,82,34	black	あれ？	Huh?	size=24 font=hand outline=none
+T1319.BIN/002	158,145,140,22	white	ウババの	Ubaba	size=22 font=hand outline=none
+T1319.BIN/002	178,163,114,26	black	コスプレよ	cosplay!	size=22 font=hand outline=none
+T1319.BIN/003	170,30,48,22	black	あら。	Oh my.	size=16 font=hand outline=none
+T1319.BIN/003	38,68,105,34	black	けっこう{n}いいかもね	Looks kinda{n}nice!	size=16 font=hand outline=none
+T1319.BIN/003	120,148,62,20	black	カワイイヨ	Cute!	size=14 font=hand outline=none pad=2
+T1319.BIN/003	224,115,70,25	black	てれるわね	Oh, stop it!	to=222,113,96,28 size=13 font=hand outline=none
+T1320.BIN/000	73,48,80,24	black	ガチャ！	Click!	size=20 font=hand outline=none pad=2
+T1320.BIN/000	188,72,88,30	black	ウババ！	Ubaba!	size=22 font=hand outline=none
+T1320.BIN/001	118,57,75,30	black	あれ？	Huh?	size=24 shadow pad=5
+T1320.BIN/002	146,66,32,138	white	さしおさえ	S{n}E{n}I{n}Z{n}E{n}D	to=135,62,52,145 size=22 font=hand outline=none
+T1320.BIN/003	36,36,112,72	black	とーさん{n}倒産{n}してるっ！	Bankrupt...{n}just like{n}Dad!	to=28,30,135,85 size=20 shadow outline=none pad=4
+T1321.BIN/000	58,45,125,47	black	ウーババー！	Ubabaaa!	size=26 font=hand outline=none
+T1321.BIN/001	75,75,105,77	black	あれ？{n}ウババ…	Huh?{n}Ubaba...?	size=20 font=hand outline=none
+T1321.BIN/002	78,68,88,34	black	ゴ…ゴメン！	S-sorry!	size=20 font=hand outline=none pad=2
+T1321.BIN/002	222,43,70,24	black	バタン	Slam!	size=16 font=hand outline=none
+T1322.BIN/000	57,30,52,19	black	ガチャ	Click	size=14 font=hand outline=none pad=2
+T1322.BIN/000	150,82,115,26	black	ウーババ！	Ubaba!	size=24 font=hand outline=none
+T1322.BIN/001	140,43,108,27	black	ああ…	Ahh...	size=22 font=hand outline=none
+T1322.BIN/002	60,22,233,58	black	ウババにこしを{n}もんでもらってるのヨ！	Ubaba's giving me{n}a back rub!	size=22 font=hand outline=none
+T1322.BIN/002	228,110,68,18	black	イイワー	Ahh, nice~	size=13 font=hand outline=none
+T1322.BIN/003	85,62,155,22	black	せがれもどう？	Your turn, Sonny?	size=18 font=hand outline=none
+T1322.BIN/004	30,44,158,30	black	５ふん１０エンじゃ	10 yen for{n}5 minutes	to=28,36,166,44 size=17 font=hand outline=none
+T1323.BIN/000	60,62,60,22	black	ガチャ	Click	size=16 font=hand outline=none pad=2
+T1323.BIN/000	172,40,108,22	black	ウババ！	Ubaba!	size=22 font=hand outline=none
+T1323.BIN/001	120,35,113,30	black	しーん	Silence...	size=20 font=hand outline=none
+T1323.BIN/002	none
+T1323.BIN/003	85,60,145,67	black	やまに{n}いってきます	Gone to the{n}mountains.	to=85,65,150,60 size=18 font=hand outline=none
+T1323.BIN/003	178,128,70,47	black	ウババ{n}より	-Ubaba	size=14 font=hand outline=none
+T1323.BIN/004	85,60,145,67	505050	やまに{n}いってきます	Gone to the{n}mountains.	to=85,65,150,60 size=18 font=hand outline=none
+T1323.BIN/004	178,128,70,47	505050	ウババ{n}より	-Ubaba	size=14 font=hand outline=none
+T1323.BIN/004	48,28,220,24	50F890	ハイ、よーくかんがえて	Okay, think it over carefully...	size=16 shadow pad=6
+T1323.BIN/004	70,148,198,52	50F890	そして、{n}つっこんでください。	and then hit it{n}with a comeback!	size=20 shadow pad=6
+T1324.BIN/000	108,44,182,52	black	なんで「ウババ」は{n}「ウババ」なんだろ	Why is Ubaba{n}called "Ubaba"?	size=18 shadow pad=6
+T1324.BIN/001	113,42,178,26	black	ウババとうじょう！	Here comes Ubaba!	size=18 font=hand outline=none
+T1324.BIN/001	40,190,56,27	black	ガチャ	Click	size=16 font=hand outline=none
+T1324.BIN/002	178,48,98,55	black	うんこ{n}ぶぶん	Poop part{n}(U)	size=18 font=hand outline=none
+T1324.BIN/003	178,114,105,54	black	おばあちゃん{n}ぶぶん	Granny part{n}(Baba)	size=18 font=hand outline=none
+T1324.BIN/004	142,58,132,30	black	ナルホドねぇー	Makes sense!	size=18 shadow pad=5
+T1325.BIN/000	48,42,140,36	black	ウババー	Ubabaaa!	size=26 font=hand outline=none
+T1325.BIN/000	24,128,70,58	black	ガチャ	Click	size=18 font=hand outline=none
+T1325.BIN/001	175,43,107,58	black	オレ、{n}いちにち{n}かーさん。	Me,{n}Mom for{n}a day.	to=190,40,110,75 size=20 font=hand outline=none pad=2
+T1325.BIN/001	18,122,58,20	black	ママー	Mama!	size=12 font=hand outline=none pad=2
+T1325.BIN/002	18,35,200,60	black	おもりを{n}たのまれたのかい	Got stuck{n}babysitting, eh?	size=20 font=hand outline=none
+T1325.BIN/002	98,125,87,20	black	いいこだね	Good boy.	size=14 font=hand outline=none
+T1325.BIN/003	53,25,245,30	black	でもオッパイでないの。	But I can't make milk.	size=18 font=hand outline=none pad=2
+T1325.BIN/003	163,52,135,46	black	どーすれば{n}いいの？	What do{n}I do?	size=18 font=hand outline=none
+T1325.BIN/003	25,118,55,22	black	バブー	Goo-goo	size=12 font=hand outline=none pad=2
+T1325.BIN/004	20,58,188,46	black	オトナに{n}ならないとムリじゃ	Not till you're{n}a grown-up.	size=20 font=hand outline=none
+T1326.BIN/000	33,25,135,28	black	ウババ、オレ、	Ubaba, I...	size=20 font=hand outline=none
+T1326.BIN/000	160,118,63,22	black	どしたの	What's{n}wrong?	size=12 font=hand outline=none
+T1326.BIN/001	18,18,150,110	black	とーさんが{n}どーして{n}タイホウなのか{n}わかんないのヨ。	I don't get{n}why Dad{n}is a cannon!	size=22 font=hand outline=none
+T1326.BIN/001	203,22,50,20	black	どーん	BOOM	size=14 font=hand outline=none
+T1326.BIN/001	240,100,25,67	black	とーさん	Dad	to=238,122,60,22 size=14 font=hand outline=none
+T1326.BIN/002	18,18,265,28	black	オマエのとーさんはわかいころ	When your dad was young,	to=10,14,250,24 size=16 font=hand outline=none
+T1326.BIN/002	122,43,181,22	black	てっぽうだまじゃった	he was a bullet!	to=125,43,185,24 size=18 font=hand outline=none pad=2
+T1326.BIN/002	25,106,140,24	black	バキューン	Bang!	size=22 font=hand outline=none
+T1326.BIN/002	123,175,60,18	black	フムフム	Uh-huh	size=12 font=hand outline=none
+T1326.BIN/003	none
+T1326.BIN/004	18,42,285,57	black	さくしゃはそこまでしか{n}かんがえつかなかったそうじゃ	Seems the author{n}ran out of ideas there.	size=18 font=hand outline=none
+T1326.BIN/004	93,110,82,22	black	てぬきダネ	Lazy, huh?	size=14 font=hand outline=none
+T1326.BIN/004	18,153,152,30	black	イヤ、きつねじゃヨ	No, a sloth!	size=16 font=hand outline=none
+T1327.BIN/000	166,46,92,26	black	ウババー	Ubabaaa!	size=22 font=hand outline=none
+T1327.BIN/000	220,115,63,52	black	ガチャ	Click	size=16 font=hand outline=none
+T1327.BIN/001	23,40,100,57	black	オレ、{n}ウババ	Me,{n}Ubaba.	size=22 font=hand outline=none
+T1327.BIN/001	233,75,28,77	black	イエーイ	Yeah!	to=266,95,52,40 size=14 font=hand outline=none pad=2
+T1327.BIN/002	none
+T1327.BIN/003	none
+T1327.BIN/004	88,45,215,47	black	みっともない{n}まねはおよし。	Quit that{n}shameful act.	size=20 font=hand outline=none pad=2
+T1321.BIN/003	none
+T1313.BIN/003	238,95,58,20	black	です。	-	
+T1311.BIN/001	230,50,16,26	black	有	-	pad=2
+T1311.BIN/001	140,114,75,28	black	会社	-	pad=2
+T1318.BIN/003	104,40,18,26	black	！	-	pad=2
+T1306.BIN/003	165,28,20,12	black	ヨ	-	pad=1
+T1319.BIN/002	246,143,26,21	black	の	-	pad=2
+T1325.BIN/001	196,98,86,24	black	かーさん。	-	pad=2
+T1326.BIN/001	172,115,16,14	black	。	-	pad=2
+T1312.BIN/003	228,96,14,12	white	！	-	pad=2

@@ -1,6 +1,237 @@
+T0902.BIN/000	20,20,148,40	yellow	た・・・{n}たろうくんっ！	T-t...{n}Taro!	
+T0902.BIN/000	200,58,100,26	yellow	どしたの！？	What's up!?	
+T0902.BIN/001	28,26,135,22	yellow	あのヒトみてっ！	Look at that guy!	
+T0902.BIN/001	245,70,40,22	yellow	え？	Huh?	
+T0902.BIN/002	118,22,82,40	yellow	あっ！	Oh!	
+T0902.BIN/003	40,78,70,20	white	えい	-	
+T0902.BIN/003	25,93,275,45	white	絵入りじゃん！	He's illustrated!	
+T0902.BIN/004	25,96,110,30	yellow	なんだコラ	Wanna fight?	outline=E82020
+T0903.BIN/000	105,25,100,40	purple	えいご	ENGLISH	
+T0903.BIN/001	125,35,80,35	F80080	りか	SCIENCE	pad=4
+T0903.BIN/001	45,42,60,20	F80080	ちっそ	Nitrogen	pad=4 size=14
+T0903.BIN/001	62,85,58,22	F80080	たんそ	Carbon	pad=4 size=14
+T0903.BIN/001	200,82,65,22	F80080	すいそ	Hydrogen	pad=4 size=14
+T0903.BIN/001	42,128,62,22	F80080	ほうそ	Boron	pad=4 size=14
+T0903.BIN/001	222,118,58,22	F80080	ふっそ	Fluorine	pad=4 size=14 to=222,118,98,22
+T0903.BIN/001	200,157,55,22	F80080	へっそ	Bellybutton	pad=4 size=14 to=190,157,125,22
+T0903.BIN/002	88,35,145,32	blue	シャンプー	SHAMPOO	
+T0903.BIN/002	42,105,65,45	blue	えっさ{n}ほいさ	Scrub{n}scrub	
+T0903.BIN/002	198,138,72,48	blue	ほいさ{n}えっさ	Rub{n}rub	to=196,136,76,46
+T0903.BIN/003	40,50,265,30	green	えい・り・しゃん	Eng · Sci · Poo!	
+T0904.BIN/000	100,18,210,46	white	な、なんだこれは！{n}どういうことなんだ！	Wh-what is this!?{n}What's going on here!?	
 T0904.BIN/001	110,22,195,32	white	どうしたらいいんだ	What do we do?	
-T0905.BIN/002	150,38,150,85	white	じんめんう市在住{n}無職　Ａ子　２才{n}逃走中{n}　全国に指名手配	From Jinmen-u City{n}Unemployed, A-ko, 2{n}On the run{n}Wanted nationwide	
+T0904.BIN/002	40,36,185,26	white	ふんづけてみましょう！	Let's try stepping on it!	
+T0904.BIN/002	48,58,46,34	white	A子！	A-ko!	
+T0904.BIN/002	189,111,36,23	white	A子！	A-ko!	
+T0904.BIN/003	20,22,200,40	white	よし！　A子案でいこう！	Right! We go with{n}A-ko's plan!	
+T0904.BIN/004	30,23,105,22	white	で、だれが？	So, who does it?	to=28,20,160,24
+T0904.BIN/004	92,52,92,22	white	オレやだよ。	Not me.	
+T0904.BIN/004	186,62,94,22	white	なんだよー	Come on...	
+T0904.BIN/004	102,92,62,22	white	オレも。	Me neither.	shadow to=105,88,100,24
+T0905.BIN/000	155,70,125,55	white	まきばで{n}エサどろぼう	Feed thief{n}at the farm	
+T0905.BIN/000	66,162,54,11	black	たろうくん	Taro	pad=1 align=c
+T0905.BIN/000	25,176,180,32	red	りんじニュースです！	Breaking news!	
+T0905.BIN/001	210,58,75,45	white	じんめんう市在住{n}無職　Ａ子　２才{n}逃走中{n}　全国に指名手配	Cowface City{n}Jobless A-ko, 2{n}On the run{n}Wanted!	to=208,58,78,48
+T0905.BIN/001	66,162,54,11	black	たろうくん	Taro	pad=1 align=c
+T0905.BIN/001	15,172,190,46	red	ただいま、{n}とうそうちゅうです。	She is currently{n}on the run.	
+T0905.BIN/002	150,42,150,80	white	じんめんう市在住{n}無職　Ａ子　２才{n}逃走中{n}　全国に指名手配	Lives in Cowface City{n}Jobless, A-ko, age 2{n}On the run{n}Wanted nationwide	to=150,42,168,82 align=l tol=110
 T0905.BIN/002	20,180,165,40	red	みかけたらけいさつに{n}ごれんらくください	If you see her,{n}call the police	
+T0905.BIN/003	45,15,175,45	red	A子じゃん！	It's A-ko!	
+T0905.BIN/004	155,30,100,35	white	ハロー	Hello	
+T0906.BIN/000	148,30,105,24	black	ごめんなさい	I'm sorry	
+T0906.BIN/001	14,132,147,40	black	ウシあたまのヒトに{n}ホレてしまったの。	I fell for a guy{n}with a cow's head.	tol=40 pad=2
+T0906.BIN/002	22,22,190,57	black	えいこ{n}A子さん、{n}どうしてもいくんだね？	A-ko,{n}you really must go?	
+T0906.BIN/002	172,156,52,22	black	ええ。	Yes.	
+T0906.BIN/003	202,72,78,26	black	サヨナラ	Goodbye	
+T0906.BIN/004	62,52,145,22	black	えいこしゃん・・・	A-ko...	pad=5 tol=100
+T0907.BIN/000	45,36,40,12	black	かそう	-	
+T0907.BIN/000	38,46,122,28	black	仮装しよう。	Let's dress up.	
+T0907.BIN/000	236,68,48,24	black	よし。	OK.	
+T0907.BIN/001	158,32,120,24	black	これはなんだ？	What's this?	
+T0907.BIN/001	158,96,140,26	black	イルカちゃん！	A dolphin!	
+T0907.BIN/001	148,148,72,24	black	あたりー	Correct!	
+T0907.BIN/002	48,22,182,26	black	な、なんだこれは・・・！？	Wh-what is this...!?	
+T0907.BIN/002	212,86,80,22	black	なんでしょう	Guess!	
+T0907.BIN/003	42,46,118,28	black	えいちゃん。	A stingray.	
+T0907.BIN/003	206,106,68,24	black	アタリ！	Correct!	
+T0907.BIN/004	58,42,135,42	black	さいしょ{n}わかんなかったよ	Didn't get it{n}at first.	
+T0907.BIN/004	208,82,72,22	black	でしょー	Right?	
+T0907.BIN/004	108,132,130,42	black	それ、{n}なかなかいいネ	That one's{n}pretty good.	
+T0908.BIN/000	none
+T0908.BIN/001	62,158,142,30	black	なんだこれは？	What is this?	
+T0908.BIN/002	none
+T0908.BIN/003	none
+T0908.BIN/004	35,12,125,50	white	エイチ{n}Hじゃん！	It's an H!	to=30,14,150,48
+T0908.BIN/004	202,126,100,22	black	どこでわかった？	What gave{n}it away?	to=198,118,118,36 size=15
+T0909.BIN/000	128,28,140,42	white	えいいち{n}栄一しらない？	Seen Eiichi?	
+T0909.BIN/001	122,36,176,44	white	あそこで{n}シャンプーしてるよ	He's over there,{n}shampooing.	
+T0909.BIN/002	15,13,190,60	white	えいいち{n}栄一オマエ、{n}またシャンプーかよ	Eiichi, you're{n}shampooing again?	
+T0909.BIN/003	118,62,165,24	white	ほっといてちょーだい	Leave me alone!	
+T0910.BIN/000	32,90,118,15	orange	なぞ　ちゅうごくじん	-	
+T0910.BIN/000	32,103,113,36	909090	謎の中国人	Mystery Man{n}from China	pad=3 tol=45
+T0910.BIN/000	183,104,105,34	909090	陳李安	Chin Li-An	pad=1 tol=45
+T0910.BIN/000	196,134,78,14	orange	ちん・り・あん	-	
+T0910.BIN/001	68,16,186,34	white	ちんりあん{n}陳李安のたたかいかた	How Chin Li-An{n}fights	to=60,14,200,38
+T0910.BIN/001	158,86,124,22	white	やんのかコラ！	Wanna go, punk!?	font=hand
+T0910.BIN/002	122,22,78,24	white	かまえる。	Takes a stance.	to=90,20,150,26
+T0910.BIN/002	45,54,62,22	white	フン！	Hmph!	font=hand
+T0910.BIN/002	180,78,62,24	white	ムム！	Hmm!	font=hand
+T0910.BIN/003	22,18,96,30	white	ホエーッ！	Hwaaah!	font=hand
+T0910.BIN/003	122,13,72,32	white	いかく{n}威嚇する	Glares	
+T0910.BIN/003	232,104,60,22	white	ムー！	Mmm!	font=hand
+T0910.BIN/004	102,13,140,55	white	かた　き{n}型を決めながら{n}ゆっくりにげる。	Strikes a pose{n}and slowly{n}backs away.	
+T0910.BIN/004	238,84,34,34	white	うむ	Hm.	font=hand pad=2
+T0911.BIN/000	132,48,136,60	black	ママ、{n}ちんりじゃん{n}ってなんなの？	Mom, what's{n}a chin-ri-jan?	
+T0911.BIN/001	108,52,200,42	black	マ、ママはいそがしいから{n}パパにきいてみなさい。	M-Mom's busy.{n}Go ask Papa.	
+T0911.BIN/001	183,128,64,20	black	うん・・・	OK...	
+T0911.BIN/002	72,62,112,40	black	パパー！	Papaaa!	font=hand
+T0911.BIN/003	28,68,120,34	black	ちんりじゃん{n}ってなに？	What's a{n}chin-ri-jan?	
+T0911.BIN/003	163,86,130,22	black	ウンパパにきけ。	Ask Un-Papa.	
+T0911.BIN/004	76,26,182,66	black	わかるわけないじゃろ{n}としよりをいじめないで{n}おくれ、せがれ。	How should I know?{n}Don't pick on an old{n}man, Sonny.	tol=40 pad=2
+T0912.BIN/000	40,55,238,40	white	「ちん・り・しゃん」について{n}かんがえました	I thought about{n}"chin-ri-shan."	pad=6 shadow
+T0912.BIN/001	38,53,165,40	white	かんがえてるうちに{n}ねてしまいました。	While thinking,{n}I fell asleep.	pad=6 shadow
+T0912.BIN/002	112,110,96,20	white	そして・・・	And then...	pad=6 shadow
+T0912.BIN/003	55,40,213,60	white	おきたら{n}なにをかんがえてたのか{n}わすれました。	When I woke up,{n}I'd forgotten what{n}I was thinking about.	pad=6 shadow
+T0913.BIN/000	28,48,150,22	black	これからどーする？	What now?	size=18
+T0913.BIN/000	178,83,104,22	black	こまったわね	What a pickle.	pad=1 tol=40
+T0913.BIN/001	108,56,165,38	black	たろうくん、あん{n}なんかいい案ない？	Taro, got any{n}good ideas?	
 T0913.BIN/002	110,12,130,40	yellow	トイレ！	Potty!	
+T0913.BIN/003	22,28,132,36	black	めいあん{n}それは名案だわ！	What a great idea!	
+T0913.BIN/003	182,62,86,42	black	さすがは{n}おとこね！	Spoken like{n}a man!	pad=1 tol=40
+T0913.BIN/004	128,50,115,52	black	あん{n}ちんこ案には{n}かなわないワ！	Nothing beats{n}a wee-wee idea!	
+T0913.BIN/004	238,50,54,24	black	いきましょ{n}いきましょ	Let's go,{n}let's go	
+T0913.BIN/004	118,132,60,24	black	らんら{n}らんらん	La-la{n}la-la-la	
+T0914.BIN/000	52,28,215,36	red	なんだこれは！	What is this!?	
+T0914.BIN/001	32,20,96,24	white	どうした？	What's up?	size=16
+T0914.BIN/001	142,26,82,18	white	なんだなんだ	What is it?	
+T0914.BIN/001	242,16,62,20	white	どうした	What?	
+T0914.BIN/002	48,16,176,44	yellow	なにやら へんなモノが{n}はえてきたんだ！	Something weird{n}just sprouted!	
+T0914.BIN/003	none
+T0914.BIN/004	18,22,100,26	pink	けだもの－！	Beast!	
+T0914.BIN/004	52,62,70,26	orange	にげろ－	Run!	
+T0914.BIN/004	162,18,112,34	yellow	アイツはもう{n}ヒトじゃなーい！	He's not human{n}anymore!	
+T0914.BIN/004	198,56,100,26	red	ヒトでなしー	Monster!	
+T0914.BIN/004	188,83,46,20	green	きゃー	Eek!	
+T0915.BIN/000	128,38,165,26	black	？なにしてんの？	What're you doing??	
+T0915.BIN/001	138,26,130,24	black	みてのとおり	What's it look like?	
+T0915.BIN/001	178,78,75,16	gray	ミーンミンミン	Bzzz bzz bzz	
+T0915.BIN/002	98,38,125,30	black	ちんこシャン	Wee-wee wash	
+T0915.BIN/002	32,98,32,14	gray	ミーン	Bzzz	
+T0915.BIN/002	208,78,96,16	gray	ミーンミンミン・・・	Bzzz bzz bzz...	
+T0916.BIN/000	38,46,36,26	white	あ！	Oh!	
+T0916.BIN/000	78,34,86,44	white	みて！{n}なんだ？	Look!{n}What's that?	
+T0916.BIN/001	22,38,200,45	white	めずら{n}珍しいヒトがいるっ！	There's a rare guy!	
+T0916.BIN/002	58,22,150,40	white	かっこいいね。{n}で、なにしてんの？	Looking cool.{n}So, what're you doing?	
+T0916.BIN/003	178,42,80,22	white	いいだろ。	Nice, huh?	
+T0916.BIN/003	158,88,145,37	white	こうごうせい{n}光合成してるんだ	I'm photosynthesizing.	
+T0916.BIN/004	18,18,145,33	white	めずら{n}キミは珍しいから、	You're so rare,	size=15 align=l
+T0916.BIN/004	62,55,85,46	pink	ちん{n}珍ちゃん	Rarey?	size=26 to=55,64,120,32 align=l pad=5
+T0916.BIN/004	138,74,125,26	white	ってよんでいい？	can I call you	size=15 to=20,46,200,18 align=l tol=40 pad=2
+T0916.BIN/004	52,142,82,22	white	モチロン！	Of course!	
+T0917.BIN/000	30,50,160,24	white	これが　です。	This is	to=20,50,70,24 align=r size=16
+T0917.BIN/000	68,50,74,24	88F860	りょくち	Greenland.	to=92,50,120,24 align=l size=16
+T0917.BIN/000	82,148,62,52	88F860	緑地	Green{n}land	pad=5 size=14
+T0917.BIN/001	30,50,150,24	white	これが　です。	This is	to=20,50,70,24 align=r size=16
+T0917.BIN/001	68,50,52,24	F83068	さんち	Highland.	to=92,50,120,24 align=l size=16
+T0917.BIN/001	82,155,62,45	F83068	山地	High{n}land	pad=5 size=14
+T0917.BIN/002	30,50,175,24	white	で、これが　でしょ	And this must be	to=10,50,130,24 align=r size=16
+T0917.BIN/002	98,50,60,24	9038F8	いわち	Rockland.	to=142,50,120,24 align=l size=16
+T0917.BIN/002	88,158,56,44	gray	岩地	Rock{n}land	pad=5 size=14
+T0917.BIN/003	30,50,165,24	white	これが　じゃん？	So this is	to=10,50,95,24 align=r size=16
+T0917.BIN/003	68,50,64,24	9888F8	ぬまち	Marshland?	to=107,50,120,24 align=l size=16
+T0917.BIN/003	85,150,65,50	9888F8	沼地	Marsh{n}land	pad=5 size=14
+T0917.BIN/004	32,32,148,20	white	？こ・・・これは・・・	Wh...what's this...	
+T0917.BIN/004	68,48,120,40	pink	ちんち{n}珍地・・・ん！？	Wee-wee...land!?	to=60,48,150,40
+T0917.BIN/004	100,132,52,32	pink	珍地	Wee-wee{n}land	pad=5 size=14
+T0919.BIN/000	185,90,100,14	blue	ウン・リー・アン	-	
+T0919.BIN/000	32,103,113,30	909090	謎の中国人	Mystery Man{n}from China	pad=3 tol=45
+T0919.BIN/000	183,103,105,32	909090	雲李杏	Un Li-An	pad=3 tol=45
+T0919.BIN/000	32,129,118,14	blue	なぞ　ちゅうごくじん	-	
 T0919.BIN/001	15,15,140,45	black	ウン・リー・アン{n}のたたかいかた	How Un Li-An{n}fights	
-T0919.BIN/001	265,15,55,155	black	なんのよーだ？	What{n}d'you{n}want?	to=272,40,48,80
+T0919.BIN/001	272,24,32,62	black	なんの	What do you want?	to=162,2,155,26
+T0919.BIN/001	282,86,24,78	black	よーだ？	-	pad=1
+T0919.BIN/001	85,87,35,15	black	ハー	Hah!	font=hand
+T0919.BIN/002	15,15,141,44	black	まず、よつんばいで{n}３かいまわる！	First, crawl{n}around 3 times!	pad=1 to=10,12,140,48
+T0919.BIN/002	273,40,32,58	black	なにし	What the heck?	to=162,2,155,26
+T0919.BIN/002	282,98,24,60	black	とんじゃ	-	pad=1
+T0919.BIN/003	15,15,138,44	black	おわったらすぐに{n}「ワン！」という。	Next, say{n}"Woof!" at once.	pad=1 to=10,12,140,48
+T0919.BIN/003	114,99,36,30	black	ワ	Woof!	font=hand pad=1 to=108,102,46,22
+T0919.BIN/003	130,126,36,42	black	ン	-	pad=1
+T0919.BIN/003	275,28,24,72	black	ナメてん	You mocking me?	to=162,2,155,26
+T0919.BIN/003	281,100,18,50	black	だろ	-	pad=1
+T0919.BIN/004	18,18,130,40	black	すかさず！{n}しろはたをあげる	Then quick!{n}Raise a white flag.	
+T0919.BIN/004	92,116,32,17	black	サッ	Fwip	font=hand
+T0919.BIN/004	82,132,112,36	black	ごくい{n}これ極意なり	Secret{n}technique!	pad=1 to=82,134,112,36
+T0919.BIN/004	276,68,28,40	black	なんだ	What is this?	to=150,2,118,26
+T0919.BIN/004	282,108,22,62	black	これは	-	pad=1
+T0920.BIN/000	62,22,192,52	yellow	いったい{n}なんだこれは！？	What on earth{n}is this!?	shadow pad=5
+T0920.BIN/001	18,14,280,44	yellow	うちゅうじん{n}宇宙人からのメッセージかも！	Maybe it's a message{n}from aliens!	shadow pad=5
+T0920.BIN/001	32,86,62,20	yellow	なんだろう	What is it?	shadow pad=5
+T0920.BIN/001	188,68,72,30	yellow	いやいや、{n}おちつけよ	Whoa,{n}calm down.	shadow pad=5
+T0920.BIN/001	18,122,72,20	yellow	わからないな	No idea.	shadow pad=5
+T0920.BIN/001	202,116,98,28	yellow	ただの{n}イタズラかもしれん	Maybe just{n}a prank.	shadow pad=5 to=200,118,115,28
+T0920.BIN/001	22,60,42,22	black	ガヤ	Mutter	font=hand
+T0920.BIN/001	112,58,42,20	black	ザワ	Murmur	font=hand
+T0920.BIN/001	238,53,40,24	black	ザワ	Murmur	font=hand
+T0920.BIN/001	252,98,42,22	black	ガヤ	Mutter	font=hand
+T0920.BIN/001	28,142,40,26	black	ザワ	Murmur	font=hand
+T0920.BIN/002	18,12,150,36	yellow	うんこと・・・	A poo...	shadow pad=5
+T0920.BIN/002	128,48,170,34	yellow	リーチぼう・・・	and a riichi stick...	shadow pad=5
+T0920.BIN/002	18,128,124,24	yellow	ま、まさか・・・	N-no way...	shadow pad=5
+T0920.BIN/002	68,152,234,30	yellow	いや、そのまさかかもしれん！	Maybe it IS!	shadow pad=5
+T0920.BIN/003	18,22,115,20	red	もしかして・・・	Could it be...	
+T0920.BIN/003	58,38,205,48	red	うん・リー	Un-Li	
+T0920.BIN/003	218,74,80,20	red	じゃん！？	...right!?	
+T0920.BIN/003	58,106,50,22	black	はっ！	Gasp!	
+T0920.BIN/003	218,128,44,20	black	え！？	Huh!?	
+T0920.BIN/003	68,173,55,20	black	マジかよ	No way.	
+T0920.BIN/004	18,18,185,24	yellow	で、「うん・リー」ってなんだ？	So what's an "Un-Li"?	shadow pad=5
+T0920.BIN/004	142,43,120,24	yellow	そんなのしるかい	Beats me.	shadow pad=5
+T0920.BIN/004	48,73,100,24	yellow	ナゾすぎるぞ！	Too weird!	shadow pad=5
+T0920.BIN/004	138,88,162,24	yellow	いったいなんなんだ！？	What the heck is it!?	shadow pad=5
+T0920.BIN/004	212,128,76,24	yellow	ワカラン！	No clue!	shadow pad=5
+T0920.BIN/004	18,178,162,24	yellow	どういういみがあるんだ	What does it mean?	shadow pad=5
+T0920.BIN/004	182,63,50,20	black	ガヤ	Mutter	font=hand
+T0920.BIN/004	38,103,44,24	black	ガヤ	Mutter	font=hand
+T0920.BIN/004	230,153,44,26	black	ガヤ	Mutter	font=hand
+T0921.BIN/000	52,42,215,26	white	よいこのみなさんにおしらせ	A notice for all good kids	
+T0921.BIN/000	18,84,284,72	white	おきモノ「はてな」おだい「なんだこれは」{n}そのこたえ「うんりしゃん」のアイデアを{n}ぼしゅうしています。{n}いいアイデアがうかんだらおくってください	Trinket "?" - Theme: "What is this?"{n}We want your ideas for the answer,{n}"un-ri-shan."{n}Got a good idea? Send it in!	
+T0921.BIN/001	62,92,202,52	white	いちばんおもしろかったひと、{n}ちゅうせんで１めいさまに、{n}はくしゅをおくります。	For the funniest one,{n}one lucky winner gets{n}a round of applause.	
+T0921.BIN/002	52,36,216,60	white	なお、{n}とうせんしゃのはっぴょうは{n}いたしません。あしからず。	Note: winners will{n}not be announced.{n}Sorry! (See footnote.)	
+T0921.BIN/002	116,102,32,36	white	ズ	Note	pad=1 to=100,104,60,30
+T0922.BIN/000	none
+T0922.BIN/001	none
+T0922.BIN/002	none
+T0923.BIN/000	18,18,155,24	black	キャンデーが・・・	Candies...	
+T0923.BIN/001	88,48,55,30	black	１コ	One	
+T0923.BIN/002	118,148,55,30	black	２コ	Two	
+T0923.BIN/003	138,22,145,22	black	え？なんだこれは！	Huh? What's this!	
+T0923.BIN/003	18,92,85,32	black	うんコ	Poo!	
+T0924.BIN/000	12,12,278,42	red	な、なんだこれは！？	Wh-what is this!?	shadow pad=6
+T0924.BIN/001	12,42,152,46	black	とりあえず{n}かぞえておこう！	For now,{n}let's count them!	
+T0924.BIN/002	32,46,176,42	white	うんこいち！	Poo one!	shadow pad=6 size=36
+T0924.BIN/003	92,26,146,42	white	うんこに！	Poo two!	shadow pad=6 size=36
+T0924.BIN/004	82,46,212,42	white	うんこしゃん！	Poo fwee!	shadow pad=6 size=36
+T0925.BIN/000	none
+T0925.BIN/001	32,35,176,46	black	あ、こんにちは！{n}はじめまして	Oh, hello!{n}Nice to meet you.	
+T0925.BIN/002	122,37,136,44	black	なまえ、{n}なんていうの？	What's{n}your name?	
+T0925.BIN/002	12,97,132,40	black	とぐろうんこ{n}「うんめい」ダヨ	I'm a coiled poo{n}named "Doody"!	
+T0925.BIN/002	218,122,54,20	black	へぇー	Ooh.	
+T0925.BIN/003	18,37,166,26	black	おともだちになろう！	Let's be friends!	
+T0925.BIN/003	62,78,50,22	black	うん！	Yeah!	
+T0925.BIN/003	152,84,146,33	black	「うんちゃん」{n}ってよんでいい？	Can I call you{n}"Poopsie"?	size=16
+T0925.BIN/003	40,199,76,18	black	いいよ！	Sure!	size=16 pad=1
+T0925.BIN/004	48,52,135,26	black	なにしてあそぶ？	What should we play?	size=16 to=30,50,180,28
+T0925.BIN/004	162,88,122,24	black	どうしようかな	Let me think...	
+T0927.BIN/000	52,14,166,40	white	かお{n}あら、いい香り！	Ooh, you smell nice!	outline=none shadow pad=5 tol=12
+T0927.BIN/001	138,12,165,52	white	どこのシャンプー{n}つかってるの！？	What shampoo{n}do you use!?	outline=none shadow pad=5 tol=12
+T0927.BIN/002	158,43,98,22	green	うんちシャン	Poo Shampoo,	shadow pad=5 size=16
+T0927.BIN/002	160,62,138,10	white	うんちシャンに{n}きまってんじゃん	of course!	outline=none shadow pad=5 size=16 to=165,63,130,20 tol=12
+T0927.BIN/002	254,43,24,20	white	に	-	tol=12 pad=3
+T0927.BIN/002	16,122,68,26	989898	あらまっ	-	tol=22 pad=2
+T0927.BIN/002	200,62,40,20	white	(あらまっ: drawn from a sky-text box, the ground row erases)	Oh my!	outline=none shadow to=14,124,72,24 tol=12
+T0927.BIN/002	116,150,50,20	989898	くんくん	-	tol=15 pad=1
+T0927.BIN/002	200,62,40,20	white	(くんくん: drawn from a sky-text box)	Sniff sniff	outline=none shadow to=110,151,64,18 tol=12
+T0927.BIN/003	82,157,166,44	white	フケ・カユミをとめ{n}ゆびどおりもなめらか	Stops dandruff and itch,{n}leaves hair silky smooth	
+T0927.BIN/004	102,20,182,32	white	だんぜん　か{n}断然買っちゃうわ！{n}ありがと！	I'm so buying it!{n}Thanks!	outline=none shadow pad=6 to=100,24,190,56 align=l tol=12
+T0927.BIN/004	104,56,100,24	989898	ありがと！	-	tol=60 pad=2

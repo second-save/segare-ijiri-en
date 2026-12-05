@@ -1,0 +1,86 @@
+T1502.BIN/000	180,35,80,35	black	ん一。	Hmm.	font=hand
+T1502.BIN/001	75,35,102,40	black	よっしゃ！	All right!	to=55,25,160,45 font=hand
+T1502.BIN/002	150,20,130,45	black	できたヨ！	Done!	
+T1502.BIN/003	40,45,105,165	yellow	それは{n}「せーしょ」{n}ざましょ？	That's a{n}"clean copy"?	to=4,6,170,90 pad=5
+T1502.BIN/003	150,8,150,205	404050	せーしょ{n}清書	CLEAN{n}COPY	to=165,60,140,100 pad=5 font=hand
+T1504.BIN/000	225,45,45,85	black	んー。	Hmm.	to=215,60,90,30 font=hand
+T1504.BIN/000	68,160,65,30	black	にもつ	Bag	font=hand
+T1504.BIN/001	none
+T1504.BIN/002	80,40,140,85	black	せいの・・・	Heave...	to=60,35,170,45 font=hand
+T1504.BIN/003	100,60,90,40	black	んー	Nnngh	font=hand
+T1504.BIN/004	175,155,45,40	black	ン!!	Ugh!!	to=160,150,90,40 font=hand
+T1505.BIN/000	100,55,120,40	black	よーし・・・	Okay...	to=80,40,160,35 font=hand
+T1505.BIN/001	95,35,190,65	black	うりゃー！	Hyaaah!	
+T1505.BIN/002	65,65,95,40	black	バリッ！	RIP!	
+T1505.BIN/002	88,192,66,20	black	バサバサ	Flump flump	to=50,192,150,30 font=hand
+T1505.BIN/003	78,55,68,28	black	せいしょ	Clean copies	to=20,30,130,28 font=hand
+T1505.BIN/003	216,50,38,64	black	あーん	Waah	to=200,60,90,30 font=hand
+T1506.BIN/000	35,20,135,105	black	んー！	Nngh!	
+T1506.BIN/001	40,20,135,105	black	んー！	Nngh!	
+T1506.BIN/002	35,20,135,105	black	んー！	Nngh!	
+T1506.BIN/003	40,20,135,105	black	んー！	Nngh!	
+T1506.BIN/004	35,20,135,105	black	んー！	Nngh!	
+T1507.BIN/000	28,18,90,50	black	これ、{n}だれの？	Whose{n}is this?	
+T1507.BIN/000	208,96,58,82	black	せら	Sera	
+T1507.BIN/001	102,118,32,62	black	せら	Se{n}ra	size=14
+T1507.BIN/001	185,90,80,28	black	せらの。	Sera's.	
+T1508.BIN/000	40,55,60,55	black	せ	Se	
+T1508.BIN/001	210,50,60,50	black	ら	Ra	
+T1508.BIN/002	190,35,75,45	black	しょ	Sho	
+T1508.BIN/003	none
+T1508.BIN/004	168,45,100,28	black	みえましぇん。	I can't shee.	
+T1509.BIN/000	128,46,64,24	black	ばかだね	DUMMY	pad=2
+T1509.BIN/001	65,35,55,55	black	せ	Se	
+T1509.BIN/002	100,24,95,26	black	ばかだね	DUMMY	pad=2 size=20
+T1509.BIN/003	215,35,50,45	black	ら	Ra	
+T1509.BIN/004	55,35,75,180	pink	ひだり。	Left.	to=45,90,95,50 pad=6 tol=100
+T1510.BIN/000	40,30,105,35	black	だれの？	Whose?	font=hand
+T1510.BIN/000	180,40,80,55	black	おう{n}王の。	The king's.	to=165,45,150,35 font=hand
+T1510.BIN/001	65,22,115,28	black	これは？	And this?	font=hand
+T1510.BIN/001	192,58,66,30	black	おの。	Axe the king.	to=165,45,150,35 font=hand
+T1510.BIN/002	50,40,105,35	black	これは？	And this?	font=hand
+T1511.BIN/000	none
+T1511.BIN/001	none
+T1511.BIN/002	none
+T1513.BIN/000	none
+T1515.BIN/000	none
+T1515.BIN/001	none
+T1515.BIN/002	none
+T1515.BIN/003	30,30,130,60	yellow	オイッ！	Hey!	pad=6 shadow
+T1516.BIN/000	none
+T1516.BIN/001	none
+T1516.BIN/002	none
+T1516.BIN/003	none
+T1516.BIN/004	none
+T1517.BIN/000	none
+T1517.BIN/001	45,15,160,90	white	せらしょ！	Serasho!	pad=5
+T1517.BIN/002	none
+T1517.BIN/003	none
+T1518.BIN/000	none
+T1518.BIN/001	none
+T1518.BIN/002	none
+T1519.BIN/000	40,35,130,65	gray	ほう のう{n}奉納	OFFERING	pad=4
+T1519.BIN/001	55,40,210,65	pink	りっぱなせがれに{n}なれますように！	Let me grow up{n}to be a fine Sonny!	pad=4
+T1519.BIN/002	45,140,140,60	red	それでは{n}たりません。	That's not{n}enough.	pad=4
+T1520.BIN/000	70,35,185,22	yellow	しょうがく　ねんせい	-	
+T1520.BIN/000	70,55,185,38	yellow	小学70年生	Grade 70	
+T1520.BIN/000	135,82,60,18	yellow	り　か	-	
+T1520.BIN/000	128,98,70,40	yellow	理科	SCIENCE	
+T1520.BIN/000	45,140,240,60	white	「ほーしょ」{n}ってなんだろう？	"Spoor"...{n}what's that?	
+T1520.BIN/001	30,20,165,30	black	これが「胞子」よ	This is a "spore."	pad=5 tol=90
+T1520.BIN/001	100,46,60,18	black	ほうし	-	
+T1520.BIN/001	95,175,65,30	orange	ふ〜ん	Hmm...	
+T1521.BIN/000	18,40,165,62	black	せがれ、コレが{n}「おにもつ」ヨ	Sonny, THIS is{n}"luggage."	shadow pad=6
+T1521.BIN/001	35,70,120,45	black	ほー。	Ooh.	font=hand
+T1525.BIN/000	110,40,130,55	black	これ、なんの{n}おにもつ？	What kind of{n}luggage is it?	
+T1525.BIN/001	55,50,100,30	black	ホラーの。	Horror kind.	
+T1525.BIN/002	none
+T1525.BIN/003	none
+T1525.BIN/004	55,40,90,40	black	ほら、ね	See? Horror.	
+T1525.BIN/004	195,50,50,30	black	うん	Yeah.	
+T1527.BIN/000	none
+T1527.BIN/001	45,30,35,60	white	んー	Nngh...	to=15,35,110,35
+T1527.BIN/002	40,25,40,75	white	ほらっ	Hup!	to=15,35,100,40
+T1527.BIN/003	none
+T1510.BIN/001	244,82,16,18	black	。	-	
+T1520.BIN/001	28,18,170,34	787878	これが「胞子」よ	-	tol=50

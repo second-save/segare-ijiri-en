@@ -1,0 +1,51 @@
+T2102.BIN/000	90,20,50,60	f83078	春	Spring	to=40,15,180,40 pad=4
+T2102.BIN/001	90,20,50,60	f83078	夏	Summer	to=40,15,180,40 pad=4
+T2102.BIN/002	90,20,50,60	f83078	秋	Fall	to=40,15,180,40 pad=4
+T2102.BIN/003	90,20,50,60	f83078	冬	Winter	to=40,15,180,40 pad=4
+T2102.BIN/004	36,40,100,50	black	ほら。	See?	
+T2107.BIN/000	146,48,64,34	black	はー	Haaah	font=hand size=18
+T2107.BIN/001	none
+T2107.BIN/002	none
+T2108.BIN/000	146,48,64,34	black	はー	Haaah	font=hand size=18
+T2108.BIN/001	186,26,52,26	black	パタ	Pat	font=hand size=18
+T2108.BIN/001	200,62,64,32	black	パタ☆	pat!	font=hand size=18
+T2108.BIN/002	none
+T2108.BIN/003	154,26,136,52	black	ああ、{n}いいなぁー	Ahh,{n}that's nice...	
+T2109.BIN/000	146,48,64,34	black	はー	Haaah	font=hand size=18
+T2109.BIN/001	54,86,20,108	9830f8	さいきん、どう？	How've{n}you{n}been?	to=2,100,60,80 size=16
+T2109.BIN/001	174,84,66,18	black	キュ　キュ	Squeak squeak	font=hand to=160,80,100,22 size=14
+T2109.BIN/002	172,72,52,22	black	キュ	Squeak	font=hand size=16
+T2109.BIN/002	234,94,36,22	black	キュ	squeak	font=hand to=225,92,80,24 size=16
+T2109.BIN/002	258,136,26,92	e838f8	いや、べつに。	Eh,{n}not{n}much.	to=250,130,68,80 size=16
+T2109.BIN/003	70,34,74,28	black	あれ？	Huh?	
+T2110.BIN/000	146,48,64,34	black	はー	Haaah	font=hand size=18
+T2110.BIN/001	186,32,46,26	black	ペチ	Pat	font=hand size=18
+T2110.BIN/001	206,62,44,36	black	ペチ	pat!	font=hand size=18
+T2110.BIN/002	none
+T2113.BIN/000	100,32,148,46	black	よーし！	All right!	font=hand size=34
+T2113.BIN/000	236,92,26,82	black	ハンケチ	Hanky	font=hand to=238,108,80,30
+T2113.BIN/001	42,58,142,40	black	おりゃー	Hyaaah!	font=hand size=30
+T2113.BIN/001	158,102,60,20	black	ドタドタ	thud thud	font=hand to=150,98,90,22 size=14
+T2113.BIN/002	66,42,138,42	black	うりゃー	Yaaah!	font=hand size=30
+T2113.BIN/002	118,102,60,20	black	ドタドタ	thud thud	font=hand to=105,98,90,22 size=14
+T2113.BIN/003	132,36,102,38	black	うわー	Whoaaa!	font=hand size=26
+T2113.BIN/004	236,62,32,62	black	キャー	Eek!	font=hand to=232,60,80,30
+T2114.BIN/000	44,42,100,24	black	これじゃダメ×	This won't do!	font=hand size=16
+T2114.BIN/000	212,28,62,146	black	はげあたまを{n}ハンケチで{n}たたくばあいは、	When patting{n}a bald head{n}with a hanky,	to=200,40,118,90 size=15
+T2114.BIN/000	138,172,52,36	black	ひらひら	flap flap	font=hand size=16
+T2114.BIN/001	216,36,28,124	black	みずでぬらす。	Wet it{n}first.	to=196,50,122,60 size=22
+T2114.BIN/002	40,96,52,22	black	うわっ	Whoa!	font=hand
+T2114.BIN/002	166,84,38,90	black	ピシャッ	Thwack!	font=hand to=162,96,80,28 size=18
+T2114.BIN/003	30,22,94,36	e87088	コラ！	Hey!!	outline=000000 size=26
+T2114.BIN/003	242,26,48,104	black	ぶじ、{n}おこられる。	Success:{n}he got{n}mad.	to=230,24,88,70 size=16
+T2114.BIN/003	184,96,64,24	black	ゴチン	Bonk	font=hand size=16
+T2114.BIN/003	216,126,46,18	black	イテ	Ow	font=hand size=14
+T2115.BIN/000	59,44,24,114	black	ハゲみがき		
+T2115.BIN/000	199,167,80,30	black	３０分{n}１０００えん		
+T2115.BIN/001	59,44,24,114	black	ハゲみがき		
+T2115.BIN/001	199,167,80,30	black	３０分{n}１０００えん		
+T2115.BIN/002	59,44,24,114	black	ハゲみがき		
+T2115.BIN/002	199,167,80,30	black	３０分{n}１０００えん		
+T2115.BIN/003	59,44,24,114	888888	ハゲみがき		
+T2115.BIN/003	199,167,80,30	888888	３０分{n}１０００えん		
+T2115.BIN/004	none

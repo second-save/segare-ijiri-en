@@ -6,8 +6,7 @@ T0102.BIN/003	155,98,145,34	red	ちゃんときいてました！	I heard you{n}
 T0102.BIN/003	28,152,76,26	red	いいえ	No.	font=hand
 T0102.BIN/004	16,24,222,28	black	「むすめ」っていったのに	I said "daughter"...	font=hand
 T0102.BIN/004	42,56,260,70	red	またそうやっていいわけして！{n}まったくアンタってこは…	There you go, making{n}excuses again! Honestly,{n}you're such a...	font=hand
-T0102.BIN/004	62,132,54,20	black	ちがうョ	-	
-T0102.BIN/004	14,138,52,62	red	ち	No!	font=hand to=8,150,60,36
+T0102.BIN/004	12,134,104,66	black	ちがうョ	No!	font=hand to=8,150,70,36
 T0102.BIN/004	78,194,136,28	red	こまったこね！	What a handful!	font=hand
 T0103.BIN/000	138,30,150,62	white	ボクのママは{n}キリンだよ	My Mom is{n}a giraffe.	
 T0103.BIN/002	156,190,76,24	white	でかいね	Big, huh.	

@@ -1,0 +1,56 @@
+T0601.BIN/000	none
+T0602.BIN/000	none
+T0604.BIN/000	none
+T0605.BIN/000	none
+T0607.BIN/000	none
+T0608.BIN/000	none
+T0609.BIN/000	16,14,282,74	black	1バン、{n}オウチ カラキタ せがれデス！{n}ゾウサン、ウタイマス！	No. 1!{n}I'm Sonny, from home!{n}I'll sing "Little Elephant"!	
+T0609.BIN/000	180,126,84,42	black	キンチョー{n}シテマス！	I'm so{n}nervous!	
+T0609.BIN/001	14,20,292,80	black	ぞーおさん	Eeele-phaaant	size=40
+T0609.BIN/001	240,94,66,30	black	ん	-	
+T0609.BIN/001	40,60,60,52	gray	ぞ	-	
+T0609.BIN/001	210,44,95,82	gray	ん	-	
+T0609.BIN/002	14,12,295,86	black	とーおさん？	Daaaa-ddy?	size=50
+T0609.BIN/002	248,96,60,34	black	ん	-	
+T0609.BIN/003	14,15,292,82	black	かーあさん	Moooom-myyy	size=41
+T0609.BIN/003	14,96,40,40	black	か	-	
+T0609.BIN/004	12,12,142,46	black	かーさん、	Mommy,	to=10,15,140,34 size=20
+T0609.BIN/004	158,12,136,46	black	ねーさん、	Sis,	to=160,15,140,34 size=20
+T0609.BIN/004	100,58,118,34	black	じーさん、	Grandpa,	to=100,58,120,28 size=18
+T0609.BIN/004	178,80,126,36	black	ばーさん	Grandma,	to=190,88,120,26 size=18
+T0609.BIN/004	182,116,124,38	black	にーさん	Bro...	to=190,122,120,26 size=18
+T0609.BIN/004	28,110,130,26	black	もういいから、ネ！	That's enough, OK!	size=12 pad=1
+T0609.BIN/004	100,166,55,32	black	ずるずる	drag{n}drag	size=11
+T0610.BIN/000	none
+T0611.BIN/000	none
+T0613.BIN/000	none
+T0614.BIN/000	none
+T0616.BIN/000	30,20,52,105	white	うどん	U{n}D{n}O{n}N	pad=5 size=26
+T0616.BIN/000	236,20,52,95	white	そば	S{n}O{n}B{n}A	pad=5 size=27
+T0617.BIN/000	none
+T0618.BIN/000	14,14,294,74	black	3ばん、{n}カメアリからきたくだんです！{n}ドナドナをうたいます！	No. 3!{n}I'm Kudan, from Kameari!{n}I'll sing "Donna Donna"!	
+T0618.BIN/000	12,122,74,62	black	パチ{n}パチ	clap{n}clap	size=16
+T0618.BIN/001	22,22,290,84	black	あーるーはー…	Ooone daaay...	to=15,15,270,45 size=37
+T0618.BIN/001	22,100,80,30	black	あ	-	
+T0618.BIN/001	180,82,108,50	orange	カーン	BONG!	size=34
+T0618.BIN/002	24,76,108,32	black	くだんサン！	Kudan!	size=31
+T0618.BIN/003	34,48,164,62	black	かたまってる！	He froze!	size=35
+T0618.BIN/003	36,100,30,24	black	か	-	
+T0619.BIN/000	64,98,124,34	white	アフタヌーン	Afternoon	
+T0619.BIN/001	52,62,32,20	black	ごご	-	
+T0619.BIN/001	118,62,44,20	black	うま	-	
+T0619.BIN/001	38,80,124,38	black	午後は馬	After-NEIGH-n!	to=20,60,200,50 size=22
+T0619.BIN/001	152,148,140,40	black	わかった？	Get it?	
+T0620.BIN/000	28,84,144,34	white	アフタヌーン	Afternoon	
+T0620.BIN/001	58,62,40,20	black	ごご	-	
+T0620.BIN/001	136,62,22,20	black	き	-	
+T0620.BIN/001	42,82,156,40	black	午後は切れ	After-SNIP-n!	tol=30 pad=2 size=22
+T0620.BIN/001	138,138,140,44	black	わかった？	Get it?	tol=30 pad=2
+T0621.BIN/000	58,94,124,34	white	アフタヌーン	Afternoon	
+T0621.BIN/001	92,78,40,20	black	ごご	-	
+T0621.BIN/001	162,78,46,20	black	かた	-	
+T0621.BIN/001	82,94,156,40	black	午後は固い	After-STONE!	tol=30 pad=2 size=23
+T0622.BIN/000	none
+T0623.BIN/000	none
+T0625.BIN/000	none
+T0626.BIN/000	none

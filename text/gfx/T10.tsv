@@ -1,0 +1,179 @@
+T1002.BIN/000	113,40,157,46	black	せがれ、あしたは{n}うんどうさいヨ	Sonny, tomorrow's{n}Sports Day!	to=113,38,200,48 size=17
+T1002.BIN/000	220,124,72,26	black	なにそれ	What's that?	to=215,120,104,30 size=16
+T1002.BIN/001	205,38,95,26	black	どどどどど	Thud thud!	to=195,36,122,28 size=20
+T1002.BIN/002	112,40,92,28	black	どどどどど	Thud thud!	to=95,38,125,30 size=20
+T1003.BIN/000	163,58,65,28	00f8f8	どう？	So?	
+T1003.BIN/000	88,82,52,22	00f8f8	うん、	Yeah,	
+T1003.BIN/001	88,81,62,26	00f8f8	どう？	So?	
+T1003.BIN/001	160,68,55,26	00f8f8	うん、	Yeah,	
+T1003.BIN/002	68,34,65,26	00f8f8	でさあ	So, um	pad=5
+T1003.BIN/002	114,74,112,28	00f8f8	うん、どう？	Yeah. So?	
+T1003.BIN/003	60,55,65,28	00f8f8	どう？	So?	
+T1003.BIN/003	150,66,135,28	00f8f8	うん、それでね	Yeah, and then...	to=135,64,182,30 size=20
+T1003.BIN/004	106,58,116,28	00f8f8	うん、どう？	Yeah. So?	
+T1005.BIN/000	98,132,148,70	black	むかしむかし、{n}うちゅうじんが{n}せめてきたとき	Long, long ago,{n}when the space{n}aliens attacked	
+T1005.BIN/001	110,10,185,50	black	まてーい！	Halt!!	
+T1005.BIN/001	208,100,97,45	black	きさま{n}なにもの！	Who the{n}heck are you!	to=200,98,118,50 size=17
+T1005.BIN/002	185,10,120,45	black	クサイ	STINKY	
+T1005.BIN/002	222,70,68,30	black	ひー	Eek!	font=hand size=16
+T1005.BIN/002	18,26,110,26	black	く・・・	Ugh...	font=hand
+T1005.BIN/003	185,50,110,30	black	サイナラー	Bye-bye!	font=hand outline=none
+T1005.BIN/003	25,15,72,60	black	アハハハ…	Ahahaha...	to=5,15,95,30 size=19 font=hand outline=none
+T1005.BIN/003	235,135,70,30	black	やった！	Yay!	font=hand size=16 outline=none
+T1005.BIN/004	65,36,32,13	7000b8	いらい	-	
+T1005.BIN/004	110,36,26,13	7000b8	まつ	-	
+T1005.BIN/004	32,46,262,30	7000b8	それ以来、祭られることになった。	And ever since,{n}it's been worshipped.	to=30,30,265,48 pad=6 shadow size=22
+T1005.BIN/004	230,82,60,16	black	ワッショイ	Heave-ho!	
+T1005.BIN/004	30,110,60,16	black	ワッショイ	Heave-ho!	
+T1005.BIN/004	40,166,62,20	black	ワッショイ	Heave-ho!	
+T1006.BIN/000	none
+T1006.BIN/001	40,22,140,42	80f8ff	おまちして{n}おりました！	I've been{n}expecting you!	tol=30 outline=000030
+T1006.BIN/002	25,20,185,30	80f8ff	よろしくおねがいします	Pleased to meet you!	tol=30 outline=000030
+T1006.BIN/002	180,60,120,45	80f8ff	いえいえ、{n}こちらこそ	Oh no, the{n}pleasure's mine	tol=30 outline=000030
+T1006.BIN/003	175,55,85,30	80f8ff	なにとぞ！	I insist!	tol=30 outline=000030
+T1007.BIN/000	86,22,38,13	f8c800	ぎだい	-	
+T1007.BIN/000	28,35,277,58	f8c800	きょうの議題は{n}「なぜヒトはうんちがきらいか」{n}である。	Today's agenda:{n}"Why do humans{n}hate poop?"	
+T1007.BIN/000	85,167,150,23	white	○月×日　うんち会	Poop Council, ○/×	to=78,163,165,28 size=17
+T1007.BIN/001	22,30,273,38	f8c800	だいたいおかしいじゃないか！{n}ボクらはヒトからうまれるんだ！	It makes no sense!{n}We're born from humans!	
+T1007.BIN/001	96,77,124,23	f8c800	なのになぜ！？	So why!?	
+T1007.BIN/001	86,147,44,16	white	そうだよ	Right!	
+T1007.BIN/001	146,172,84,16	white	たしかにそうだ	So true.	size=12
+T1007.BIN/002	126,17,48,13	f8c800	かいめい	-	
+T1007.BIN/002	191,43,22,12	f8c800	きら	-	
+T1007.BIN/002	234,43,25,12	f8c800	もの	-	
+T1007.BIN/002	50,28,240,50	f8c800	そのナゾが解明できねば、{n}われわれはずっと嫌われ者だ！	Unless we solve this mystery,{n}we'll be hated forever!	size=16
+T1007.BIN/002	178,95,58,17	white	やだよなぁ	That stinks.	to=150,92,90,18 size=11
+T1007.BIN/002	208,113,34,17	white	ああ。	Yeah.	to=196,111,52,18 size=11
+T1007.BIN/002	246,109,56,19	white	こまったね	What a mess.	to=236,106,84,22 size=11
+T1007.BIN/003	34,32,150,36	f8c800	しかし！{n}すきなヒトもいるんだ。	But!{n}Some people like us.	
+T1007.BIN/003	168,82,126,21	f8c800	ああ、たしかにな。	Yeah, that's true.	
+T1007.BIN/003	64,122,65,16	f8c800	そうだそうだ	Hear, hear!	to=45,118,100,22 pad=4 size=12
+T1007.BIN/004	32,46,142,22	black	どうしてなんだ・・・	But why...	
+T1008.BIN/000	36,35,183,38	black	えっとー、{n}あしたのよていは・・・	Let's see,{n}tomorrow's plan is...	
+T1008.BIN/001	36,42,153,40	black	あ、しろサイくんと{n}デートだわ！	Oh, a date with{n}Mr. White Rhino!	
+T1008.BIN/001	116,92,176,38	black	ん？　なにこのにおい。{n}くサイわね	Hm? What's that smell?{n}How rhino-xious!	
+T1008.BIN/002	96,42,123,23	black	あら、アタシね	Oh, it's me.	
+T1009.BIN/000	154,26,118,23	white	キミ、なまえは？	And your name?	tol=12 pad=5 size=15
+T1009.BIN/000	46,66,136,23	white	た・・・たろうです！	T-Taro, sir!	tol=12 pad=5 size=15
+T1009.BIN/001	21,24,173,23	white	キミはうんこはすきかね？	Do you like poop?	tol=12 pad=5 size=15
+T1009.BIN/001	196,54,90,37	white	い・・・いえ、{n}すきです！	N-no... I mean,{n}I like it!	tol=12 pad=5 size=15
+T1009.BIN/002	106,24,148,38	white	ともだちはどうだね。{n}みんなもおなじかい？	And your friends?{n}Do they all agree?	tol=12 pad=5 size=15
+T1009.BIN/002	81,81,145,38	white	たぶん{n}そうだとおもいます！	Probably,{n}I think so!	tol=12 pad=5 size=15
+T1009.BIN/003	96,16,158,23	black	「たぶん」というのは？	"Probably"?	
+T1009.BIN/003	14,104,135,35	black	き、キライなやつも{n}いるかもしれません	S-some of them{n}might hate it.	
+T1009.BIN/004	16,16,173,38	white	どうしてそのともだちは{n}うんこがキライなんだ！？	Why does that friend{n}hate poop!?	tol=12 pad=5 size=15
+T1009.BIN/004	186,56,118,36	white	クサイからじゃ{n}ないでしょうか？	Maybe because{n}it stinks?	tol=12 pad=5 size=15
+T1009.BIN/004	96,90,68,22	302890	なにっ！？	What!?	tol=50 outline=f8f8f8 size=15
+T1009.BIN/004	214,151,80,21	909098	あ、いえいえ	Oh, never mind!	tol=70 outline=404048 pad=2 to=205,148,110,26 size=14
+T1010.BIN/000	none
+T1010.BIN/001	116,78,80,44	black	ずいぶん{n}こしのつよい{n}めんだね	These noodles{n}are really{n}firm!	to=106,74,112,52 size=13
+T1010.BIN/002	29,24,115,37	black	バカだなぁ、{n}これはサンプルだよ	Silly, it's a{n}plastic sample!	
+T1010.BIN/002	196,46,76,21	black	わかってるよ	I know that.	
+T1011.BIN/000	36,30,104,42	white	あしたは{n}めんどうさい	Tomorrow's the{n}Hassle Fest	tol=12 pad=5 to=28,28,160,46 size=16
+T1011.BIN/001	80,34,175,22	white	なにがめんどうって・・・	What's the hassle? Well...	tol=12 pad=5 size=16
+T1011.BIN/002	52,17,22,13	white	やま	-	tol=12
+T1011.BIN/002	21,27,158,26	white	あの山でやるんだぜ。	It's on that mountain.	tol=12 pad=5 size=16
+T1011.BIN/002	176,71,128,23	white	あーめんどくさい	Ugh, what a hassle.	tol=12 pad=5 to=160,70,158,26 size=16
+T1013.BIN/000	136,38,152,36	black	いくぞっ！	Here goes!	
+T1013.BIN/001	50,150,60,40	black	あら	Oh my!	to=30,150,110,40 size=26
+T1013.BIN/002	21,21,168,28	black	キミ、めんこかい？	Hey, are you a menko?	to=15,18,210,32 size=18
+T1013.BIN/002	258,84,28,12	black	かい	-	
+T1013.BIN/002	186,76,102,46	black	いや、{n}メンコ貝	Nope,{n}a menko clam.	to=180,72,135,52 size=18
+T1014.BIN/000	26,26,94,40	black	あしたは{n}たのしい	Tomorrow{n}will be fun	
+T1014.BIN/000	200,81,85,21	black	めんこ・・・	Menko...	
+T1014.BIN/001	none
+T1015.BIN/000	151,30,48,13	black	めんだん	-	
+T1015.BIN/000	91,40,145,25	black	めんこ面団だ！	It's the Menko Gang!	size=20 to=50,36,220,30
+T1015.BIN/001	48,20,224,34	f80000	おそろしいことに	Scarily enough,	
+T1015.BIN/001	131,125,28,13	00f8f8	いみ	-	
+T1015.BIN/001	14,137,290,36	00f8f8	まったく意味がなーい！	There's no point{n}to it at all!	to=10,124,300,56 size=22
+T1015.BIN/002	16,70,288,80	00f8f8	意味がないことに{n}意味があるんだ！	The point is{n}there's no point!	
+T1015.BIN/002	66,152,183,26	00f8f8	わっかるかなぁ～？	Get it~?	size=20
+T1016.BIN/000	none
+T1016.BIN/001	230,76,65,38	00f8f8	ピン	Ping!	font=hand size=26
+T1016.BIN/002	116,36,184,68	white	ママ、{n}もしかして{n}あしたのおかず・・・	Mom, could{n}tomorrow's dinner{n}be...	
+T1016.BIN/003	70,90,180,40	white	メンチかい？	Menchi cutlet?	
+T1016.BIN/004	91,20,163,26	white	どうしてわかったの？	How did you know?	
+T1016.BIN/004	194,117,24,13	white	あい	-	
+T1016.BIN/004	194,127,60,27	white	愛だね	It's love.	to=180,120,130,34 size=18
+T1017.BIN/000	100,34,120,20	black	めんちサイ・・・	Menchi-noceros...	
+T1017.BIN/001	131,36,92,40	black	ボクにも{n}くだサイ	Gimme some,{n}rhino-serious!	to=118,32,195,44 size=16
+T1017.BIN/002	36,51,148,23	black	はなしをききなサイ	Listen to me, rhi-ght now!	to=20,48,285,28 size=16
+T1017.BIN/003	44,36,150,40	black	ちゃんと{n}ヤサイもたべなサイ	And eat your{n}rhi-ce and veggies!	
+T1017.BIN/003	96,176,104,18	black	ママがいってたよ	Mom said so.	
+T1018.BIN/000	none
+T1018.BIN/001	46,54,148,25	black	１コしか・・・ないね	There's only... one.	size=16
+T1018.BIN/001	211,82,64,24	black	そうね。	So there is.	size=14
+T1018.BIN/002	41,36,178,42	black	やさい、{n}おいしそうだなぁ・・・	The veggies{n}look yummy...	
+T1018.BIN/002	244,114,52,23	black	そうね	They do.	
+T1018.BIN/003	100,20,32,40	black	ぐ"	Grr	font=hand to=88,22,60,30 size=18
+T1018.BIN/003	172,20,32,40	black	ぐ"	Grr	font=hand to=160,22,60,30 size=18
+T1018.BIN/004	none
+T1019.BIN/000	46,134,90,40	black	まさかソレ、{n}キミ・・・	Don't tell me...{n}you're...	to=36,128,150,46 size=16
+T1019.BIN/001	66,22,48,14	white	ちんどう	-	
+T1019.BIN/001	66,36,110,26	white	珍胴かい？	An Oddbody?	size=20
+T1019.BIN/001	21,156,63,24	black	そうだヨ	Right!	to=10,152,80,30 size=17
+T1019.BIN/002	146,31,138,23	white	もしかしてキミも	Are you one too?	
+T1019.BIN/003	16,20,44,13	white	ちんどう	-	
+T1019.BIN/003	16,34,124,28	white	珍胴かい？	An Oddbody?	size=20
+T1019.BIN/003	136,86,88,25	white	モチロン！	Of course!	
+T1019.BIN/004	71,29,178,25	black	ちんどうなかまだネ！	Fellow Oddbodies!	
+T1020.BIN/000	76,28,163,26	white	あしたはめでたい	Tomorrow we celebrate!	tol=12 pad=5 size=18 to=50,26,220,28
+T1020.BIN/001	111,14,104,19	white	ちんどうさい	-	tol=12 pad=5
+T1020.BIN/001	96,34,128,48	white	珍胴祭	Oddbody Fest	tol=12 pad=5 size=32 to=40,30,240,52
+T1021.BIN/000	36,44,148,22	black	ちんどうめんだん？	Oddbody Gang?	
+T1021.BIN/000	161,84,78,20	black	なんだろ。	What's that?	
+T1021.BIN/000	111,151,176,21	black	とりあえずいってみよう	Let's go and see.	
+T1021.BIN/001	36,36,163,26	f80000	パンパカパーン！	Ta-da-da-daaa!	
+T1021.BIN/001	66,106,48,14	black	ごろはち	-	
+T1021.BIN/001	20,84,165,74	black	ちんどんの{n}五朗八だよ！	I'm Gorohachi,{n}the chindon man!	size=22
+T1021.BIN/002	36,22,168,56	black	せがれ、{n}さいきんはどうだい？{n}がんばってるか？	Sonny,{n}how've you been?{n}Working hard?	
+T1021.BIN/002	16,136,108,23	black	ま、ボチボチね！	Eh, so-so!	
+T1021.BIN/003	66,22,158,52	black	そうかい{n}がんばってむすめさんと{n}ラブラブになるんだぞ	I see. Keep at it{n}and win the girl's{n}heart, you hear?	
+T1021.BIN/003	31,111,58,20	black	はーい！	Okay!	
+T1021.BIN/004	160,18,22,202	f80800	チンドンの御用はお客を引く	Chindon that{n}pulls in crowds!	to=4,8,180,40 size=15 tol=40
+T1021.BIN/004	20,12,142,208	black	ヨロシクね！（せんでん）{n}アイス企画{n}二代目{n}五朗八{n}皆様の町の人気男	Your town's{n}favourite guy:{n}Ice Planning's{n}Gorohachi II!{n}{n}Count on me!{n}(an ad)	to=4,52,180,165 size=16
+T1021.BIN/004	160,68,22,16	black	の	-	tol=40
+T1021.BIN/004	160,84,24,46	black	提灯	-	tol=40
+T1021.BIN/004	160,130,22,18	black	は	-	tol=40
+T1021.BIN/004	20,12,164,208	909090	影	-	tol=35
+T1022.BIN/000	26,26,184,42	white	あしたはちんこかい。{n}もうじゅんびはＯＫ！	Tomorrow's the Willy{n}Clam meet. All set!	tol=12 pad=5
+T1022.BIN/001	94,26,125,42	white	はやくあしたに{n}ならないかなぁ	I can't wait{n}for tomorrow!	tol=12 pad=5
+T1023.BIN/000	41,41,158,23	black	これ、ダイジョブかな	Is this okay?	
+T1023.BIN/000	141,86,128,23	black	しょうがねぇだろ	Can't be helped.	
+T1023.BIN/001	46,36,188,42	black	ま、べつに{n}だしてるわけじゃなし	Well, it's not like{n}anything's showing.	
+T1023.BIN/001	186,106,42,20	black	うん。	Yeah.	
+T1023.BIN/002	111,74,103,22	black	ごめんなサイ	Sorry-noceros!	size=15
+T1023.BIN/003	136,34,68,16	white	あいきょう	-	tol=12 pad=4
+T1023.BIN/003	111,48,98,36	white	ご愛敬	All part{n}of the charm!	tol=12 pad=5 to=60,30,200,58 size=24
+T1024.BIN/000	58,50,100,42	black	おそいっ！{n}おそすぎる！	Late!{n}Way too late!	
+T1024.BIN/001	20,14,270,38	black	おそくなりました！	Sorry we're late!	
+T1024.BIN/002	86,13,80,14	0000f8	ちんこめだん	-	
+T1024.BIN/002	171,13,64,14	0000f8	しゅうけつ	-	
+T1024.BIN/002	76,26,180,38	0000f8	珍米団集結！	Odd Rice Gang,{n}assemble!	size=24
+T1024.BIN/003	18,18,142,26	black	で、なにするんだ？	So, what do we do?	size=15
+T1024.BIN/003	76,42,228,24	black	いや、あつまるだけでいいんだ。	Nothing. We just gather.	
+T1025.BIN/000	18,21,176,40	white	なつのよる{n}おとこのこはちゅうい。	Summer nights:{n}boys, beware.	
+T1025.BIN/000	138,76,64,24	100058	ブーン	Bzzz	font=hand size=16
+T1025.BIN/001	120,66,24,18	white	か	-	
+T1025.BIN/001	106,86,128,68	white	蚊だ！	Mosquito!	to=60,86,220,64 size=42
+T1025.BIN/002	26,20,84,22	black	つぎのあさ	Next morning	size=14
+T1025.BIN/002	136,20,98,28	black	ちん×２	Willy willy,	font=hand to=120,20,130,28 size=20
+T1025.BIN/002	192,50,110,34	black	かいー	itchyyy!	font=hand size=24
+T1025.BIN/002	22,100,78,34	black	うみー	Ugh~	font=hand size=20
+T1026.BIN/000	36,41,153,23	black	つれしょんはいいね	Peeing together{n}is the best.	to=30,36,170,34 size=15
+T1026.BIN/001	36,34,108,58	black	あら。{n}たろうくんの{n}ちいさい。	Oh my.{n}Taro's is{n}tiny.	
+T1026.BIN/002	36,40,165,24	black	ま、こどもだからね！	Well, he's just a kid!	
+T1026.BIN/003	none
+T1026.BIN/004	36,32,118,42	black	あした、{n}なにしよう・・・	What should I{n}do tomorrow...	
+T1027.BIN/000	26,24,268,48	00f800	かがくしゃ{n}チンさんとチーさんのかいわ	Scientists Chin and Chee:{n}A Conversation	
+T1027.BIN/001	21,18,164,60	f80000	チンさん、う＊この{n}エントロピーについて{n}なにかごいけんは？	Chin, your views{n}on the entropy{n}of p**p?	
+T1027.BIN/002	83,18,222,40	f80000	ええ、ぞうだいのけっかかと。{n}ところでチーさん、	Yes, it only increases.{n}By the way, Chee,	
+T1027.BIN/002	146,148,68,14	f80000	ふかぎゃく	-	
+T1027.BIN/002	76,160,228,28	f80000	う＊この不可逆性については？	what of p**p's irreversibility?	size=15
+T1027.BIN/003	21,20,272,40	f80000	ふくすいぼんにかえらず、かと。{n}ところでチンさん、	No use crying over spilled milk.{n}By the way, Chin,	
+T1027.BIN/003	86,156,212,28	f80000	うちゅうのヒモのけんですが	about those cosmic strings...	
+T1027.BIN/004	18,20,286,44	f80000	あ、そのけんでしたらごしんぱいなく。{n}もうせいきゅうしょおくりました	Oh, no need to worry there.{n}I've already sent the bill.	to=14,18,295,44 size=17
+T1027.BIN/004	176,60,128,22	f80000	あ、そうですか。	Ah, I see.	to=190,62,120,20 size=16
+T1027.BIN/004	36,150,262,22	f80000	となりのたけやぶにたけたてかけた	She sells seashells by the seashore.	to=14,150,295,19 size=15
+T1027.BIN/004	18,168,266,24	f80000	なるほど、それにはきづかなかった	I see, I'd never noticed that.	to=14,170,295,20 size=15

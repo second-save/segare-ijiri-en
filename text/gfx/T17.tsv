@@ -1,0 +1,119 @@
+T1701.BIN/000	78,36,170,26	A040F0	えいごでかくと	In English, it's	pad=5
+T1701.BIN/000	100,67,120,13	303030	コンピューター	-	
+T1701.BIN/000	100,115,110,13	303030	グラフィック	-	
+T1701.BIN/000	88,182,145,26	A040F0	こんなぐあい	like this	pad=5
+T1701.BIN/001	52,34,236,28	A040F0	じっさいはこんなの	But really, it's this	pad=5
+T1702.BIN/000	155,46,158,80	black	ＣＧって{n}コンピューター{n}グラフィックの{n}りゃくだよね？	CG is short{n}for Computer{n}Graphics,{n}right?	pad=6 tol=90
+T1702.BIN/001	170,74,100,28	black	だよね？	Right?	
+T1702.BIN/002	175,74,100,28	black	だよね？	Right?	
+T1702.BIN/003	175,74,100,28	black	だよね？	Right?	
+T1702.BIN/004	20,70,125,32	black	ガルルル	Grrrrr	to=15,66,135,36 size=26
+T1702.BIN/004	28,104,110,20	black	（どうでもいい）	(Who cares)	to=22,104,122,20
+T1702.BIN/004	188,28,102,30	black	そっか。	I see.	
+T1703.BIN/000	178,50,64,14	black	にゅうもん	-	
+T1703.BIN/000	86,60,180,30	black	パソコン入門	PC Basics	align=c pad=5
+T1703.BIN/000	58,94,230,44	black	コンピューターグラフィック{n}のまき	Computer Graphics{n}Edition	align=c pad=6
+T1703.BIN/000	58,148,232,24	black	～どうやってつくるんだろう？～	~How do they make it?~	align=c pad=5 size=19
+T1703.BIN/001	50,138,102,62	black	かたちを{n}つくろう	Make the{n}shapes	
+T1703.BIN/002	50,138,124,62	black	はいち{n}してみよう	Lay them{n}out	to=30,138,110,64 size=24
+T1703.BIN/003	50,138,104,64	pink	けいさん{n}させます	Let it{n}compute	to=40,136,130,66
+T1703.BIN/003	172,56,74,52	white	計算中{n}ざんす	Thinking,{n}dahling	size=16
+T1703.BIN/004	34,48,122,46	black	ＣＧがぞうの{n}できあがり！	The CG image{n}is done!	pad=6 to=8,44,165,52
+T1703.BIN/004	44,176,96,32	black	やったね！	We did it!	size=24
+T1704.BIN/000	200,30,46,14	pink	りく	-	
+T1704.BIN/000	66,44,186,28	pink	コンピューターが陸	Computer Island	size=22
+T1706.BIN/000	250,24,46,130	F83078	こんなかんじ{n}でしょうか？	Something{n}like this?	to=200,190,116,46 pad=7
+T1706.BIN/000	26,28,38,64	black	ピポッ	Beep-boop	to=2,4,90,20 font=hand pad=4
+T1707.BIN/000	172,38,122,34	black	がっかりだよ	Bummer.	
+T1708.BIN/000	200,184,20,12	white	ず	-	
+T1708.BIN/000	18,196,232,24	white	コンピューター、がっかりの図。	A computer, disappointed.	size=17
+T1708.BIN/001	112,36,82,76	white	かり{n}（仮）	(Temp)	
+T1708.BIN/001	210,138,36,14	303030	かり	-	
+T1708.BIN/001	70,148,186,30	F08068	コンピューターが仮。	A temp computer.	pad=5 outline=383828 size=26
+T1708.BIN/002	204,26,46,14	A040F0	がかり	-	
+T1708.BIN/002	78,40,170,26	A040F0	コンピューター係	Computer Monitor	size=18
+T1708.BIN/002	204,92,100,56	black	わかんねーよ{n}なあ。	Beats{n}me, man.	font=hand
+T1709.BIN/000	170,26,126,60	black	きみは{n}コンピューター{n}つかえるの？	Can you{n}use a{n}computer?	
+T1709.BIN/001	190,70,80,44	black	いや、{n}ぜんぜん。	Nope,{n}not at all.	
+T1709.BIN/002	none
+T1711.BIN/000	20,48,114,46	black	よし！{n}えをかこう！	Okay!{n}Let's draw!	
+T1711.BIN/001	48,98,220,28	4020F0	コンピューターをつかえ！	Use the computer!	
+T1711.BIN/002	0,0,320,240	white	カチャカチャカチャカチャカチ{n}カチャカチャカチャカチャカチ{n}カチャカチャカチャカチャカチ{n}カチャカチャカチャカチャカチ{n}カチャカチャカチャカチャカチ{n}カチャカチャカチャカチャカチ	CLACKETY CLACK CLACK{n}CLACKETY CLACK CLACK{n}CLACKETY CLACK CLACK{n}CLACKETY CLACK CLACK{n}CLACKETY CLACK CLACK{n}CLACKETY CLACK CLACK	size=26
+T1711.BIN/003	152,108,56,26	white	できた。	Done.	
+T1713.BIN/000	none
+T1713.BIN/001	none
+T1713.BIN/002	none
+T1713.BIN/003	none
+T1714.BIN/000	188,32,64,26	black	のハズ。	...I think.	size=13
+T1714.BIN/000	44,56,30,104	blue	コショウ	Pepper	to=24,92,64,20 font=hand pad=4
+T1714.BIN/000	258,90,32,108	blue	ガーリック	Garlic	to=180,116,80,22 font=hand pad=4
+T1715.BIN/000	18,16,126,30	white	よみがえる	Reborn:	font=hand pad=5
+T1715.BIN/000	92,40,146,38	white	にほんの	Japanese	font=hand
+T1715.BIN/000	182,70,112,36	white	みんわ	Folk Tales	font=hand
+T1715.BIN/000	26,176,262,28	red	こしょうとガーリックのまき	Pepper and Garlic	size=29
+T1715.BIN/001	32,26,200,36	white	ある日、コショウが{n}ガーリックにかみついた。	One day, Pepper{n}bit Garlic.	pad=5
+T1715.BIN/001	226,32,58,66	black	ガッ	CHOMP	font=hand to=226,30,90,24
+T1715.BIN/001	262,106,30,54	black	うわっ	Yow!	font=hand size=18
+T1715.BIN/002	24,12,140,76	black	ハグハグー	Munch{n}munch	font=hand size=22 to=14,10,140,60
+T1715.BIN/002	192,28,112,30	black	タステテー。	Heeelp!	font=hand size=22
+T1715.BIN/003	148,26,146,44	white	そこへあらわれる{n}われらがせがれ。	Enter our hero,{n}Sonny.	
+T1715.BIN/003	266,84,30,90	black	ギャー	EEK!	font=hand to=246,176,72,30
+T1715.BIN/004	132,34,104,52	white	いぢめちゃ{n}だめヨ	No{n}bullying!	font=hand size=20 pad=2
+T1715.BIN/004	244,84,32,86	black	アリガトウ{n}ございます	Thank{n}you{n}so{n}much	font=hand size=15 pad=2 to=244,80,44,96
+T1715.BIN/004	46,142,38,58	black	ポカッ	BONK	font=hand to=10,190,80,24
+T1716.BIN/000	20,24,38,204	black	おおあたり！	BIG{n}WIN!	font=hand pad=2 size=20
+T1716.BIN/000	146,18,78,40	black	カランカラン	Clang{n}clang	font=hand pad=2 size=20
+T1716.BIN/000	262,68,24,58	black	わーい	Yay!	font=hand pad=2 to=250,70,68,24
+T1716.BIN/001	40,52,72,30	black	いいなー	Lucky!	font=hand
+T1716.BIN/001	122,60,64,26	black	イエーイ	Yeah!	font=hand
+T1716.BIN/001	214,62,86,32	black	いいなー	Lucky!	font=hand size=28
+T1716.BIN/002	164,34,90,16	black	いちねんぶん	-	
+T1716.BIN/002	74,50,170,27	black	こしょう１年分	A year of pepper	size=20
+T1716.BIN/002	218,174,56,22	black	がっぷり	Chomp	font=hand
+T1717.BIN/000	32,22,152,40	white	みらいのじどうしゃは{n}こしょうでうごくんだ	Cars of the future{n}run on pepper!	
+T1717.BIN/001	80,103,168,20	white	さぁ、ドライブにいこう！	Let's go for a drive!	tol=8 to=70,100,184,26 size=18
+T1717.BIN/002	166,118,92,22	F05070	こしょうしたよ	Out of pep!	
+T1718.BIN/000	142,52,146,28	white	おなかペコペコだよ	I'm sooo hungry	
+T1718.BIN/001	144,34,152,48	white	ママー、{n}きょうのおかずは？	Mom,{n}what's for dinner?	size=18
+T1718.BIN/002	152,72,132,36	black	こしょう、よ。	Pepper.	
+T1718.BIN/003	none
+T1718.BIN/004	144,36,122,48	black	たくさん{n}たべなさい。	Eat{n}plenty.	
+T1719.BIN/000	44,72,140,30	black	ＣＧってなに？	What's CG?	font=hand
+T1719.BIN/001	94,36,132,50	A040F0	これには{n}グラフィック	Certain{n}Graphics	
+T1719.BIN/001	158,78,140,26	black	のりゃくだよ。	is what it stands for.	font=hand size=14 to=148,78,170,24
+T1719.BIN/002	40,52,124,46	black	「これ」{n}ってなに？	What's{n}"certain"?	font=hand
+T1719.BIN/003	110,42,180,42	black	アレに{n}きまってるじゃん	Duh,{n}it's THAT.	font=hand
+T1719.BIN/003	62,104,48,30	black	そっか	Oh.	font=hand size=16
+T1719.BIN/004	44,60,100,46	black	な～んだ、{n}アレか。	Oh,{n}THAT.	font=hand
+T1719.BIN/004	168,40,116,44	black	そう、{n}それ、それ。	Yep,{n}that, that.	font=hand
+T1720.BIN/000	38,48,152,60	black	これには{n}グラフィック{n}ってな～に？	So what are{n}Certain Graphics{n}anyway?	font=hand to=16,44,175,66
+T1720.BIN/001	164,62,100,28	black	ＣＧだよ	It's CG.	font=hand
+T1721.BIN/000	146,68,28,100	F86080	日本昔話	Japanese{n}Folk Tale	to=100,92,120,46 pad=5 size=26
+T1721.BIN/001	134,48,50,144	black	むかしむかし{n}あるところに	Once upon{n}a time,	to=90,96,140,48 pad=5
+T1721.BIN/002	124,26,60,170	black	すんでいました。	there lived	to=40,80,240,26 pad=5 size=20
+T1721.BIN/002	154,26,52,160	red	これにはと{n}グラフィックが	Certain and Graphics.	to=30,108,260,26 pad=5 size=20
+T1721.BIN/003	144,22,34,190	black	いえ、それだけです。	Nope,{n}that's{n}all.	to=110,80,100,72 pad=5 size=28
+T1722.BIN/000	62,176,214,46	2020E0	チョコレートケーキには{n}ガーリック。あたりまえ	Garlic on chocolate cake.{n}Obviously.	
+T1723.BIN/000	98,62,124,40	F8C800	もしも	What if...	pad=6 size=26
+T1723.BIN/000	74,118,172,58	white	こんなときには{n}ガーリック	Times like these{n}call for garlic	pad=6
+T1723.BIN/001	178,26,82,46	white	あらー	Whoops	font=hand size=24
+T1723.BIN/001	24,162,166,50	white	あたまが{n}とれちゃったとき	When your head{n}falls off	
+T1723.BIN/002	26,22,110,26	black	ガーリック	Garlic	
+T1723.BIN/002	208,108,70,34	white	超ＯＫ	Totally{n}OK	size=18
+T1723.BIN/003	86,164,140,60	white	あってヤッタ	It fits!{n}Yay!	font=hand size=31
+T1724.BIN/000	136,30,148,28	A020F0	こしがいたいなぁ	My back hurts...	
+T1724.BIN/001	118,20,70,32	black	おっ！	Oh!	
+T1724.BIN/001	254,140,34,26	white	ドン	BAM	font=hand
+T1724.BIN/002	38,32,160,60	black	やっぱこれよ。{n}きく～！	This is the stuff.{n}Works great!	
+T1724.BIN/002	54,172,212,28	white	こしのいたみに、ガーリック	For back pain: garlic	
+T1725.BIN/000	38,20,244,56	black	にじゅうとび、{n}なんかいできるかな？	Double jump rope!{n}How many can I do?	
+T1725.BIN/001	none
+T1725.BIN/002	none
+T1725.BIN/003	none
+T1725.BIN/004	38,18,116,34	white	きれてた。	It snapped.	
+T1725.BIN/004	234,36,48,24	black	アホー	Dummy	font=hand size=15
+T1726.BIN/000	28,26,174,30	black	おなかすいたな	I'm hungry...	
+T1726.BIN/001	44,38,98,54	black	べんとう{n}たべよう	Lunch{n}time!	
+T1726.BIN/001	56,118,66,52	black	あ！	Oh!	size=38
+T1726.BIN/002	38,32,176,40	yellow	せがれのだ。	Sonny's.	
+T1726.BIN/003	156,34,158,40	F030E0	パパのだ。	Papa's.	

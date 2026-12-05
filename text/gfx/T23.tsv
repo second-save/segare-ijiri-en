@@ -1,0 +1,18 @@
+T2306.BIN/000	134,58,134,58	black	やぁみんな{n}ボクはぼう。	Hi, everyone.{n}I'm a stick.	to=128,56,188,62 size=24
+T2306.BIN/001	36,116,170,58	black	ボクから{n}たまをひいたら	If you take{n}my balls away...	to=24,114,190,62 size=22
+T2306.BIN/002	132,28,150,90	black	あらやだ。{n}おんなのこに{n}なっちゃった	Oh my!{n}I turned into{n}a girl!	to=130,28,186,92 size=26
+T2307.BIN/000	none
+T2307.BIN/001	none
+T2307.BIN/002	90,40,70,30	black	かけ	Take that!	font=hand size=24 to=88,16,130,40
+T2307.BIN/002	160,14,54,30	black	たる！	-	
+T2308.BIN/000	32,32,62,154	black	めだまやき{n}かけるタマ	Tama,{n}topped{n}with a{n}fried{n}egg	font=hand size=26 to=4,30,104,150
+T2308.BIN/001	216,28,64,160	black	めだま{n}かけるたま	A ball,{n}topped{n}with a{n}fried{n}egg	font=hand size=26 to=200,40,116,140
+T2308.BIN/002	176,40,90,30	black	めだま	An eyeball	font=hand size=20 to=170,40,140,30
+T2308.BIN/002	206,98,40,24	black	か	or	font=hand size=20
+T2308.BIN/002	176,152,106,32	black	けるたま	a kickball	font=hand size=20 to=170,152,146,32
+T2312.BIN/000	68,56,40,104	black	タ{n}マ	Ta-{n}ma!	size=24
+T2312.BIN/000	250,74,30,66	black	ニャア	Meow	to=240,96,76,24 size=16 pad=4
+T2312.BIN/001	none
+T2312.BIN/002	none
+T2312.BIN/003	110,32,75,62	black	めだま{n}ひく{n}タマ	Tama,{n}pulling{n}an eyeball	font=hand pad=5 size=18 to=236,14,82,76
+T2312.BIN/003	110,32,80,70	808080	(shadow)	-	pad=2

@@ -121,8 +121,8 @@
 800c76e9	800c76be	code	5	ぽう{01}	Pou{01}
 800c76ee	800c76be	code	5	ぽこ{01}	Poko{01}
 800c76f3	800c76be	code	9	たまらん{13}{01}	Can't stand it{13}{01}
-800c76fc	800c76be	code	9	しずまん{13}{01}	Calm down{13}{01}
-800c7705	800c76be	code	9	だまらん{13}{01}	Shut up{13}{01}
+800c76fc	800c76be	code	9	しずまん{13}{01}	Won't sink{13}{01}
+800c7705	800c76be	code	9	だまらん{13}{01}	Won't shut up{13}{01}
 800c770e	800c770e	code	11	なにして{01}あそぶ？	What shall we{01}play?
 800c7719	800c770e	ascii	7	T12 12	
 800c7720	800c770e	code	8	ごきげんな{02}	Cheerful{02}

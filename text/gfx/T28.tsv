@@ -1,0 +1,20 @@
+T2803.BIN/000	150,50,60,85	black	しりのつゆ	Butt{n}Dew	size=24 outline=none to=140,62,80,64
+T2803.BIN/001	none
+T2808.BIN/000	46,98,80,44	A02010	1968年{n}油絵	1968{n}oil painting	size=17 to=40,100,94,40
+T2808.BIN/000	170,91,70,12	A02010	うんめい	-	
+T2808.BIN/000	134,102,140,46	A02010	「運命」	“Destiny”	size=30 to=136,104,140,40
+T2808.BIN/001	none
+T2809.BIN/000	116,30,72,175	black	しりのつゆ	Butt{n}Dew	to=100,100,104,80 size=36
+T2809.BIN/000	170,48,36,60	C01818	銘酒	Fine{n}Sake	size=18 to=166,50,50,44
+T2809.BIN/000	0,60,52,120	black	しりのつゆ	Butt{n}Dew	to=0,120,50,50 size=18
+T2809.BIN/000	40,70,22,40	C01818	銘酒	-	
+T2809.BIN/000	264,58,48,120	black	しりのつゆ	Butt{n}Dew	to=262,120,56,50 size=18 outline=none
+T2809.BIN/000	302,78,16,34	C01818	銘酒	-	outline=none pad=2
+T2809.BIN/001	62,138,32,58	black	しりのつゆ	Butt{n}Dew	size=11 to=60,150,58,30
+T2809.BIN/001	136,142,30,58	black	しりのつゆ	Butt{n}Dew	size=11 to=128,152,62,30
+T2809.BIN/001	226,140,24,50	black	しりのつゆ	Butt{n}Dew	size=11 to=204,150,54,30
+T2810.BIN/000	none
+T2810.BIN/001	none
+T2811.BIN/000	104,86,110,20	E0A030	うんめい	-	
+T2811.BIN/000	98,104,124,48	E0A030	運命	DESTINY	size=30 to=86,102,150,48
+T2811.BIN/001	128,124,42,30	E0A030	運命	DESTINY	size=10 to=126,132,48,16

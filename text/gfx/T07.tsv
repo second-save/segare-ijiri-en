@@ -1,0 +1,109 @@
+T0703.BIN/000	10,15,190,70	yellow	りょうてで{n}しっかり、ネ！	Both hands,{n}hold on tight!	shadow pad=6
+T0703.BIN/000	134,182,34,24	black	ジョー	Psss	size=14
+T0703.BIN/001	134,182,34,24	black	ジョー	Psss	size=14
+T0703.BIN/001	138,18,120,36	black	ゴゴゴ	RUMBLE	size=28
+T0707.BIN/001	205,18,95,72	707070	頭皮{n}とうひ	-	tol=130 pad=2
+T0707.BIN/001	257,65,3,3	white	頭皮	SCALP	pad=0 size=30 outline=303030 to=200,42,115,40
+T0703.BIN/002	none
+T0707.BIN/000	122,15,172,50	blue	おさえる	HOLD	
+T0709.BIN/000	36,50,198,36	white	ゴゴゴゴゴ・・・	RUMBLE...	
+T0709.BIN/001	36,50,198,36	white	ゴゴゴゴゴ・・・	RUMBLE...	
+T0709.BIN/001	50,82,82,20	black	りょうて	-	
+T0709.BIN/001	135,84,50,18	black	とうひ	-	
+T0709.BIN/001	58,100,170,32	black	両手で逃避だ！	Both hands: ES-SCALP!	pad=5 to=30,98,260,36 size=24
+T0709.BIN/002	36,50,198,36	white	ゴゴゴゴゴ・・・	RUMBLE...	
+T0709.BIN/002	158,172,50,22	black	ヒエー	Eek!	
+T0709.BIN/003	36,50,198,36	white	ゴゴゴゴゴ・・・	RUMBLE...	
+T0709.BIN/003	192,108,92,30	black	んをー！	Nnngh!	
+T0709.BIN/004	80,58,168,42	F8F8C8	(glow)	-	tol=50
+T0709.BIN/004	86,68,152,30	F8F070	かんいっぱつ	-	tol=70 pad=5
+T0709.BIN/004	96,96,124,48	F8F070	間一髪	By a hair!	tol=80 pad=6 to=60,92,200,54 size=34
+T0710.BIN/000	36,58,198,32	black	ゴゴゴゴゴ・・・	RUMBLE...	
+T0710.BIN/001	196,86,72,28	black	うりゃ！	Hyah!	
+T0710.BIN/002	42,126,200,32	black	ゴゴゴゴゴ・・・	RUMBLE...	
+T0710.BIN/003	148,50,102,26	black	うおりゃー	Hrraaagh!	
+T0710.BIN/004	none
+T0711.BIN/000	38,46,232,44	black	ゴゴゴゴ・・・	RUMBLE...	
+T0711.BIN/001	72,86,145,72	black	ずずーい	Shooove	font=hand size=30
+T0711.BIN/002	55,45,230,100	white	しゃがんじゃおう！	I'll just{n}squat down!	font=hand size=34
+T0711.BIN/003	none
+T0712.BIN/000	14,16,112,46	white	スッキリ{n}しちゃった。	Ahh, that{n}felt good.	
+T0712.BIN/001	14,16,192,48	white	ちょっとからだが{n}かるくなったような。	I feel a little{n}lighter, I think.	
+T0712.BIN/002	24,50,64,28	white	かべは	The wall	to=2,50,86,28 size=17
+T0712.BIN/002	100,56,72,18	white	ドーンと	BOOM!	size=16 to=98,54,76,20
+T0712.BIN/002	186,54,104,22	white	おもかった。	was heavy.	size=20 to=184,50,112,28
+T0713.BIN/000	138,102,138,82	white	ぬけっ	Slip!	font=hand size=40
+T0713.BIN/001	40,20,212,90	black	おっ、ぬけたゾ	Hey, I'm out!	font=hand size=32
+T0713.BIN/002	82,32,160,44	black	オッケー	OKAY!	
+T0714.BIN/000	34,55,252,50	white	タイヘンだっ！	Uh-oh!!	pad=4
+T0714.BIN/001	none
+T0715.BIN/000	134,182,34,24	black	ジョー	Psss	size=14
+T0715.BIN/000	118,32,122,38	gray	ゴゴゴ	RUMBLE	pad=5
+T0715.BIN/001	60,55,52,48	black	はっ	Hup!	font=hand size=18 to=40,34,60,22
+T0715.BIN/001	112,58,152,44	black	まるく{n}してみました	I tried{n}curling up.	font=hand size=24
+T0716.BIN/000	110,15,175,50	black	てえへんだ	Big trouble!	font=hand size=34
+T0716.BIN/001	68,32,180,64	black	ぐりぐり	grind grind	font=hand size=30
+T0716.BIN/002	128,38,52,20	black	とうひ	-	
+T0716.BIN/002	36,56,244,32	black	じめんに頭皮おさえた	Pinned my scalp{n}to the ground.	to=30,34,260,60 size=24
+T0717.BIN/000	24,10,280,57	black	くずれてきた！	It's caving in!	font=hand size=36
+T0717.BIN/001	152,26,56,18	white	とうひ	-	pad=6
+T0717.BIN/001	62,47,222,22	white	じめんに逃避した。	ES-SCALPED{n}into the ground.	pad=6 to=20,20,290,58 size=24
+T0717.BIN/001	20,105,80,24	black	タスカッタ	Saved!	font=hand size=20
+T0717.BIN/001	226,124,46,20	black	モー	Moo~	font=hand
+T0717.BIN/002	34,14,172,30	black	どーん！！	BOOM!!	font=hand size=36 outline=none pad=2
+T0717.BIN/003	82,108,160,20	white	でられなかった。	Couldn't get out.	pad=6 tol=30 size=26 to=50,98,220,40
+T0718.BIN/000	125,14,140,40	black	くずれて	It's caving in!	font=hand size=28 to=100,8,215,44
+T0718.BIN/000	228,58,57,52	black	きた	-	
+T0718.BIN/001	155,18,56,20	white	とうひ	-	pad=6 tol=30
+T0718.BIN/001	26,38,272,36	white	じめんに逃避した。	ES-SCALPED{n}into the ground.	pad=8 tol=45 to=20,18,280,58 size=24
+T0718.BIN/001	138,94,104,30	black	ギャー	Aaagh!	font=hand size=30
+T0718.BIN/002	186,34,20,18	white	す	-	
+T0718.BIN/002	116,52,168,32	white	アリの巣だった	It was an{n}ant nest.	to=110,32,180,56 size=24
+T0718.BIN/003	14,18,178,40	black	そんなのアリ！	Ant that{n}unfair!?	font=hand size=30 to=10,14,180,70
+T0718.BIN/003	100,55,40,48	black	？	-	
+T0718.BIN/004	14,60,152,44	white	なんでもアリです。{n}こんにちは。	Ant-ything goes!{n}Hello.	
+T0719.BIN/000	80,18,212,45	black	ゴゴゴ！！	RUMBLE!!	font=hand size=34 to=70,14,240,40
+T0719.BIN/000	100,102,48,42	black	うわ	Whoa	font=hand size=22
+T0719.BIN/001	24,24,178,98	black	んーと、コレは{n}かべが{n}くずれてきたんだな。{n}よしよし、{n}そこまではよし。	Hmm, so this is{n}the wall{n}caving in.{n}Okay, okay,{n}so far so good.	
+T0719.BIN/002	164,24,138,98	black	ってことは、{n}ここにいたら{n}あぶない{n}ってことだ。{n}そこまではよし。	Which means{n}staying here{n}is dangerous.{n}So far{n}so good.	
+T0719.BIN/003	14,74,128,26	black	ってことだ。	-	
+T0719.BIN/003	14,18,222,52	black	ってことは{n}にげないといけない{n}ってことだ。	Which means{n}I have to{n}run for it!	to=10,10,200,72 size=24 outline=none
+T0719.BIN/004	212,55,68,38	black	ギャ	Aagh!	font=hand size=34
+T0719.BIN/004	4,84,72,76	black	どー	BOOM	font=hand size=34 to=4,96,96,40
+T0719.BIN/004	82,88,16,30	black	ん	-	pad=2
+T0720.BIN/000	180,95,96,38	black	うわっ！	Whoa!	font=hand size=30
+T0720.BIN/000	154,134,112,42	black	ゴゴゴ	RUMBLE	font=hand size=30
+T0720.BIN/001	24,74,48,36	black	あっ	Ah!	font=hand size=30
+T0720.BIN/001	154,134,108,36	black	ゴゴゴ	RUMBLE	font=hand size=30
+T0721.BIN/000	34,22,180,44	black	たいへんだ	Big trouble!	font=hand size=32
+T0721.BIN/000	170,118,100,46	black	ゴゴゴ	RUMBLE	font=hand size=30
+T0721.BIN/000	268,107,24,15	black	゛	-	
+T0721.BIN/001	54,16,246,62	black	ボクが{n}しっかりしないと！	I've got to{n}be strong!	font=hand to=50,18,240,62
+T0721.BIN/002	16,22,288,28	black	くだん、ダイジョウブだョ	Kudan, it'll be okay.	font=hand size=24
+T0721.BIN/002	76,50,214,23	black	ボクがついてる	I'm right here	font=hand size=24
+T0721.BIN/002	236,72,60,26	black	から。	for you.	font=hand size=24
+T0721.BIN/002	34,86,50,52	black	そっか！	I see!	font=hand size=20 to=20,96,70,30
+T0721.BIN/002	80,84,12,22	black	！	-	
+T0721.BIN/003	92,96,148,56	FFFFFF	どーん	BOOM	font=hand size=50
+T0721.BIN/004	none
+T0723.BIN/000	194,104,92,36	black	うわー	Whoaaa	font=hand size=26
+T0723.BIN/001	44,22,140,90	black	よいしょ	Heave-ho!	font=hand size=30
+T0723.BIN/002	44,38,242,96	black	どーん	BOOM	font=hand size=70
+T0724.BIN/000	58,48,78,24	white	あんれー	Huh?	
+T0724.BIN/001	none
+T0724.BIN/002	none
+T0725.BIN/000	none
+T0725.BIN/001	none
+T0725.BIN/002	84,28,148,46	black	ラブラブー	Lovey-dovey~	font=hand size=26 to=55,22,170,32
+T0725.BIN/003	88,68,144,28	white	イカンイカン	No, no, no!	
+T0726.BIN/000	64,22,192,76	white	うわーー	Whoaaa...	font=hand size=40
+T0726.BIN/001	none
+T0726.BIN/002	16,14,258,56	black	あー、そういえば{n}カレーたべたいなぁ	Ah, come to think of it,{n}I want some curry.	font=hand size=22
+T0726.BIN/002	158,74,144,46	black	おなか{n}ペコペコだヨ	I'm{n}starving!	font=hand size=24
+T0726.BIN/002	44,144,42,24	black	ナン	Naan	font=hand size=18
+T0726.BIN/003	none
+T0727.BIN/000	118,44,84,30	white	うわー！	Whoaaa!	
+T0727.BIN/001	114,44,88,48	white	もーやだ{n}しらないっ！	Ugh, I give{n}up! I quit!	to=92,40,136,54
+T0727.BIN/002	130,28,176,48	white	そらはいいな、{n}ひろいから。	The sky is nice.{n}It's so big.	size=24
+T0727.BIN/003	14,26,198,48	white	うみもいいよねぇ、{n}あおいから。	The sea's nice too.{n}It's so blue.	size=24 to=8,24,210,52
+T0727.BIN/004	64,34,192,50	white	かべはやだな、{n}おもいから。	Walls are no fun.{n}They're heavy.	

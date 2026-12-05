@@ -42,6 +42,8 @@ brrr) unless it is a name. No honorifics. No abbreviations to save space.
    - Row order doesn't matter: every row's text is found on the original image and erased first, then all the
      English is drawn, so overlapping boxes never wipe each other's English.
    - Vertical, outlined or shadowed text often leaves a faint ghost: give `pad=5` or `pad=6`.
+   - The colour is a hint: the commonest colour near it in the box is taken as the text. If the background is
+     close to the text colour (big areas vanish in the preview), give a hint far from the background.
    - Several colours in one line: one row per colour. A `to=` box for vertical text that's narrow makes tiny
      text: break the English one word per line or pick a wider empty area.
    - Several speakers in one image: one row per balloon/block.

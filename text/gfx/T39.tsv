@@ -1,0 +1,27 @@
+T3901.BIN/000	30,18,58,200	blue	せがれのパーツは{n}じゅうよんこ	Sonny{n}comes{n}in 14{n}parts	to=4,20,96,200 pad=5
+T3901.BIN/001	30,18,58,200	blue	きりはなすまえに{n}いろをぬる	Paint{n}them{n}before{n}you{n}snap{n}them{n}off	to=4,20,96,200 pad=5
+T3901.BIN/002	30,18,58,175	blue	かわいてから{n}きりはなしてね	Snap{n}them{n}off{n}once{n}they're{n}dry	to=4,20,96,200 pad=5
+T3901.BIN/003	55,18,30,155	blue	くみあわせる	Build{n}him	to=4,20,96,200 pad=5
+T3901.BIN/004	30,18,58,200	blue	はちうえにして{n}めがでるのをまつ	Plant{n}in a pot{n}and{n}wait{n}for it{n}to{n}sprout	to=4,20,96,200 pad=5
+T3903.BIN/000	100,142,180,48	yellow	せがれのなかは{n}こうなっているんだ	Here's what Sonny{n}looks like inside	pad=4
+T3903.BIN/001	210,90,92,52	yellow	せがれ{n}ほんたい	Sonny's{n}body	pad=4
+T3903.BIN/002	36,18,148,50	yellow	あたまが{n}ベッドルームだ	His head is{n}a bedroom	pad=4
+T3903.BIN/003	20,168,150,52	yellow	ふとももメカは{n}ふくざつなんだ	The thigh gears{n}are complicated	pad=4
+T3903.BIN/004	152,64,152,66	yellow	あしには{n}エアクッションが{n}はいってるんだ	His feet have{n}air cushions{n}inside	pad=4
+T3904.BIN/000	198,18,80,198	black	六五〇〇万年前{n}ヒトとウシが{n}ぶつかった！のよ	65 million{n}years ago,{n}a Human{n}and a Cow{n}bumped{n}heads,{n}you know!	to=188,16,128,206 pad=6
+T3904.BIN/000	277,18,18,175	black	ろくせんごひゃくまんねんまえ	-	pad=4
+T3904.BIN/000	30,25,48,72	black	ゴチン	BONK!	to=4,20,90,34 font=hand
+T3904.BIN/000	144,172,40,24	black	モー	Moo	to=146,172,40,22 size=13 font=hand
+T3904.BIN/001	14,16,58,202	black	そしたらどっちも{n}あたまがとれた！	And{n}then{n}both{n}their{n}heads{n}popped{n}off!	to=2,16,82,204 pad=6
+T3904.BIN/001	80,25,105,34	black	あらやだ	Oh my!	font=hand size=18
+T3904.BIN/001	152,34,124,38	black	モーやだ	Oh moo!	font=hand size=18 pad=2
+T3904.BIN/002	245,15,60,205	black	あわてて{n}つけたら{n}まちがった	They{n}rushed{n}to put{n}them{n}back{n}and{n}got it{n}wrong	to=234,14,84,208 pad=6
+T3904.BIN/002	12,12,166,60	red	あらまーあ	Oops-a-daisy!	pad=5
+T3904.BIN/002	78,72,102,22	black	ハジメマシテ	Nice to meet you	to=60,72,150,24 font=hand
+T3904.BIN/003	140,16,68,174	purple	ビックリギョーテン！	What a{n}shock!	to=95,20,140,90 pad=6
+T3904.BIN/003	110,72,34,155	black	にげちゃった。	And{n}they{n}ran{n}off.	to=100,115,110,110 pad=6
+T3904.BIN/003	22,55,30,70	black	キャー	Eek!	to=8,60,70,40 font=hand
+T3904.BIN/003	258,55,38,62	black	モー	Moo!	to=245,60,72,40 font=hand
+T3904.BIN/004	28,70,40,48	black	くだん	Kudan	to=4,76,72,30 font=hand
+T3904.BIN/004	262,38,36,160	black	ウシあたまのヒト	Cow-{n}head{n}Man	to=258,40,60,110 font=hand
+T3904.BIN/004	153,74,20,90	black	それいらい。	Ever since,	to=100,8,130,30 font=hand pad=2

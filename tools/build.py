@@ -1,6 +1,6 @@
 """Build the English Track 1: patch the EXE (ASCII text hook + strings) and the font texture, write the files
 back into a copy of the original raw track (same sectors, EDC/ECC redone).
-Usage: build.py [--marker] [OUT_BIN]   (default build/Segare Ijiri (English) (Track 1).bin)"""
+Usage: build.py [--marker] [--no-gfx] [OUT_BIN]   (--no-gfx: skip the image redraws, for quick text tests)   (default build/Segare Ijiri (English) (Track 1).bin)"""
 import glob, hashlib, json, os, shutil, struct, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import cdsector, lzw, pack, mips, asciifont, gfx
@@ -494,7 +494,7 @@ def main():
         print('\n'.join(errors)); sys.exit(1)
     font = patch_font({'SGRTIMAZ.BIN': disc.read_file('SGRTIMAZ.BIN')})
     shutil.copyfile(ORIG, out)
-    packs = patch_graphics(disc)
+    packs = {} if '--no-gfx' in sys.argv else patch_graphics(disc)
     bdm, errs = patch_bdm(disc)
     if errs:
         print('\n'.join(errs)); sys.exit(1)

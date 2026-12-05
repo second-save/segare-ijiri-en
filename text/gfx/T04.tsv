@@ -1,0 +1,57 @@
+T0403.BIN/000	92,36,152,26	black	よしっ！	Alright!	size=38
+T0403.BIN/000	100,56,90,14	black	ひっさつわざ	-	
+T0403.BIN/000	92,66,152,36	black	必殺技だ！	Special move!	size=22
+T0403.BIN/000	62,112,48,40	black	オウ！	Yeah!	size=18
+T0403.BIN/000	196,108,52,30	black	ヨシ！	Go!	
+T0403.BIN/001	25,15,270,70	white	スーパーファイヤー{n}650えん！GO！	SUPER FIRE{n}650 YEN! GO!	
+T0406.BIN/000	127,55,84,18	black	スーパーカメ	SUPER TURTLE	to=127,55,84,18 size=12 pad=2
+T0406.BIN/000	130,72,78,24	red	650えん	650 yen	to=130,72,78,24 size=16 pad=2
+T0406.BIN/001	45,52,90,32	black	どーだ！	How's that!	size=15
+T0406.BIN/001	192,82,80,22	black	マイッタ。	I give up.	size=17
+T0407.BIN/000	69,74,70,24	black	スーパー	SUPER	size=18 pad=1
+T0407.BIN/000	252,32,38,152	black	いらっしゃい！	Welcome!	to=10,8,190,40 pad=4 size=20
+T0407.BIN/001	57,38,28,90	black	わーい！	Yay!	to=10,190,110,40 pad=4 size=24
+T0407.BIN/001	114,68,70,24	black	スーパー	SUPER	size=18 pad=1
+T0407.BIN/002	62,22,172,52	blue	パーンッ！	SMASH!	
+T0407.BIN/002	144,78,70,24	black	スーパー	SUPER	size=18 pad=1
+T0408.BIN/000	65,72,74,26	black	スーパー	SUPER	size=18 pad=1
+T0408.BIN/000	252,28,40,146	black	いらっしゃい！	Welcome!	to=10,8,190,40 pad=4 size=20
+T0408.BIN/001	57,42,30,86	black	わーい！	Yay!	to=10,190,110,40 pad=4 size=24
+T0408.BIN/001	114,68,70,24	black	スーパー	SUPER	size=18 pad=1
+T0408.BIN/002	150,38,104,34	blue	キック！	KICK!	
+T0408.BIN/002	170,75,40,30	black	パー	PER	size=18
+T0409.BIN/000	69,72,72,26	black	スーパー	SUPER	size=18 pad=1
+T0409.BIN/000	252,30,38,154	black	いらっしゃい！	Welcome!	to=10,8,190,40 pad=4 size=20
+T0409.BIN/001	57,38,30,90	black	わーい！	Yay!	to=10,190,110,40 pad=4 size=24
+T0409.BIN/001	114,66,70,26	black	スーパー	SUPER	size=18 pad=1
+T0409.BIN/002	100,26,125,18	black	にゅうじょうりょう	-	
+T0409.BIN/002	128,42,152,26	black	入場料650えん	Entry fee: 650 yen	
+T0409.BIN/002	130,78,55,26	blue	くれ	Pay up.	size=15
+T0409.BIN/002	236,104,66,60	blue	ヤダ。{n}かえる	No way.{n}I'm going{n}home.	to=244,100,76,66 size=17
+T0409.BIN/002	28,158,92,40	black	スーパー{n}ハジマシタ	SUPER{n}NOW OPEN	
+T0412.BIN/000	22,166,152,48	white	よし！{n}ひっさつわざだ！	Alright!{n}Special move!	
+T0412.BIN/001	55,150,215,54	white	ウルトラファイヤー{n}650えん！GO！	ULTRA FIRE{n}650 YEN! GO!	
+T0415.BIN/000	125,56,86,16	black	ウルトラ　カメ	ULTRA TURTLE	to=125,56,86,16 size=12 pad=2
+T0415.BIN/000	130,73,76,22	red	650えん	650 yen	to=130,73,76,22 size=16 pad=2
+T0415.BIN/001	128,26,90,34	black	どうヨ！？	How's that!?	size=18
+T0415.BIN/001	204,98,94,28	black	コウサン！	I give up!	size=20
+T0416.BIN/000	182,40,36,94	red	ウルトラ	ULTRA	to=152,60,68,22
+T0416.BIN/000	156,56,36,110	black	はじめました	now{n}open	to=156,84,64,50 size=27
+T0416.BIN/001	178,46,40,98	red	ウルトラ	ULTRA	to=150,52,72,22
+T0416.BIN/001	156,60,32,54	black	はじめ	now{n}open	to=156,80,60,40 size=25
+T0417.BIN/000	182,40,36,94	red	ウルトラ	ULTRA	to=152,60,68,22
+T0417.BIN/000	156,56,36,110	black	はじめました	now{n}open	to=156,84,64,50 size=27
+T0417.BIN/001	176,36,110,68	yellow	キック	KICK!	size=40
+T0418.BIN/000	166,126,72,26	red	大特価	SALE!	size=25
+T0418.BIN/000	160,148,62,44	black	トラ{n}650えん	Tiger{n}650 yen	
+T0421.BIN/000	68,22,186,32	white	あつくてつめたいゾ！	Hot AND cold!	
+T0421.BIN/000	12,148,112,80	yellow	ヒッサツ{n}必殺	SPECIAL{n}MOVE	size=27
+T0421.BIN/000	158,116,86,34	black	冷し中華	COLD{n}NOODLES	tol=110 size=17
+T0424.BIN/000	84,132,80,36	black	ヒヤシチュウカ{n}オメン	Cold-noodle{n}mask	
+T0424.BIN/000	90,158,72,34	red	650えん	650 yen	size=18
+T0425.BIN/000	134,38,124,22	white	はじめました。	Now open!	
+T0425.BIN/001	86,62,148,36	black	ぱーんち！	Puuunch!	
+T0426.BIN/000	134,38,124,22	white	はじめました。	Now open!	
+T0426.BIN/001	28,74,98,24	white	キーック！	Kiiick!	
+T0427.BIN/000	134,38,124,22	white	はじめました。	Now open!	
+T0427.BIN/001	94,54,134,24	yellow	まいりました	I give up.	

@@ -1,0 +1,53 @@
+T2002.BIN/000	none
+T2002.BIN/001	none
+T2004.BIN/000	none
+T2004.BIN/001	none
+T2005.BIN/000	none
+T2005.BIN/001	none
+T2006.BIN/000	none
+T2006.BIN/001	none
+T2007.BIN/001	none
+T2008.BIN/000	none
+T2009.BIN/000	none
+T2009.BIN/001	none
+T2010.BIN/000	none
+T2010.BIN/001	none
+T2011.BIN/000	none
+T2011.BIN/001	none
+T2013.BIN/000	none
+T2013.BIN/001	none
+T2015.BIN/000	none
+T2015.BIN/001	none
+T2016.BIN/001	none
+T2017.BIN/000	none
+T2018.BIN/000	none
+T2018.BIN/001	none
+T2019.BIN/000	none
+T2019.BIN/001	none
+T2020.BIN/000	none
+T2020.BIN/001	none
+T2022.BIN/000	none
+T2022.BIN/001	none
+T2023.BIN/000	none
+T2023.BIN/001	none
+T2024.BIN/000	none
+T2024.BIN/001	none
+T2025.BIN/001	none
+T2026.BIN/000	none
+T2027.BIN/000	none
+T2027.BIN/001	none
+T2027.BIN/002	none
+T2002.BIN/002	66,96,80,46	800000	どうなることか！？	What'll{n}happen!?	tol=35 pad=1 outline=E8B818 size=19
+T2011.BIN/002	66,96,80,46	800000	どうなることか！？	What'll{n}happen!?	tol=35 pad=1 outline=E8B818 size=19
+T2020.BIN/002	66,96,80,46	800000	どうなることか！？	What'll{n}happen!?	tol=35 pad=1 outline=E8B818 size=19
+T2019.BIN/002	152,30,90,56	red	どうなることか！？	What'll{n}happen!?	size=19
+T2007.BIN/000	102,141,116,36	black	はらどけい	TUMMY CLOCK	size=16
+T2016.BIN/000	104,137,112,22	F8F888	はらどけい	TUMMY CLOCK	tol=45 pad=4 outline=E0A050 size=15
+T2025.BIN/000	103,136,114,30	black	はらどけい	TUMMY CLOCK	tol=30 size=15
+T2008.BIN/001	170,106,30,46	red	おやつの{n}じかん	Snack{n}time	tol=35 to=172,108,58,44
+T2017.BIN/001	193,88,42,50	red	おやつの{n}じかん	Snack{n}time	tol=35 to=196,94,66,40
+T2026.BIN/001	200,110,36,50	600000	おやつの{n}じかん	Snack{n}time	tol=40 to=202,112,66,40
+T2005.BIN/002	none
+T2013.BIN/002	none
+T2022.BIN/002	none
+T2023.BIN/002	none

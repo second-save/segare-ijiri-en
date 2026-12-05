@@ -1,0 +1,14 @@
+T2201.BIN/000	216,26,44,104	black	た{n}べ{n}る{n}？	Want{n}a{n}bite?	to=210,30,54,94 size=15
+T2201.BIN/000	154,126,46,30	381410	和牛	BEEF	tol=15 pad=3 size=15 to=150,130,62,22
+T2201.BIN/000	186,118,20,12	381410	牛	-	tol=15
+T2201.BIN/001	none
+T2207.BIN/000	216,26,44,104	black	た{n}べ{n}る{n}？	Want{n}a{n}bite?	to=210,30,54,94 size=15
+T2207.BIN/000	154,126,46,30	381410	黒豚	PORK	tol=15 pad=3 size=15 to=150,130,62,22
+T2207.BIN/000	190,118,14,12	381410	豚	-	tol=15
+T2207.BIN/001	none
+T2208.BIN/000	none
+T2208.BIN/001	none
+T2209.BIN/000	216,26,44,104	black	た{n}べ{n}る{n}？	Want{n}a{n}bite?	to=210,30,54,94 size=15
+T2209.BIN/001	none
+T2210.BIN/000	none
+T2210.BIN/001	none
