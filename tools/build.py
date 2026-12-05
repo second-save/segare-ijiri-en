@@ -126,14 +126,15 @@ def patch_code(exe):
     syms = {'LOOKUP': LOOKUP, 'STOREIMAGE': STOREIMAGE}
     halfbuf = (CAVE_END - 0x80) & ~3
     syms['HALFBUF'] = halfbuf
-    code, s = mips.assemble(GLYPH_ASM, CAVE, syms)
-    assert CAVE + len(code) <= halfbuf, 'glyph code overflows the cave'
-    exe_put(exe, CAVE, code + bytes(CAVE_END - CAVE - len(code)))
+    glyph_code, s = mips.assemble(GLYPH_ASM, CAVE, syms)
+    assert CAVE + len(glyph_code) <= halfbuf, 'glyph code overflows the cave'
+    exe_put(exe, CAVE, glyph_code + bytes(CAVE_END - CAVE - len(glyph_code)))
     exe_put(exe, DEBUG_PRINTF, bytes(4))
     for start, convert in RENDERERS:
         code, _ = mips.assemble(RENDERER_ASM, start, {'GLYPH': CAVE, 'CONVERT': convert})
         assert start + len(code) <= convert
         exe_put(exe, start, code)
+    return [(CAVE + len(glyph_code) + 3) & ~3, halfbuf]   # free pool for moved strings
 
 
 def load_strings(path):
@@ -148,17 +149,91 @@ def load_strings(path):
 
 
 def encode_en(s):
-    b = s.encode('ascii')
-    if len(b) % 2:
-        b += b' '   # the renderers draw strlen/2 cells
-    return b
+    """English text -> bytes. ASCII letters pair up into 16-px cells; a Shift-JIS symbol (○, ♥=鳩...) must
+    start a cell, so a space goes before it when needed. {xx} = control byte (01 = new line); each line is
+    padded to an even length, since the renderers draw strlen/2 cells."""
+    out, seg = bytearray(), bytearray()
+
+    def flush():
+        if len(seg) % 2:
+            seg.append(0x20)
+        out.extend(seg); seg.clear()
+    i = 0
+    while i < len(s):
+        c = s[i]
+        if c == '{' and s[i + 3:i + 4] == '}':
+            flush(); out.append(int(s[i + 1:i + 3], 16)); i += 4; continue
+        if ord(c) < 0x80:
+            seg.append(ord(c))
+        else:
+            if len(seg) % 2:
+                seg.append(0x20)
+            seg.extend(c.encode('cp932'))
+        i += 1
+    flush()
+    return bytes(out)
 
 
-def patch_strings(exe, rows, marker=False):
+def decode_jp(s):
+    """TSV Japanese column -> original bytes ({xx} = control byte)."""
+    out, i = bytearray(), 0
+    while i < len(s):
+        if s[i] == '{' and s[i + 3:i + 4] == '}':
+            out.append(int(s[i + 1:i + 3], 16)); i += 4
+        else:
+            out.extend(s[i].encode('cp932')); i += 1
+    return bytes(out)
+
+
+def find_refs(exe, addr):
+    """Places that point at addr: aligned pointer words, and lui/addiu (or ori) pairs within 16 instructions.
+    Returns [('ptr', off)] / [('pair', lui_off, lo_off)] as EXE file offsets."""
+    refs = []
+    word = struct.pack('<I', addr)
+    i = exe.find(word)
+    while i >= 0:
+        if i % 4 == 0:
+            refs.append(('ptr', i))
+        i = exe.find(word, i + 1)
+    hi = ((addr + 0x8000) >> 16) & 0xFFFF
+    lo = addr & 0xFFFF
+    for o in range(0x800, len(exe) - 4, 4):
+        w = struct.unpack_from('<I', exe, o)[0]
+        if w >> 26 != 15 or w & 0xFFFF != hi:
+            continue
+        rt = (w >> 16) & 31
+        for k in range(1, 17):
+            w2 = struct.unpack_from('<I', exe, o + 4 * k)[0]
+            op = w2 >> 26
+            if op in (9, 13) and (w2 >> 21) & 31 == rt and w2 & 0xFFFF == lo:
+                refs.append(('pair', o, o + 4 * k)); break
+            if op in (9, 13, 15, 0x23, 0x21, 0x25) and (w2 >> 16) & 31 == rt and op != 0x2b:
+                break  # rt overwritten first
+    return refs
+
+
+def relocate(exe, old, new):
+    refs = find_refs(exe, old)
+    assert refs, f'no reference to {old:08x}: cannot move it'
+    for r in refs:
+        if r[0] == 'ptr':
+            struct.pack_into('<I', exe, r[1], new)
+        else:
+            _, lo_off, lo2 = r
+            w = struct.unpack_from('<I', exe, lo_off)[0]
+            struct.pack_into('<I', exe, lo_off, (w & 0xFFFF0000) | ((new + 0x8000) >> 16 & 0xFFFF))
+            w2 = struct.unpack_from('<I', exe, lo2)[0]
+            struct.pack_into('<I', exe, lo2, (w2 & 0xFFFF0000) | (new & 0xFFFF))
+    return len(refs)
+
+
+def patch_strings(exe, rows, pool, marker=False):
+    """pool: [next_free_addr, end_addr] for strings that outgrow their slot (moved, references rewritten)."""
     errors = []
     for i, (addr, cap, jp, en) in enumerate(rows):
-        orig = exe_get(exe, addr, len(jp.encode('cp932')))
-        if orig != jp.encode('cp932'):
+        jb = decode_jp(jp)
+        orig = exe_get(exe, addr, len(jb))
+        if orig != jb:
             errors.append(f'{addr:08x}: original bytes differ'); continue
         if marker:
             en = f'{i:03d}' + '*' * max(0, len(orig) - 4)
@@ -167,7 +242,14 @@ def patch_strings(exe, rows, marker=False):
             continue
         b = encode_en(en)
         if len(b) + 1 > cap:
-            errors.append(f'{addr:08x}: "{en}" is {len(b)} bytes, slot holds {cap - 1}'); continue
+            need = (len(b) + 4) & ~3
+            if pool[0] + need > pool[1]:
+                errors.append(f'{addr:08x}: "{en}" is {len(b)} bytes, slot holds {cap - 1}, pool full'); continue
+            new = pool[0]; pool[0] += need
+            exe_put(exe, new, b + bytes(need - len(b)))
+            relocate(exe, addr, new)
+            exe_put(exe, addr, bytes(cap))
+            continue
         exe_put(exe, addr, b + bytes(cap - len(b)))
     return errors
 
@@ -216,8 +298,9 @@ def main():
     os.makedirs(os.path.dirname(out), exist_ok=True)
     disc = Disc(ORIG)
     exe = bytearray(disc.read_file(EXE_NAME))
-    patch_code(exe)
-    errors = patch_strings(exe, load_strings(os.path.join(ROOT, 'text', 'exe.tsv')), marker)
+    pool = patch_code(exe)
+    errors = patch_strings(exe, load_strings(os.path.join(ROOT, 'text', 'exe.tsv')), pool, marker)
+    print(f'string pool: {pool[1] - pool[0]} bytes left')
     if errors:
         print('\n'.join(errors)); sys.exit(1)
     font = patch_font({'SGRTIMAZ.BIN': disc.read_file('SGRTIMAZ.BIN')})

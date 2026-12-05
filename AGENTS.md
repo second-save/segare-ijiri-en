@@ -1,0 +1,21 @@
+# Segare Ijiri (PS1, SLPM-86230) English translation
+
+- Read `docs/status.md` (progress), `docs/decisions.md` (rulings), `glossary.md` before working.
+- Original disc: `rom/` (sha1 in rom.sha1, never commit). Build output: `build/`.
+- Python: `python3` for tools, `.venv/bin/python` when capstone/Pillow are needed (`tools/dis.sh`).
+
+## Commands
+- Extract disc files: `python3 tools/disc.py "rom/Segare Ijiri (Japan) (Track 1).bin" x work/disc`
+- Unpack packs: `python3 tools/unpack_all.py work/disc work/unpacked`
+- Re-extract EXE strings (keeps English): `python3 -X utf8 tools/extract_exe.py`
+- Build: `python3 tools/build.py` (`--marker` = string ids) -> `build/Segare Ijiri (English) (Track 1).bin`,
+  cue `build/Segare Ijiri (English).cue` (Track 2/3 symlinked from rom/).
+- Boot/QA: `CUE=$PWD/build/...cue tools/run.sh $PWD/work/qa/NAME --route work/qa/r1.txt --frames 2600 --shot-every 150`
+  (PCSX-Redux copy in tools/pcsx-redux, OpenBIOS; scratch memory card work/qa/card1.mcd).
+- VRAM/RAM from a savestate: `.venv/bin/python tools/state_vram.py STATE PREFIX [PNG]`.
+
+## Engine facts
+- Text = Shift-JIS, renderer draws strlen/2 16-px cells. English = ASCII; each cell holds two 8x16 letters
+  (glyph hook). A Shift-JIS symbol (○△□＊, 鳩=♥, 上下=▲▼) must start a cell; build pads.
+- `{01}` in strings = line break. `空` = blank glyph. Custom ligature glyphs on 出戸等部解壱死様菜宇堕米戻終有嫌歩運図後回.
+- Font texture: SGRTIMAZ.BIN entry 1 (VRAM 704,0), 256 glyphs max (lookup loop caps at 0x100).
