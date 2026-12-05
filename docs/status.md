@@ -3,19 +3,29 @@
 ## Done
 - Recon: disc layout (`tools/disc.py`), LZW codec byte-exact with the original (`tools/lzw.py`), packs = TIMs
   (`tools/pack.py`, `tools/unpack_all.py` -> work/unpacked). Notes in docs/re/text.md.
-- Engine: ASCII-pair glyph hook (`tools/build.py` GLYPH_ASM in the dead MIDI-debug-string cave 0x80013FC4,
-  both main-font renderers patched). 8x16 Spleen bold in font texture bands 0-2 (`tools/asciifont.py`).
-- EXE strings: `text/exe.tsv` (extract_exe.py + merge_en.py). ~270 translated: UI, memory card, mood
-  messages, Mom's help lines, credits. Overflowing strings are moved to the cave pool (refs rewritten).
-- Boot check: title menu and memory card box show English (work/qa/e1).
+- Engine: ASCII-pair glyph hook in the dead MIDI-debug-string cave 0x80013FC4, both main-font renderers and both
+  thin-font renderers (help bars) patched. 8x16 Spleen bold in font texture bands 0-2 (`tools/asciifont.py`).
+- EXE strings: `text/exe.tsv` (extract_exe.py + merge_en.py), ~300 translated: UI, memory card, mood messages,
+  Mom's help lines, credits, title menu, settings help bar. Overflow strings move into slot slack or the cave.
+- Mini-games: `text/bdm.tsv` (extract_bdm.py), UI strings translated; BAL/INBE take full-width letters.
+- Graphics: `tools/gfx.py` redraws text baked into TIMs from `text/gfx/<DIR>.tsv` (erase by text colour +
+  diffusion inpaint, M+ Rounded 1c, palette kept). Build rebuilds packs (cache work/cache/gfx) and moves a pack
+  that outgrows its sectors to the end of track 1 (CD-DA records shifted). Pilot: MYHOME HS1A.
+  Graphics agents (docs/graphics-brief.md) translating per directory; `gfx.py todo DIR` / `check DIR`.
 
 ## Next
-1. Word list (packed, 0x800C818E): find the reader, repack translated words (words.py).
-2. News ticker strings (hash font, 0x8002BC4C renderer, font object 0x800DC0AC): need an ASCII path.
-3. Mini-game overlays BDGAME/*.BDM: own text + font tables.
-4. Graphics text survey (~2000 TIMs, FMV): load menu "ロードしちゃう/やっぱりやめる", title, etc.
-5. Debug tool to reach scenes (phase 2), then QA routes.
-6. Unverified pairing of Mom's two-line help messages, "とちゅう"+"からいじる" title concat: check in game.
+1. Graphics agents, remaining groups after wave 1 (MYHOME, MYHOME2+OPED+T01, ETC, T02+T03):
+   T04+T06+T12+T19, T07+T22+T23+T28+T30, T08+T14, T09, T10+T21, T11+T18, T13, T15+T16, T17+T32, T20+T36,
+   T24, T27, T35+T40, T39+T25. Then build + visual QA of in-game shots.
+2. FMV (239 STR, ~468 MB, intro and many scenes are text panels): needs an MDEC re-encoder. jPSXdec
+   (tools/jpsxdec, downloaded) was blocked by the permission checker: user decision pending.
+3. AN2 animations (57): frame 0 = play order, frames = RLE line art (0x80-0xBF skip, 0xC0-0xFF ink). Likely no text.
+4. Word list (packed, 0x800C818E): reader unknown. News ticker (hash font): ASCII path exists now, strings
+   untranslated.
+5. SGRTIMAZ.BIN UI graphics (settings screen labels, load menu): not in a gfx spec yet (root-level pack also holds
+   the font: needs merging with patch_font).
+6. Debug tool to reach scenes; New game route: work/qa/ng_route.txt (title -> no save -> New game -> intro FMV).
 
 ## Open questions
 - Save template 0x80015300 (digits written in place) and 0x80015388 kept byte layout; verify on a save.
+- MON mini-game kana word tables (0x81a0..) are gameplay data, left Japanese.

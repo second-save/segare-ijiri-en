@@ -1,0 +1,121 @@
+# file	offset	capacity (bytes incl. NUL)	japanese	english (BAL/INBE: drawn full-width)
+BAL	64	23	ＮＯＷ　ＬＯＡＤＩＮＧ	
+BAL	7c	16	のこりじかん	ＴＩＭＥ
+BAL	8c	20	ＹＯＵ　ＬＯＳＥ	
+BAL	a0	16	２Ｐ　ＷＩＮ	
+BAL	b0	16	ＹＯＵ　ＷＩＮ	
+BAL	c0	16	１Ｐ　ＷＩＮ	
+BAL	d0	20	ＤＲＡＷ　ＧＡＭＥ	
+BAL	e4	28	ＳＹＳＴＥＭ　ＥＲＲＯＲ	
+BAL	100	16	おめでとう鳩	ＨＯＯＲＡＹ鳩
+BAL	110	25	つぎからきろくがのこるよ	ＲＥＣＯＲＤ　ＳＡＶＥＤ
+BAL	168	28	ＹＯＵＲ　ＲＡＮＫ　ＩＳ	
+BAL	184	16	のこりじかん	ＴＩＭＥ
+BAL	194	8	なまえ	ＷＨＯ
+BAL	19c	29	ＢＥＳＴ　５　ＲＡＮＫＩＮＧ	
+INBE	6c	23	ＮＯＷ　ＬＯＡＤＩＮＧ	
+INBE	84	12	ＳＣＯＲＥ	
+INBE	90	24	ＲＯＵＮＤ　ＣＬＥＡＲ	
+INBE	a8	24	５めんしかなくてごめん	ＡＬＬ　ＤＯＮＥ！
+INBE	c0	20	ＧＡＭＥ　ＯＶＥＲ	
+INBE	d4	16	おめでとう鳩	ＨＯＯＲＡＹ鳩
+INBE	e4	25	つぎからきろくがのこるよ	ＲＥＣＯＲＤ　ＳＡＶＥＤ
+INBE	11c	28	ＹＯＵＲ　ＲＡＮＫ　ＩＳ	
+INBE	138	12	ＳＣＯＲＥ	
+INBE	144	12	ＮＡＭＥ	
+INBE	150	12	ＲＯＵＮＤ	
+INBE	15c	29	ＢＥＳＴ　５　ＲＡＮＫＩＮＧ	
+MON	54	20	８９○＊戻終．ーＡ	
+MON	68	20	ＢＣＤＥＦＧＨＩＪ	
+MON	7c	20	ＫＬＭＮＯＰＱＲＳ	
+MON	90	20	ＴＵＶＷＸＹＺ鳩□	
+MON	a4	20	？あいうえおかきく	
+MON	b8	20	けこさしすせそたち	
+MON	cc	20	つてとなにぬねのは	
+MON	e0	20	ひふへほまみむめも	
+MON	f4	20	やゆよらりるれろわ	
+MON	108	20	をんがぎぐげござじ	
+MON	11c	20	ずぜぞだぢづでどば	
+MON	130	20	びぶべぼぱぴぷぺぽ	
+MON	144	20	ぁぃぅぇぉっゃゅょ	
+MON	158	15	空空空空空空空	
+MON	190	23	せがれっと２空ふぁいぶ	Segarette 2 Five
+MON	254	20	なまえをいれてね	Enter your name!
+MON	268	20	なまえをいれたね	Name's in!
+MON	27c	24	ただいまのまにあしすう	Current mania rating
+MON	294	12	がんばれ	Go for it!
+MON	2c8	12	たすけてー	Help meee!
+MON	2f0	8	おなじ	Same!
+MON	2f8	12	れんぞく	Combo
+MON	304	8	なまえ	Name
+MON	30c	16	だめだこりゃ	It's hopeless
+MON	31c	16	おめでとう鳩	Congrats!鳩
+MON	32c	25	つぎからきろくがのこるよ	Records now get saved
+MON	364	24	ＮＯＷ　ＬＯＡＤＩＮＧ	
+NHK	4	20	まいりました！！	I give up!!
+NHK	18	36	ここから　えんどれすな　たたかい	Now begins an endless battle
+NHK	3c	20	　　　　　　　　	
+NHK	50	33	　　　　　　　　　　　　　　　　	
+NHK	a4	20	８９○＊△□．ーＡ	
+NHK	b8	20	ＢＣＤＥＦＧＨＩＪ	
+NHK	cc	20	ＫＬＭＮＯＰＱＲＳ	
+NHK	e0	20	ＴＵＶＷＸＹＺ鳩！	
+NHK	f4	20	？アイウエオカキク	
+NHK	108	20	ケコサシスセソタチ	
+NHK	11c	20	ツテトナニヌネノハ	
+NHK	130	20	ヒフヘホマミムメモ	
+NHK	144	20	ヤユヨラリルレロワ	
+NHK	158	20	ヲンガギグゲゴザジ	
+NHK	16c	20	ズゼゾダヂヅデドバ	
+NHK	180	20	ビブベボパ「」戻終	
+NHK	194	20	ァィゥェォッャュョ	
+NHK	1a8	15	空空空空空空空	
+NHK	230	23	ＮＯＷ空ＬＯＡＤＩＮＧ	
+NHK	270	20	　　　　　　　　	
+NHK	288	8	ないす	Nice
+NHK	290	8	みごと	Superb
+NHK	298	8	さすが	Sweet
+NHK	2a0	8	えらい	Good!
+NHK	2a8	8	すごい	Great
+NHK	32c	24	なまえを　いれてね鳩	Enter your name鳩
+NHK	344	28	おかね　　　きょり　なまえ	Money       Height  Name
+NHK	360	32	ままのぼりん　　うまいひとたち	Mom Climb       Best players
+NHK	380	24	むすめに　あえたよ鳩	You met the girl!鳩
+NHK	398	24	　　　　　　　　　　	
+NHK	3b0	16	おめでとう鳩	Congrats!鳩
+NHK	3c0	28	つぎからきろくがのこるよ	Records now get saved
+NHK	3dc	16	　　　　　　	
+NHK	3ec	29	　　　　　　　　　　　　　　	
+NHK	414	7	きょり	Height
+RAN	bc	20	８９○＊戻終．ーＡ	
+RAN	d0	20	ＢＣＤＥＦＧＨＩＪ	
+RAN	e4	20	ＫＬＭＮＯＰＱＲＳ	
+RAN	f8	20	ＴＵＶＷＸＹＺ鳩□	
+RAN	10c	20	？アイウエオカキク	
+RAN	120	20	ケコサシスセソタチ	
+RAN	134	20	ツテトナニヌネノハ	
+RAN	148	20	ヒフヘホマミムメモ	
+RAN	15c	20	ヤユヨラリルレロワ	
+RAN	170	20	ヲンガギグゲゴザジ	
+RAN	184	20	ズゼゾダヂヅデドバ	
+RAN	198	20	ビブベボ「」プペポ	
+RAN	1ac	20	ァィゥェォッャュョ	
+RAN	1c0	15	空空空空空空空	
+RAN	1f8	23	せがれらりー空ふぁいぶ	Sonny Rally Five
+RAN	274	24	ＮＯＷ　ＬＯＡＤＩＮＧ	
+RAN	358	8	きょり	Dist.
+RAN	360	8	ＫＭ	
+RAN	368	28	ただいまのきろく空空空空い	
+RAN	384	8	だめだ	No go!
+RAN	38c	20	ＧＡＭＥ空ＯＶＥＲ	
+RAN	3a0	32	ＣＯＮＧＲＡＴＵＬＡＴＩＯＮＳ	
+RAN	3c0	24	かこへたいむすりっぷ	Slip to the past!
+RAN	3d8	24	みらいへたいむすりっぷ	Slip to the future!
+RAN	3f0	28	げんざいへたいむすりっぷ	Slip to the present!
+RAN	40c	16	おめでとう鳩	Congrats!鳩
+RAN	41c	28	つぎからきろくがのこるよ	Records now get saved
+RAN	438	24	せがれぱうひょーーぴ	Sonny-pa Woohoo-pee
+RAN	450	20	せがれぱのほーぴ	Sonny-pa Nohoo-pee
+RAN	464	24	せがれぱきもちぃーぴ	Sonny-pa Feelgood-pee
+RAN	484	8	？？？	
+RAN	48c	7	なまえ	Name

@@ -1,7 +1,7 @@
 """Build the English Track 1: patch the EXE (ASCII text hook + strings) and the font texture, write the files
 back into a copy of the original raw track (same sectors, EDC/ECC redone).
 Usage: build.py [--marker] [OUT_BIN]   (default build/Segare Ijiri (English) (Track 1).bin)"""
-import glob, os, shutil, struct, sys
+import glob, hashlib, json, os, shutil, struct, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import cdsector, lzw, pack, mips, asciifont, gfx
 from disc import Disc, RAW
@@ -487,6 +487,10 @@ def main():
     font = patch_font({'SGRTIMAZ.BIN': disc.read_file('SGRTIMAZ.BIN')})
     shutil.copyfile(ORIG, out)
     packs = patch_graphics(disc)
+    bdm, errs = patch_bdm(disc)
+    if errs:
+        print('\n'.join(errs)); sys.exit(1)
+    packs.update(bdm)
     with open(out, 'r+b') as f:
         w = Writer(f, disc)
         w.write(EXE_NAME, bytes(exe))
@@ -496,6 +500,36 @@ def main():
         shift = w.finish()
     print(f'graphics: {len(packs)} packs; track 1 grew {shift} sectors')
     print('built', out)
+
+
+FULLWIDTH_BDM = ('BAL', 'INBE')  # these overlays draw their own way: give them full-width Shift-JIS
+
+
+def patch_bdm(disc):
+    """text/bdm.tsv -> {disc file: patched overlay}, errors."""
+    rows = {}
+    for line in open(os.path.join(ROOT, 'text', 'bdm.tsv'), encoding='utf-8'):
+        p = line.rstrip('\n').split('\t')
+        if line.startswith('#') or len(p) < 5 or not p[4]:
+            continue
+        rows.setdefault(p[0], []).append(p)
+    out, errs = {}, []
+    for f, rs in rows.items():
+        name = f'BDGAME/{f}.BDM'
+        d = bytearray(disc.read_file(name))
+        for _, off, cap, jp, en in rs:
+            o, cap = int(off, 16), int(cap)
+            if d[o:o + len(decode_jp(jp))] != decode_jp(jp):
+                errs.append(f'{name} {off}: original bytes differ'); continue
+            b = en.encode('cp932') if f in FULLWIDTH_BDM else encode_en(en)
+            if len(b) + 1 > cap:
+                errs.append(f'{name} {off}: "{en}" is {len(b)} bytes, slot holds {cap - 1}'); continue
+            d[o:o + cap] = b + bytes(cap - len(b))
+        out[name] = bytes(d)
+    return out, errs
+
+
+GFX_VERSION = open(os.path.join(ROOT, 'tools', 'gfx.py'), 'rb').read()  # cache is void when the generator changes
 
 
 def patch_graphics(disc):
@@ -515,11 +549,22 @@ def patch_graphics(disc):
             changed = False
             for image in images:
                 i = int(image.partition('/')[2])
+                rows = [r for r in gfx.load_spec(d)[image] if r['en']]
+                if not rows:
+                    continue
+                key = hashlib.sha1(comp[i] + json.dumps([{k: v for k, v in r.items() if k != 'line'} for r in rows],
+                                                        sort_keys=True).encode() + GFX_VERSION).hexdigest()
+                cpath = os.path.join(ROOT, 'work', 'cache', 'gfx', key)
+                if os.path.exists(cpath):
+                    comp[i] = open(cpath, 'rb').read(); changed = True
+                    continue
                 b, used = lzw.decode(comp[i])
                 nb, probs = gfx.apply(d, image, b)
                 errors += [f'{d}/{image}: {x}' for x in probs]
                 if nb is not None:
                     comp[i] = lzw.encode(nb); changed = True
+                    os.makedirs(os.path.dirname(cpath), exist_ok=True)
+                    open(cpath, 'wb').write(comp[i])
             if changed:
                 out[name] = rebuild_pack(comp, len(src))
     for e in errors:
