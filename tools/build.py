@@ -95,7 +95,124 @@ out:
     lw $s2, 0x18($sp)
     jr $ra
     addiu $sp, $sp, 0x28
+
+# Thin-font renderer (0x8002BC4C, help bars): at its per-character loop top, ASCII pairs go to ascii32.
+hash_hook:
+    lbu $v1, 0($s0)
+    nop
+    sltiu $v0, $v1, 0x80
+    bne $v0, $zero, hash_ascii
+    nop
+    move $a2, $zero
+    lbu $v0, 0($s1)
+    j 0x8002BCA4
+    nop
+hash_ascii:
+    move $a0, $s0
+    move $a1, $s2
+    andi $a2, $s5, 15
+    sll $v0, $a2, 4
+    or $a2, $a2, $v0
+    move $t9, $zero
+    jal ascii32
+    addiu $a3, $s3, 16
+    j 0x8002BDE0
+    nop
+
+# Plane renderer (0x8002C238, thin font drawn as one bit-plane into an existing image): same, but each
+# output byte keeps its other planes.
+plane_hook:
+    lbu $v1, 0($s1)
+    nop
+    sltiu $v0, $v1, 0x80
+    bne $v0, $zero, plane_ascii
+    nop
+    move $a2, $zero
+    lbu $v0, 0($s2)
+    j 0x8002C2C4
+    nop
+plane_ascii:
+    addiu $v0, $zero, 3
+    subu $v0, $v0, $s4
+    addiu $a2, $zero, 1
+    sllv $a2, $a2, $v0
+    sll $v0, $a2, 4
+    or $a2, $a2, $v0
+    nor $t9, $zero, $a2
+    andi $t9, $t9, 0xff
+    move $a0, $s1
+    move $a1, $s3
+    jal ascii32
+    addiu $a3, $s5, 16
+    j 0x8002C420
+    nop
+
+# ascii32(a0 = ASCII pair, a1 = out, a2 = ink byte, a3 = line stride, t9 = keep mask): the thin fonts' cell is
+# 32x32 4bpp (16 bytes x 32 lines); draw the pair's 16x16 glyph from glyph() at 2x, one byte (2 px) per
+# source pixel: byte = (byte & keep) | (ink if the pixel is set).
+ascii32:
+    addiu $sp, $sp, -0x28
+    sw $ra, 0x24($sp)
+    sw $s0, 0x20($sp)
+    sw $s1, 0x1c($sp)
+    sw $s2, 0x18($sp)
+    sw $s3, 0x14($sp)
+    move $s0, $a1
+    move $s1, $t9
+    move $s2, $a2
+    move $s3, $a3
+    lui $a1, 0x8019
+    jal glyph
+    addiu $a1, $a1, 0x51a0
+    lui $t0, 0x8019
+    addiu $t0, $t0, 0x51a0
+    addiu $t1, $zero, 16
+a32_row:
+    move $t2, $zero
+a32_px:
+    srl $v0, $t2, 1
+    addu $v0, $t0, $v0
+    lbu $v1, 0($v0)
+    andi $v0, $t2, 1
+    sll $v0, $v0, 2
+    srlv $v1, $v1, $v0
+    andi $v1, $v1, 15
+    beq $v1, $zero, a32_put
+    move $v0, $zero
+    move $v0, $s2
+a32_put:
+    addu $t3, $s0, $t2
+    lbu $v1, 0($t3)
+    nop
+    and $v1, $v1, $s1
+    or $v1, $v1, $v0
+    sb $v1, 0($t3)
+    addu $t3, $t3, $s3
+    lbu $v1, 0($t3)
+    nop
+    and $v1, $v1, $s1
+    or $v1, $v1, $v0
+    sb $v1, 0($t3)
+    addiu $t2, $t2, 1
+    slti $v1, $t2, 16
+    bne $v1, $zero, a32_px
+    nop
+    addiu $t0, $t0, 8
+    sll $v0, $s3, 1
+    addu $s0, $s0, $v0
+    addiu $t1, $t1, -1
+    bne $t1, $zero, a32_row
+    nop
+    lw $ra, 0x24($sp)
+    lw $s0, 0x20($sp)
+    lw $s1, 0x1c($sp)
+    lw $s2, 0x18($sp)
+    lw $s3, 0x14($sp)
+    jr $ra
+    addiu $sp, $sp, 0x28
 """
+HASH_LOOP_TOP = 0x8002BC9C   # "move a2, zero; lbu v0, (s1)" -> "j hash_hook; nop"
+PLANE_LOOP_TOP = 0x8002C2BC  # "move a2, zero; lbu v0, (s2)" -> "j plane_hook; nop"
 
 # both glyph renderers: replace "lookup + StoreImage" with one call to glyph, then jump to their pixel loop
 RENDERER_ASM = """
@@ -130,6 +247,10 @@ def patch_code(exe):
     assert CAVE + len(glyph_code) <= halfbuf, 'glyph code overflows the cave'
     exe_put(exe, CAVE, glyph_code + bytes(CAVE_END - CAVE - len(glyph_code)))
     exe_put(exe, DEBUG_PRINTF, bytes(4))
+    assert exe_get(exe, HASH_LOOP_TOP, 8) == bytes.fromhex('2130000000002292')
+    exe_put(exe, HASH_LOOP_TOP, mips.assemble('j HOOK\nnop', HASH_LOOP_TOP, {'HOOK': s['hash_hook']})[0])
+    assert exe_get(exe, PLANE_LOOP_TOP, 8) == bytes.fromhex('2130000000004292')
+    exe_put(exe, PLANE_LOOP_TOP, mips.assemble('j HOOK\nnop', PLANE_LOOP_TOP, {'HOOK': s['plane_hook']})[0])
     for start, convert in RENDERERS:
         code, _ = mips.assemble(RENDERER_ASM, start, {'GLYPH': CAVE, 'CONVERT': convert})
         assert start + len(code) <= convert
