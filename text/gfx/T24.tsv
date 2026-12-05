@@ -54,8 +54,8 @@ T2406.BIN/003	248,30,40,20	black	ザワ	mutter	size=12
 T2406.BIN/003	170,52,106,20	black	オマエ、ちがうよ	No, YOU are.	
 T2406.BIN/004	none
 T2407.BIN/000	32,26,256,30	black	ボクらのあこがれ・・・	Our hero...	
-T2407.BIN/001	40,26,244,30	black	はちゃいはかっこいい	Hachi*i is so cool	size=22
-T2407.BIN/002	56,26,206,30	black	はちゃいだいスキ	We love Hachi*i	size=22
+T2407.BIN/001	40,26,244,30	black	はちゃいはかっこいい	Hachibei is so cool	size=22
+T2407.BIN/002	56,26,206,30	black	はちゃいだいスキ	We love Hachibei	size=22
 T2407.BIN/003	64,26,190,30	black	キミはどうだい？	How about you?	
 T2408.BIN/000	40,18,232,52	white	なに！{n}カメがいじめられてる？	What!{n}Someone's bullying a turtle?	to=20,16,290,56 size=22
 T2408.BIN/001	74,34,174,28	white	たすけにいくぞっ！	Let's go save it!	
@@ -109,3 +109,85 @@ T2415.BIN/003	66,164,220,42	white	でも・・・{n}せっかくだし・・・	
 T2415.BIN/004	32,38,62,32	white	ドナ	Donna	font=hand size=20
 T2415.BIN/004	98,62,56,30	white	ドナ	donna	font=hand size=19
 T2415.BIN/004	174,38,110,28	white	ドー・・・	Do-o-o...	font=hand size=25
+T2416.BIN/000	94,58,58,16	white	えちごや	-	pad=5
+T2416.BIN/000	28,74,146,44	white	やはり越後屋の{n}わるだくみだな	Just as I thought:{n}Echigoya's scheme!	font=hand
+T2416.BIN/000	210,108,56,24	white	うむ。	Indeed.	font=hand
+T2416.BIN/001	48,84,102,26	white	どうする？	What now?	font=hand
+T2416.BIN/001	204,106,62,26	white	きる！	Cut him down!	font=hand to=190,104,125,30 size=18
+T2416.BIN/002	40,22,252,42	f89898	いやー{n}おくれちまってすまねえ	Whoa,{n}sorry I'm late!	font=hand pad=5
+T2416.BIN/003	80,52,160,32	white	おめえ・・・	You...	font=hand
+T2416.BIN/004	48,48,220,28	white	ばんぐみがちがうぞ	Wrong TV show, pal!	font=hand
+T2417.BIN/000	none
+T2417.BIN/001	none
+T2417.BIN/002	130,10,178,82	black	おう！{n}まちやがれ！	Hey!{n}Hold it{n}right there!	font=hand to=140,8,176,86 size=24
+T2417.BIN/003	6,22,154,38	black	グアーン	GRAAAH!	font=hand to=10,28,150,40 size=30
+T2417.BIN/004	22,62,58,24	black	キャー	Eek!	font=hand
+T2418.BIN/000	none
+T2418.BIN/001	none
+T2418.BIN/002	none
+T2418.BIN/003	34,94,252,44	white	じーーんせーい	Li-i-i-i-ife...	font=hand
+T2418.BIN/004	50,94,92,48	white	らあ	has its u-u-ups...	font=hand to=40,96,236,44 size=28
+T2418.BIN/004	142,104,132,28	white	ーりゃ・・・	-	
+T2419.BIN/000	16,16,140,50	f8b060	きょうから{n}はいりました！	I joined{n}today!	
+T2419.BIN/000	150,138,126,50	f860b0	よし！{n}きがえてこい	All right!{n}Go get changed.	to=140,136,178,54 size=20
+T2419.BIN/001	18,52,182,32	f8b060	きがえてきました！	I'm all changed!	
+T2419.BIN/002	154,16,62,28	f860b0	オマエ	Hey, you...	to=130,14,120,26 size=20
+T2419.BIN/002	216,34,84,30	f860b0	ちがうぞ	that's wrong!	to=196,38,122,26 size=19
+T2419.BIN/003	88,48,82,14	f860b0	どうこうかい	-	pad=4
+T2419.BIN/003	24,36,164,52	f860b0	ここは{n}ベレー同好会だ。	This is the{n}Beret Club.	
+T2419.BIN/004	50,62,76,26	f8e830	バレー	VOLLEY	
+T2419.BIN/004	152,184,80,26	f8e830	ベレー	BERET	
+T2420.BIN/000	80,56,104,18	f89898	きゅうじょたい	-	
+T2420.BIN/000	16,76,190,52	f89898	ボクも救助隊に{n}いれてください！	Let me join the{n}Rescue Squad too!	
+T2420.BIN/001	74,32,166,22	a0a0a0	ヨウコソ	-	pad=3
+T2420.BIN/002	none
+T2420.BIN/003	60,32,200,46	f89898	たいちょう、{n}ボクらのしごとは？	Captain,{n}what's our job?	
+T2420.BIN/004	182,54,114,26	a060f8	かんゆうだ。	Recruiting.	
+T2421.BIN/000	64,28,88,16	black	がっしょうだん	-	
+T2421.BIN/000	76,42,182,22	black	合唱団にはいったよ	I joined the choir.	size=20
+T2421.BIN/001	120,36,80,28	black	だけど、	But...	
+T2421.BIN/002	112,36,96,28	black	どうやら、	It looks like...	to=60,34,200,30 size=20
+T2421.BIN/003	90,36,140,28	black	じゃまらしい。	I'm in the way.	
+T2421.BIN/004	none
+T2422.BIN/000	118,36,174,26	f8c800	きょうは とざんだよ	Today we climb a mountain!	to=20,34,290,30 size=22
+T2422.BIN/001	46,24,136,40	50f858	あ、{n}べんとうわすれた	Oh,{n}I forgot my lunch!	
+T2422.BIN/001	182,88,114,40	f85050	カギかけるの{n}わすれたよ！	I forgot to{n}lock up!	
+T2422.BIN/001	22,148,128,42	9050f8	てんき{n}つけっぱなした	I left{n}the lights on.	
+T2422.BIN/002	192,62,84,24	50f858	もどるか？	Go back?	
+T2422.BIN/002	206,124,84,24	f8b030	そうしよう	Let's.	
+T2422.BIN/002	24,152,124,42	f830c8	うん、{n}しんぱいだし。	Yeah,{n}I'm worried.	
+T2422.BIN/003	156,44,134,50	f8a000	ゆうがたに{n}なっちゃったよ	Now it's{n}evening...	
+T2422.BIN/004	72,18,178,48	f8a000	あ、サイフ{n}おいてきちゃった	Oh, I left{n}my wallet behind.	
+T2423.BIN/000	18,18,154,48	f8d040	はなこさんが{n}つまってる！	Toilet Hanako{n}is stuck!	
+T2423.BIN/000	116,178,126,26	f8d040	たいへんだっ！	Oh no!	
+T2423.BIN/001	12,16,92,210	c8b858	げんばに{n}むかえ！	Get{n}to the{n}scene!	tol=120 pad=6 to=4,40,100,150 size=31
+T2423.BIN/002	72,156,182,26	40f8b0	たすけにきたぞー	We're here to save you!	to=40,152,250,32 size=20
+T2423.BIN/003	none
+T2423.BIN/004	52,58,76,26	40f8b0	うっかり	Oops,	pad=1
+T2423.BIN/004	170,60,132,48	40f8b0	ぜんいん{n}はいっちゃった	we all{n}got stuck too.	to=170,58,146,50 size=19 pad=1
+T2424.BIN/000	none
+T2424.BIN/001	none
+T2424.BIN/002	none
+T2424.BIN/003	none
+T2425.BIN/000	64,42,180,30	black	なにたべようかなぁ	What should we eat...	
+T2425.BIN/001	24,20,148,26	black	カレーがいいかなぁ	Curry, maybe...	
+T2425.BIN/001	166,58,116,26	black	おっ、いいねぇ	Ooh, nice!	
+T2425.BIN/002	76,22,166,26	black	スパゲティもいいなぁ	Spaghetti's good too...	
+T2425.BIN/002	184,46,100,24	black	あ、いいねぇ	Ah, nice!	
+T2425.BIN/003	36,22,134,26	black	すしもいいよなぁ	Sushi's good too...	
+T2425.BIN/003	114,48,116,24	black	あー、いいねぇ	Ahh, nice!	
+T2425.BIN/004	54,76,178,24	black	ステーキもたべたいねぇ	I want steak too...	
+T2425.BIN/004	162,152,112,26	000028	うん、いいねぇ	Yeah, nice!	
+T2424.BIN/004	74,24,170,28	f8e800	うたうのわすれてた	We forgot to sing.	
+T2426.BIN/000	22,24,234,26	black	はいりたいんですけど・・・	I'd like to join...	
+T2426.BIN/000	168,162,120,38	black	よし、さっそく{n}とっくんだ！	Okay, training{n}starts now!	
+T2426.BIN/001	54,30,194,38	black	おなかがすいたら{n}たべものをもってくる	If they're hungry,{n}bring them food.	
+T2426.BIN/001	206,134,78,40	000028	ニンジン{n}です！	A carrot{n}for you!	font=hand
+T2426.BIN/002	22,40,116,52	black	じめんに{n}めりこんでいたら{n}たすける	If they're stuck{n}in the ground,{n}pull them out.	
+T2426.BIN/003	164,24,138,58	black	えだに{n}ひっかかってたら{n}したでまちかまえる	If they're caught{n}in a branch, wait{n}underneath.	
+T2426.BIN/004	72,26,176,38	f8d030	まっ、{n}なかなかにあうじゃねぇか	Well, it suits{n}you pretty well!	
+T2427.BIN/000	14,40,292,42	black	じんせい　らくありゃ	Li-i-ife has its u-u-ups	font=hand size=26
+T2427.BIN/001	26,26,274,44	black	くもあーるーさー	and its do-o-owns	font=hand size=31
+T2427.BIN/002	12,34,298,36	black	なみだのアホには	After the twi-i-its...	font=hand size=30
+T2427.BIN/003	12,26,282,38	black	にーじみでるー	ra-ainbows oo-ooze out	font=hand size=26
+T2427.BIN/004	40,36,240,140	white	あー	Aaah!	font=hand to=30,50,270,110

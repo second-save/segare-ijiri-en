@@ -1,0 +1,75 @@
+T2501.BIN/000	120,70,165,46	black	かーさんのおみやげ{n}なんにしよう・・・	What gift should{n}I get Mom...?	pad=2
+T2501.BIN/001	130,70,110,46	black	うえき{n}かなぁ・・・	A plant,{n}maybe...	pad=2
+T2501.BIN/001	24,28,62,30	383838	ムシャ{n}ムシャ	Munch{n}munch	font=hand pad=1 outline=none
+T2501.BIN/002	118,58,152,24	black	マフラーもいいね。	A scarf would{n}be nice.	to=108,48,140,44 pad=1
+T2501.BIN/003	124,56,140,44	black	ネックレス・・・{n}んー、イマイチ！	A necklace...{n}Nah, not quite!	pad=2
+T2501.BIN/004	96,42,126,40	black	イモようかん{n}にしようっと	I'll get her{n}sweet potato fudge!	to=50,34,230,56 pad=2
+T2502.BIN/000	238,16,48,124	black	いれば	False{n}teeth	to=230,20,88,120 pad=2
+T2502.BIN/000	42,34,32,152	black	どれにしようかな	Which{n}one{n}should{n}I pick?	to=2,40,94,150 pad=2
+T2502.BIN/001	212,16,100,170	black	んー・・・{n}これじゃ{n}ふつうすぎるよね	Hmm...{n}these{n}are too{n}plain,{n}right?	to=226,20,94,180 pad=2
+T2502.BIN/001	34,88,32,124	black	ありがちー	So{n}basic!	to=2,90,84,110 pad=2
+T2502.BIN/002	36,34,50,154	black	これじゃちょっと{n}こわいよね？	These{n}are a{n}bit{n}scary,{n}huh?	to=2,36,96,160 pad=2
+T2502.BIN/003	238,16,72,168	black	やっぱり{n}ぶなんに{n}きんばかな・・・	Gold{n}teeth,{n}to play{n}it safe,{n}I guess...	to=228,20,92,180 pad=2
+T2502.BIN/004	none
+T2503.BIN/000	28,26,212,56	black	らっしゃーい！{n}やすいよ！	Step right up!{n}Cheap, cheap!	font=hand pad=2 outline=none
+T2503.BIN/001	80,36,196,50	F800F8	おみやげに{n}どうぞ！	Perfect{n}as a gift!	pad=2
+T2503.BIN/001	58,88,220,70	black	あおブルマ　５００えん{n}あかブルマ　２５０えん{n}きブルマ　１００えん	Blue bloomers 500 yen{n}Red bloomers 250 yen{n}Yellow bloomers 100 yen	pad=2 outline=none
+T2503.BIN/001	56,164,136,24	green	ほんじつかぎり	Today only,	pad=2 outline=none
+T2503.BIN/001	206,160,48,26	black	だぞ	folks!	pad=2 outline=none
+T2503.BIN/002	28,20,148,52	black	なんだ！？{n}ここは・・・	What's this{n}place...!?	font=hand pad=2 outline=none
+T2503.BIN/003	22,20,276,88	black	こんなコトでは・・・{n}よのなか{n}まちがってる！！	Things like this...{n}mean the world{n}has gone wrong!!	font=hand pad=2 outline=none
+T2503.BIN/003	26,118,112,25	black	けしからん	Outrageous!	font=hand pad=2 outline=none
+T2503.BIN/003	248,132,58,48	black	イカン{n}イカン	No good,{n}no good!	font=hand pad=2 outline=none
+T2503.BIN/003	38,189,82,34	black	プンプン{n}だぞ	I'm{n}fuming!	font=hand pad=1 outline=none
+T2503.BIN/004	174,180,110,40	blue	あおブルマ{n}ですよ	It's blue{n}bloomers!	pad=2
+T2503.BIN/004	18,92,40,82	black	プン	Hmph!	to=2,104,56,30 font=hand pad=2 outline=none
+T2504.BIN/000	80,18,160,30	F84870	いらっしゃいませ。	-	tol=110 pad=4 outline=none
+T2504.BIN/000	201,33,1,1	white	いらっしゃいませ。	Welcome!	to=80,18,160,30 outline=F84870
+T2504.BIN/000	98,158,52,18	B81010	セール	SALE	pad=2 outline=none
+T2504.BIN/000	98,176,90,28	black	もみあげ	Sideburns	to=98,178,92,20 size=16 pad=2 outline=none
+T2504.BIN/000	160,190,66,28	black	５００えん	500 yen	to=158,198,70,18 size=14 pad=2 outline=none
+T2504.BIN/000	176,162,36,14	B00000	ナント！	Wow!	pad=1 outline=none
+T2504.BIN/001	66,16,186,32	F84870	どれにいたしますか？	-	tol=110 pad=4 outline=none
+T2504.BIN/001	95,28,1,1	white	どれにいたしますか？	Which one would you like?	to=40,16,240,32 outline=F84870
+T2504.BIN/001	60,136,74,24	B81010	セール	SALE	pad=2 outline=none
+T2504.BIN/001	66,158,158,42	black	もみあげ	Sideburns	to=64,160,150,32 size=28 pad=2 outline=none
+T2504.BIN/001	168,174,108,40	black	５００えん	500 yen	to=172,186,104,26 size=24 pad=2 outline=none
+T2504.BIN/001	196,146,50,18	B00000	ナント！	Wow!	pad=1 outline=none
+T2504.BIN/002	30,40,64,34	585858	お・・・{n}カワイイ！	Oh...{n}cute!	tol=90 pad=2 outline=none
+T2504.BIN/002	172,16,130,66	black	どうしよっかなぁー{n}コレもいいしぃー{n}アレもいいしぃーい{n}ソレもいいしぃー	Hmm, which one~{n}This one's nice~{n}That one's nice~{n}This one too~	pad=2 outline=none
+T2504.BIN/002	28,160,40,14	C05050	セール	SALE	pad=1 outline=none
+T2504.BIN/002	30,174,74,22	black	もみあげ	Sideburns	to=28,176,70,16 size=12 pad=1 outline=none
+T2504.BIN/002	78,190,44,30	black	５００えん	500 yen	to=74,198,48,14 size=11 pad=1 outline=none
+T2504.BIN/003	196,40,52,24	black	どう？	Well?	pad=2 outline=none
+T2504.BIN/004	86,20,136,30	black	べいびぃー。	Baby~	pad=2 outline=none
+T2505.BIN/000	none
+T2505.BIN/001	none
+T2505.BIN/002	none
+T2506.BIN/000	none
+T2506.BIN/001	none
+T2506.BIN/002	none
+T2506.BIN/003	none
+T2508.BIN/000	none
+T2508.BIN/001	none
+T2508.BIN/002	none
+T2509.BIN/000	44,42,58,142	black	さんかい{n}おもちゃうりばで{n}ございまーす	Third{n}floor,{n}toy{n}section!	to=38,46,68,128 pad=2 outline=none
+T2509.BIN/000	266,18,40,78	black	ちがう{n}ちがう	Nope,{n}nope!	to=252,30,68,50 font=hand pad=2 outline=none
+T2509.BIN/001	44,44,56,112	black	にかい{n}かぐうりばで{n}ございまーす	Second{n}floor,{n}furniture!	to=36,46,72,110 pad=2 outline=none
+T2509.BIN/001	266,18,40,78	black	ちがう{n}ちがう	Nope,{n}nope!	to=252,30,68,50 font=hand pad=2 outline=none
+T2509.BIN/002	44,44,56,148	black	いっかい{n}かりあげブルマで{n}ございまーす	First{n}floor,{n}buzz-cut{n}bloomers!	to=36,46,72,140 pad=2 outline=none
+T2509.BIN/003	none
+T2511.BIN/000	16,18,140,54	black	おみあげ{n}かってきたわ	I got you{n}a present.	pad=2 outline=none
+T2511.BIN/001	190,32,74,26	black	これ？	This?	pad=2 outline=none
+T2511.BIN/001	74,66,50,24	black	そう。	Yep.	pad=2 outline=none
+T2511.BIN/002	26,70,64,72	black	ど	How	to=2,85,98,46 pad=2 outline=none
+T2511.BIN/002	222,70,76,70	black	う？	do I{n}look?	to=218,75,100,62 pad=2 outline=none
+T2511.BIN/003	32,42,124,28	black	イケてるわ	Looking good!	to=20,36,200,38 pad=2 outline=none
+T2511.BIN/004	none
+T2514.BIN/000	148,22,134,82	black	もみあげと{n}いれば、{n}かってきたよ	I bought{n}sideburns{n}and dentures!	to=146,18,170,92 pad=2 outline=none
+T2514.BIN/001	58,30,30,24	black	おっ	Ooh	pad=2 outline=none
+T2514.BIN/001	136,30,40,24	black	おっ	Ooh	pad=2 outline=none
+T2514.BIN/001	214,30,40,24	black	おっ	Ooh	pad=2 outline=none
+T2514.BIN/002	98,28,124,30	black	いぇーい！	Yeah!	pad=2 outline=none
+T2517.BIN/000	none
+T2517.BIN/001	40,84,74,20	black	がったい	Combine!	pad=2 outline=none
+T2517.BIN/002	none

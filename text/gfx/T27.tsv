@@ -1,8 +1,8 @@
-T2701.BIN/000	18,20,92,52	black	ヨーイ	Ready...	pad=4
-T2701.BIN/001	18,30,120,95	black	どん！	Go!	pad=4
+T2701.BIN/000	18,20,92,52	black	ヨーイ	Ready...	pad=4 size=24
+T2701.BIN/001	18,30,120,95	black	どん！	Go!	pad=4 size=80
 T2701.BIN/002	none
-T2701.BIN/003	155,15,105,40	black	パーン	Bang!	pad=4
-T2701.BIN/003	165,155,90,60	black	つぶれてる	Squashed	pad=4 to=150,190,120,30
+T2701.BIN/003	155,15,105,40	black	パーン	Bang!	pad=4 size=36
+T2701.BIN/003	165,155,90,60	black	つぶれてる	Squashed	pad=4 size=24 to=150,190,120,30
 T2701.BIN/004	40,18,240,40	black	そんなのアリかよー	That's ANT-fair!	
 T2702.BIN/000	42,98,75,30	black	ヨーイ	Ready...	
 T2702.BIN/001	25,102,72,32	black	ドン！	Go!	
@@ -19,52 +19,52 @@ T2704.BIN/001	none
 T2704.BIN/002	none
 T2704.BIN/003	none
 T2704.BIN/004	none
-T2705.BIN/000	180,25,100,50	white	うぃしょ〜	Hnnngh~	
-T2705.BIN/001	50,35,100,55	white	うおー	Raaah!	
+T2705.BIN/000	180,25,100,50	white	うぃしょ〜	Hnnngh~	size=22
+T2705.BIN/001	50,35,100,55	white	うおー	Raaah!	size=28
 T2705.BIN/002	40,30,65,72	white	ぜいぜい{n}ぜいぜい{n}はぁ	Huff{n}puff{n}pant	
-T2705.BIN/003	35,15,265,80	white	ぐわーっ！	HRRRGH!	pad=4
+T2705.BIN/003	35,15,265,80	white	ぐわーっ！	HRRRGH!	pad=4 size=58
 T2705.BIN/004	none
 T2706.BIN/000	none
 T2706.BIN/001	none
 T2706.BIN/002	none
 T2706.BIN/003	none
-T2707.BIN/000	165,30,50,118	black	なんびょうで{n}のめるかしら	How{n}many{n}seconds{n}to{n}drink{n}it?	
-T2707.BIN/001	143,55,34,128	white	ひゃくリットル	100{n}liters	pad=5 to=120,5,110,40
-T2707.BIN/002	150,25,60,105	black	のめるわけ{n}ないじゃん	No{n}way{n}I{n}can{n}drink{n}that!	
+T2707.BIN/000	165,30,50,118	black	なんびょうで{n}のめるかしら	How{n}many{n}seconds{n}to drink{n}it all?	size=12 to=160,28,58,120
+T2707.BIN/001	143,55,34,128	white	ひゃくリットル	100{n}liters	pad=10 size=24 to=120,5,110,40
+T2707.BIN/002	150,25,60,105	black	のめるわけ{n}ないじゃん	No way{n}I can{n}drink{n}that!	size=14 to=150,28,60,100
 T2707.BIN/003	none
 T2708.BIN/000	85,25,145,30	black	キミがえらんだ	You picked...	
 T2708.BIN/001	25,22,130,30	black	100リットル	100 liters	
 T2708.BIN/002	148,25,145,30	black	ハードルですが	of hurdles, but...	
-T2708.BIN/003	90,22,150,26	black	このきょうぎは	this event is	
-T2708.BIN/003	58,48,80,28	black	たいへん	very	to=40,48,90,28 align=r
-T2708.BIN/003	138,48,62,28	red	キケン	DANGEROUS	to=133,48,110,28
-T2708.BIN/003	198,48,64,28	black	なので	so	to=246,48,50,28 align=l
+T2708.BIN/003	90,22,150,26	black	このきょうぎは	this event is	size=18
+T2708.BIN/003	58,48,80,28	black	たいへん	very	size=18 to=40,48,90,28 align=r
+T2708.BIN/003	138,48,62,28	red	キケン	DANGEROUS	size=18 to=133,48,110,28
+T2708.BIN/003	198,48,64,28	black	なので	so	size=18 to=246,48,50,28 align=l
 T2708.BIN/004	28,22,262,30	black	おみせすることができません	we can't show it to you.	
 T2709.BIN/000	28,25,130,46	black	1リットルは{n}こんなかんじ	1 liter{n}looks like this	
 T2709.BIN/001	162,132,130,45	black	100リットルは{n}これが100こ	100 liters is{n}100 of these	
 T2709.BIN/002	25,25,130,46	black	つまり{n}こんなかんじ	So it's{n}like this	
 T2709.BIN/002	65,170,100,40	black	100リットル{n}プール	100-liter{n}pool	
-T2709.BIN/003	170,75,115,48	black	ね。{n}およげないよ	See?{n}Can't swim in it	
-T2709.BIN/004	180,28,120,60	blue	およげるよっ！	We CAN{n}swim!	
+T2709.BIN/003	170,75,115,48	black	ね。{n}およげないよ	See?{n}Can't swim in it	size=14
+T2709.BIN/004	180,28,120,60	blue	およげるよっ！	We CAN{n}swim!	size=30
 T2712.BIN/000	none
 T2712.BIN/001	none
 T2712.BIN/002	none
 T2712.BIN/003	none
 T2712.BIN/004	none
-T2715.BIN/000	30,40,55,32	yellow	初級	Beginner	
-T2715.BIN/000	110,52,60,18	yellow	こきゅう	-	
-T2715.BIN/000	218,52,62,18	yellow	ほうほう	-	
-T2715.BIN/000	30,72,260,70	pink	エラ呼吸の方法	How to Breathe{n}with Gills	
-T2715.BIN/000	92,145,135,42	white	いますぐキミも{n}サカナになれる	You too can become{n}a fish, right now!	
-T2715.BIN/001	15,15,125,45	white	1.りょうてを{n}みみにあて	1. Put both hands{n}over your ears	
-T2715.BIN/001	15,62,135,30	white	2.めをみひらく	2. Open your eyes{n}wide	
-T2715.BIN/001	18,165,125,55	red	ちゅうい{n}くちはかならず{n}とじてください	WARNING{n}Always keep your{n}mouth shut	
-T2715.BIN/002	15,92,115,45	white	3.くちから{n}いきをすう	3. Breathe in{n}through your mouth	
-T2715.BIN/002	18,165,125,55	red	ちゅうい{n}ゴミなどを{n}すわないように	WARNING{n}Don't breathe in{n}any trash	
-T2715.BIN/003	15,15,180,65	white	4.はなから{n}いきをはきながら{n}てをひらく	4. Breathe out through{n}your nose and{n}open your hands	
-T2715.BIN/003	18,178,150,40	red	ちゅうい{n}きづかれないように	WARNING{n}Don't get caught	
-T2715.BIN/004	15,40,55,25	white	すって	In	
-T2715.BIN/004	160,40,45,25	white	はく	Out	
+T2715.BIN/000	30,40,55,32	yellow	初級	Beginner	size=16 to=20,38,95,30
+T2715.BIN/000	110,54,62,15	yellow	こきゅう	-	outline=none pad=1
+T2715.BIN/000	218,54,64,15	yellow	ほうほう	-	outline=none pad=1
+T2715.BIN/000	30,81,262,52	pink	エラ呼吸の方法	How to Breathe{n}with Gills	pad=2 tol=110 size=28 to=32,80,258,54
+T2715.BIN/000	92,145,135,42	white	いますぐキミも{n}サカナになれる	You too can become{n}a fish, right now!	size=16 to=40,145,240,42
+T2715.BIN/001	15,15,125,45	white	1.りょうてを{n}みみにあて	1. Put both hands{n}over your ears	pad=5 size=16 to=15,15,200,45 align=l
+T2715.BIN/001	15,62,135,30	white	2.めをみひらく	2. Open your eyes wide	pad=5 size=16 to=15,62,220,30 align=l
+T2715.BIN/001	18,165,125,55	red	ちゅうい{n}くちはかならず{n}とじてください	WARNING{n}Always keep your{n}mouth shut	pad=4
+T2715.BIN/002	15,92,115,45	white	3.くちから{n}いきをすう	3. Breathe in{n}through your mouth	pad=5 size=16 to=15,90,190,48 align=l
+T2715.BIN/002	18,165,125,55	red	ちゅうい{n}ゴミなどを{n}すわないように	WARNING{n}Don't breathe in{n}any trash	pad=4
+T2715.BIN/003	15,15,173,62	white	4.はなから{n}いきをはきながら{n}てをひらく	4. Breathe out through{n}your nose and{n}open your hands	pad=2 size=17
+T2715.BIN/003	18,178,150,40	red	ちゅうい{n}きづかれないように	WARNING{n}Don't get caught	pad=4
+T2715.BIN/004	15,42,48,20	white	すって	In	size=20
+T2715.BIN/004	160,42,38,20	white	はく	Out	size=20
 T2715.BIN/004	55,185,210,30	white	くりかえしながらあるく	Repeat while walking	
 T2717.BIN/000	110,22,95,55	white	1リットル{n}ハードルって{n}なんだろう？	What is{n}the 1-liter{n}hurdles?	
 T2717.BIN/001	100,48,115,30	white	なんだろう？	What is it?	
@@ -74,77 +74,78 @@ T2717.BIN/004	30,30,255,48	white	なんだろう？	What is it?
 T2718.BIN/000	98,28,120,35	black	ぼくらはヤンキー{n}すいえいせんしゅ	We're the punk{n}swim team	
 T2718.BIN/001	none
 T2718.BIN/002	170,32,125,50	white	1リットル{n}すいえい？	1-liter{n}swimming?	
-T2718.BIN/003	102,35,55,30	white	ん〜	Hmm~	
+T2718.BIN/003	102,35,55,30	white	ん〜	Hmm~	size=18
 T2718.BIN/004	102,35,115,22	black	およげないよな。	Can't swim in that.	
 T2718.BIN/004	50,55,30,25	black	だ	Yup	
 T2718.BIN/004	240,55,30,25	black	な。	Nope	
-T2719.BIN/000	30,25,165,35	black	1万メートル？	10,000 meters?	pad=4
-T2719.BIN/000	118,65,150,35	black	10kmか。	So, 10 km.	pad=4
+T2719.BIN/000	30,25,165,35	black	1万メートル？	10,000 meters?	pad=4 size=20
+T2719.BIN/000	118,65,150,35	black	10kmか。	So, 10 km.	pad=4 size=22
 T2719.BIN/000	222,138,22,50	orange	ヨーイ	Ready	pad=5 to=200,190,100,24
-T2719.BIN/001	40,15,85,30	black	さいたま	Saitama	
-T2719.BIN/001	200,15,85,30	black	いばらき	Ibaraki	
-T2719.BIN/001	15,100,92,30	black	やまなし	Yamanashi	
-T2719.BIN/001	110,90,85,35	black	とうきょう	Tokyo	
-T2719.BIN/001	230,135,45,30	black	ちば	Chiba	
-T2719.BIN/001	35,160,95,35	black	かながわ	Kanagawa	
-T2719.BIN/002	85,35,190,55	black	ってことは・・・	Which means...	pad=4
+T2719.BIN/001	40,15,85,30	black	さいたま	Saitama	size=17
+T2719.BIN/001	200,15,82,30	black	いばらき	Ibaraki	outline=none pad=2 size=17
+T2719.BIN/001	15,100,92,30	black	やまなし	Yamanashi	size=14
+T2719.BIN/001	110,90,85,35	black	とうきょう	Tokyo	size=19
+T2719.BIN/001	225,128,55,35	black	ちば	Chiba	size=17
+T2719.BIN/001	35,160,95,35	black	かながわ	Kanagawa	size=17
+T2719.BIN/002	85,35,190,55	black	ってことは・・・	Which means...	pad=4 size=24
 T2719.BIN/002	170,95,20,60	orange	ドン	Go!	pad=5 to=100,100,60,24
-T2719.BIN/003	40,45,105,55	black	これ{n}ぐらい。	About{n}this far.	pad=4
+T2719.BIN/003	40,45,105,55	black	これ{n}ぐらい。	About{n}this far.	pad=4 size=17
 T2719.BIN/003	178,55,72,20	white	かめあり	-	
-T2719.BIN/003	180,75,70,32	white	亀有	Kameari	
+T2719.BIN/003	180,55,68,52	white	亀有	Kameari	pad=4 size=18 shadow
 T2719.BIN/003	108,140,95,20	white	あきはばら	-	
-T2719.BIN/003	105,158,100,38	white	秋葉原	Akihabara	
-T2719.BIN/004	82,40,100,25	black	いいや。	Nah, forget it.	pad=4
+T2719.BIN/003	103,140,108,58	white	秋葉原	Akihabara	pad=5 size=20 shadow
+T2719.BIN/004	82,40,100,25	black	いいや。	Nah, forget it.	pad=4 size=14
 T2720.BIN/000	22,20,150,40	pink	1まんメートルって{n}なんリットル？	How many liters{n}is 10,000 meters?	
 T2720.BIN/001	150,20,140,45	black	それはたんい{n}がちがうよ	Those are{n}different units	
-T2720.BIN/002	25,30,150,35	pink	たんいってなに？	What's a unit?	
-T2720.BIN/003	190,25,110,35	black	これだよ。	These!	
-T2720.BIN/003	25,160,55,15	blue	たんいち	-	
-T2720.BIN/003	88,160,45,15	black	たんに	-	
-T2720.BIN/003	135,160,55,15	blue	たんさん	-	
-T2720.BIN/003	30,175,50,25	blue	単一	D cell	
-T2720.BIN/003	85,175,50,25	yellow	単二	C cell	
-T2720.BIN/003	138,175,50,25	blue	単三	AA cell	
-T2720.BIN/004	20,20,165,28	pink	なんかちがくない？	Isn't that{n}kinda different?	
-T2720.BIN/004	125,48,100,20	black	いいのいいの	Close enough!	
-T2721.BIN/000	25,25,160,40	white	むこうはあのしま{n}やく1まんメートル！	That island over there:{n}about 10,000 meters!	
-T2721.BIN/001	50,55,215,30	white	いぬかきで、GO！	Doggy paddle, GO!	
-T2721.BIN/001	140,88,130,32	black	パシャパシャ・・・	Splash splash...	
-T2721.BIN/002	138,88,95,28	black	パシャパシャ	Splash splash	
-T2721.BIN/003	145,95,95,30	black	パシャパシャ	Splash splash	
-T2721.BIN/004	178,180,65,32	white	ぷか〜	Float~	
+T2720.BIN/002	25,30,150,35	pink	たんいってなに？	What's a unit?	size=20
+T2720.BIN/003	190,25,110,35	black	これだよ。	These!	size=20
+T2720.BIN/003	25,158,55,16	blue	たんいち	-	pad=4
+T2720.BIN/003	85,158,50,16	black	たんに	-	pad=4
+T2720.BIN/003	135,161,58,13	blue	たんさん	-	outline=none pad=2
+T2720.BIN/003	28,173,52,27	blue	単一	Size D	pad=4 size=13 to=20,175,62,24
+T2720.BIN/003	85,173,52,27	black	単二	Size C	pad=4 size=13 to=82,175,58,24
+T2720.BIN/003	136,173,52,27	blue	単三	Size AA	outline=none pad=3 size=13 to=138,175,62,24
+T2720.BIN/004	20,20,165,28	pink	なんかちがくない？	Isn't that kinda{n}different?	size=15 to=15,10,170,38 align=l
+T2720.BIN/004	125,48,100,20	black	いいのいいの	Close enough!	size=17
+T2721.BIN/000	25,25,160,40	white	むこうはあのしま{n}やく1まんメートル！	That island over there:{n}about 10,000 meters!	pad=5 size=16 to=20,22,210,46 align=l
+T2721.BIN/001	50,55,215,30	white	いぬかきで、GO！	Doggy paddle, GO!	pad=5 size=20
+T2721.BIN/001	140,88,130,32	black	パシャパシャ・・・	Splash splash...	size=14
+T2721.BIN/002	138,88,95,28	black	パシャパシャ	Splash splash	size=14
+T2721.BIN/003	145,95,95,30	black	パシャパシャ	Splash splash	size=14
+T2721.BIN/004	178,180,65,32	white	ぷか〜	Float~	size=20
 T2723.BIN/000	65,25,200,50	black	1まんキロ{n}ってなんミリだ？	How many millimeters{n}in 10,000 km?	
-T2723.BIN/001	225,60,70,25	black	ミリだよ	millimeters	to=195,60,105,25
+T2723.BIN/001	225,60,70,25	black	ミリだよ	millimeters	size=18 to=195,60,105,25
 T2723.BIN/002	140,18,30,16	black	ゼロ	-	
-T2723.BIN/002	110,34,150,52	black	いま0のかず{n}かぞえたでしょ！	You just counted{n}the zeros, huh!	
-T2723.BIN/002	222,130,55,28	black	でしょ	Admit it!	
+T2723.BIN/002	110,34,150,52	black	いま0のかず{n}かぞえたでしょ！	You just counted{n}the zeros, huh!	size=18
+T2723.BIN/002	222,130,55,28	black	でしょ	Admit it!	size=12
 T2723.BIN/003	38,40,100,45	black	やーねぇ、{n}ヒトって。	Ugh,{n}humans.	
-T2723.BIN/003	210,155,30,25	black	ね。	Right?	
-T2724.BIN/000	70,45,125,90	white	1まんキロ{n}={n}?メートル	10,000 km{n}={n}? meters	
-T2724.BIN/001	22,25,270,80	white	キロは×1000だから{n}10000キロ=10000000か。{n}いちじゅうひゃくせんまん・・・・	Kilo is ×1000, so{n}10000 km = 10000000.{n}Ones, tens, hundreds...	
-T2724.BIN/001	38,165,75,30	purple	んーと	Umm...	
+T2723.BIN/003	210,155,30,25	black	ね。	Yup.	size=13 to=203,150,45,28
+T2724.BIN/000	70,45,125,90	white	1まんキロ{n}={n}?メートル	10,000 km{n}={n}? meters	align=c
+T2724.BIN/001	22,25,270,80	white	キロは×1000だから{n}10000キロ=10000000か。{n}いちじゅうひゃくせんまん・・・・	Kilo is ×1000, so{n}10000 km = 10000000.{n}Ones, tens, hundreds...	size=22
+T2724.BIN/001	38,165,75,30	purple	んーと	Umm...	size=22
 T2724.BIN/002	30,30,230,85	white	ハイ！{n}1せんまんメートル{n}です！	Got it!{n}10 million{n}meters!	
 T2724.BIN/003	58,40,135,40	yellow	へぇ〜	Ohhh~	
-T2726.BIN/000	55,40,150,100	white	1まんリットル{n}={n}?	10,000 liters{n}={n}?	
-T2726.BIN/000	255,25,45,95	black	もんだい	Quiz!	
-T2726.BIN/001	25,72,40,25	black	ザワ	Buzz	
-T2726.BIN/001	95,77,40,25	black	ザワ	Buzz	
-T2726.BIN/001	183,72,40,25	black	ザワ	Buzz	
-T2726.BIN/001	245,74,40,25	black	ザワ	Buzz	
+T2726.BIN/000	55,40,150,100	white	1まんリットル{n}={n}?	10,000 liters{n}={n}?	align=c size=22
+T2726.BIN/000	264,32,30,84	black	もんだい	Quiz!	outline=none pad=1 size=14 to=255,50,46,40
+T2726.BIN/001	25,70,40,20	black	ザワ	Buzz	size=17
+T2726.BIN/001	95,75,40,20	black	ザワ	Buzz	size=17
+T2726.BIN/001	183,70,40,20	black	ザワ	Buzz	size=17
+T2726.BIN/001	245,72,40,20	black	ザワ	Buzz	size=17
 T2726.BIN/002	60,25,195,30	black	1まんリットルは...	10,000 liters is...	
 T2726.BIN/003	68,28,165,50	black	なんミリメートル{n}でしょう？	how many{n}millimeters?	
-T2726.BIN/004	55,40,150,100	white	1まんリットル{n}={n}?ミリメートル	10,000 liters{n}={n}? millimeters	
+T2726.BIN/004	55,40,150,100	white	1まんリットル{n}={n}?ミリメートル	10,000 liters{n}={n}? millimeters	align=c size=22
 T2725.BIN/000	90,35,140,45	black	1まんリットル{n}はやのみ	10,000-liter{n}Speed Drinking	
 T2725.BIN/001	none
 T2725.BIN/002	none
 T2725.BIN/003	none
 T2725.BIN/004	170,32,125,30	black	のめるかな？	Can I drink it?	
-T2727.BIN/000	62,75,195,22	F0C090	よいこのたいいく	Gym Class for Good Kids	
-T2727.BIN/000	65,100,190,50	F0C090	すいえい	SWIMMING	
-T2727.BIN/001	28,35,145,35	F0C090	ゆびかき	Finger Paddle	
-T2727.BIN/001	172,170,120,25	F0C090	ゆびだけでおよぐ	Swim with just{n}your fingers	to=150,165,165,35
-T2727.BIN/002	15,178,210,40	F0C090	くのじおよぎ	V-Shape Stroke	
-T2727.BIN/003	18,20,265,40	F0C090	スクリューおよぎ	Screw Stroke	
-T2727.BIN/003	35,78,120,22	F0C090	プロペラのように	Like a propeller	
-T2727.BIN/004	15,18,170,35	F0C090	はしりおよぎ	Running Stroke	
-T2727.BIN/004	35,135,135,35	F0C090	まるで{n}はしるようにすすむ	Move forward{n}as if running	
+T2727.BIN/000	62,75,195,22	F0C090	よいこのたいいく	Gym Class for Good Kids	pad=5 size=16
+T2727.BIN/000	65,100,190,50	F0C090	すいえい	SWIMMING	pad=5 size=36
+T2727.BIN/001	28,35,145,35	F0C090	ゆびかき	Finger Paddle	pad=5 size=28 to=20,30,175,42 align=l
+T2727.BIN/001	172,170,120,25	F0C090	ゆびだけでおよぐ	Swim with just{n}your fingers	pad=5 size=20 to=150,165,165,35
+T2727.BIN/002	15,178,210,40	F0C090	くのじおよぎ	V-Shape Stroke	pad=5 size=28
+T2727.BIN/003	18,20,265,40	F0C090	スクリューおよぎ	Screw Stroke	pad=7
+T2727.BIN/003	35,78,120,22	F0C090	プロペラのように	Like a propeller	pad=5
+T2727.BIN/004	15,18,170,35	F0C090	はしりおよぎ	Running Stroke	pad=5 size=24 to=15,15,200,40 align=l
+T2727.BIN/004	35,135,135,35	F0C090	まるで{n}はしるようにすすむ	Move forward{n}as if running	pad=5
+T2724.BIN/003	60,45,140,65	38B8E0	1まんキロ{n}=	-	tol=25

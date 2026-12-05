@@ -1,0 +1,41 @@
+T4003.BIN/000	98,52,160,46	black	しあいまえの{n}トレーニング。	Pre-match{n}training.	font=hand
+T4003.BIN/000	62,98,36,18	black	わっせ	Hup	font=hand
+T4003.BIN/000	232,112,36,22	black	わっせ	Hup	font=hand
+T4003.BIN/001	54,48,52,20	black	いっぽん	-	
+T4003.BIN/001	54,62,96,30	black	一本しょうぶ！	One-fall{n}match!	font=hand to=30,40,105,50 size=20
+T4003.BIN/001	150,50,36,24	black	ぶ！	-	
+T4003.BIN/002	172,54,134,34	black	はっけよーい！！	Ready... GO!!	size=21
+T4003.BIN/003	118,58,90,26	black	のこった！	Push, push!	size=17
+T4003.BIN/003	48,86,62,22	black	ブシュー	Psssh	font=hand size=20
+T4003.BIN/003	214,86,56,20	black	ブシュ	Pssh	font=hand size=18
+T4003.BIN/004	164,58,96,20	black	のかちー！	wins!	font=hand size=24
+T4003.BIN/004	52,116,26,56	black	プスン	Fzzt	to=20,90,70,24 font=hand size=20
+T4003.BIN/004	206,96,72,26	black	ブシュー	Psssh	font=hand
+T4005.BIN/000	22,26,132,50	black	ねぇ、{n}アレやろうか	Hey, wanna{n}do that thing?	
+T4005.BIN/000	186,26,104,62	black	え？{n}マジ？{n}いいよ。	Huh?{n}Really?{n}Sure.	
+T4005.BIN/001	22,38,52,24	red	ボン！	Poof!	
+T4005.BIN/001	134,74,70,18	black	あかおにー	Red Ogre!	size=15
+T4005.BIN/001	244,84,40,16	black	おぉ！	Ooh!	size=15
+T4005.BIN/002	176,38,108,26	black	みどりおにー	Green Ogre!	
+T4005.BIN/002	248,66,52,22	008880	ボンっ	Poof!	
+T4005.BIN/003	136,72,58,22	black	ふふふ	Heh heh	
+T4005.BIN/004	42,46,116,32	black	またやろうネ！	Let's do it{n}again!	size=15 to=36,42,130,38
+T4005.BIN/004	200,76,46,15	black	うん！	Yeah!	size=15
+T4006.BIN/000	72,46,56,42	black	はっけ	Ready...	font=hand to=20,30,120,30 size=24
+T4006.BIN/000	126,38,58,24	black	よーい	GO!	font=hand to=110,26,80,30 size=24
+T4006.BIN/001	170,56,90,38	black	のこった！	Push, push!	font=hand size=16
+T4006.BIN/002	none
+T4006.BIN/003	none
+T4006.BIN/004	116,128,98,26	black	ゴキらくだよ	It's a roach-camel.	font=hand to=90,128,150,22 size=14
+T4008.BIN/000	210,40,56,124	yellow	オレ、{n}おやゆび！	I'm the{n}thumb!	to=170,30,145,90 pad=5 size=22
+T4008.BIN/001	36,30,68,150	yellow	ボクは{n}ひとさしゆび	I'm the{n}pointer{n}finger	to=2,15,110,80 pad=5 size=22
+T4008.BIN/001	240,16,68,174	yellow	ボク、なかゆび！	I'm the{n}middle{n}finger!	to=222,10,96,80 pad=5 size=22
+T4008.BIN/002	26,30,48,144	yellow	オイラ{n}くすりゆび！	I'm the{n}ring{n}finger!	to=2,15,120,75 pad=5 size=22
+T4008.BIN/002	236,36,54,128	yellow	アタシが{n}こゆびー？	So I'm{n}the{n}pinky?	to=226,20,92,90 pad=5 size=22
+T4008.BIN/003	none
+T4008.BIN/004	none
+T4009.BIN/000	none
+T4009.BIN/001	none
+T4009.BIN/002	none
+T4009.BIN/003	none
+T4009.BIN/004	none

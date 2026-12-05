@@ -13,8 +13,8 @@ T3904.BIN/000	277,18,18,175	black	ろくせんごひゃくまんねんまえ	-	p
 T3904.BIN/000	30,25,48,72	black	ゴチン	BONK!	to=4,20,90,34 font=hand
 T3904.BIN/000	144,172,40,24	black	モー	Moo	to=146,172,40,22 size=13 font=hand
 T3904.BIN/001	14,16,58,202	black	そしたらどっちも{n}あたまがとれた！	And{n}then{n}both{n}their{n}heads{n}popped{n}off!	to=2,16,82,204 pad=6
-T3904.BIN/001	80,25,105,34	black	あらやだ	Oh my!	font=hand size=18
-T3904.BIN/001	152,34,124,38	black	モーやだ	Oh moo!	font=hand size=18 pad=2
+T3904.BIN/001	80,25,105,34	black	あらやだ	Oh my!	to=82,24,90,26 font=hand size=18
+T3904.BIN/001	152,34,124,38	black	モーやだ	Oh moo!	to=172,48,110,26 font=hand size=18 pad=2
 T3904.BIN/002	245,15,60,205	black	あわてて{n}つけたら{n}まちがった	They{n}rushed{n}to put{n}them{n}back{n}and{n}got it{n}wrong	to=234,14,84,208 pad=6
 T3904.BIN/002	12,12,166,60	red	あらまーあ	Oops-a-daisy!	pad=5
 T3904.BIN/002	78,72,102,22	black	ハジメマシテ	Nice to meet you	to=60,72,150,24 font=hand
@@ -22,6 +22,200 @@ T3904.BIN/003	140,16,68,174	purple	ビックリギョーテン！	What a{n}shock
 T3904.BIN/003	110,72,34,155	black	にげちゃった。	And{n}they{n}ran{n}off.	to=100,115,110,110 pad=6
 T3904.BIN/003	22,55,30,70	black	キャー	Eek!	to=8,60,70,40 font=hand
 T3904.BIN/003	258,55,38,62	black	モー	Moo!	to=245,60,72,40 font=hand
-T3904.BIN/004	28,70,40,48	black	くだん	Kudan	to=4,76,72,30 font=hand
-T3904.BIN/004	262,38,36,160	black	ウシあたまのヒト	Cow-{n}head{n}Man	to=258,40,60,110 font=hand
-T3904.BIN/004	153,74,20,90	black	それいらい。	Ever since,	to=100,8,130,30 font=hand pad=2
+T3904.BIN/004	26,44,36,76	black	くだん	Kudan	to=4,62,70,30 font=hand outline=none
+T3904.BIN/004	262,38,36,160	black	ウシあたまのヒト	Cow-{n}head{n}Man	to=258,40,60,110 font=hand outline=none
+T3904.BIN/004	154,76,20,88	black	それいらい。	Ever since,	to=100,8,130,30 font=hand pad=2 tol=70 outline=none
+T3906.BIN/003	20,108,76,34	000080	うんこだそう{n}ふんばろう	Let's poop!{n}Push!	font=hand pad=1
+T3906.BIN/003	218,122,74,20	000080	りょーかい	Roger!	font=hand pad=1
+T3906.BIN/004	122,62,46,16	A00090	キモチ	Feelings	size=11 tol=30 outline=none
+T3906.BIN/000	113,27,1,1	white	ぶぶん	-	to=78,12,44,18 outline=303030 pad=6
+T3906.BIN/000	103,27,1,1	white	ぶぶん	-	pad=6 outline=none
+T3906.BIN/000	91,27,1,1	white	ぶぶん	-	pad=6 outline=none
+T3906.BIN/000	160,43,1,1	white	ボデー部分には	In the body part...	to=14,28,156,32 outline=303030 pad=6
+T3906.BIN/000	115,43,1,1	white	ボデー部分には	-	pad=6 outline=none
+T3906.BIN/000	100,41,1,1	white	ボデー部分には	-	pad=6 outline=none
+T3906.BIN/000	36,40,1,1	white	ボデー部分には	-	pad=6 outline=none
+T3906.BIN/000	53,43,1,1	white	ボデー部分には	-	pad=6 outline=none
+T3906.BIN/000	85,38,1,1	white	ボデー部分には	-	pad=6 outline=none
+T3906.BIN/000	86,48,1,1	white	ボデー部分には	-	pad=6 outline=none
+T3906.BIN/000	71,42,1,1	white	ボデー部分には	-	pad=6 outline=none
+T3906.BIN/000	129,42,1,1	white	ボデー部分には	-	pad=6 outline=none
+T3906.BIN/000	147,41,1,1	white	ボデー部分には	-	pad=6 outline=none
+T3906.BIN/000	132,48,1,1	white	ボデー部分には	-	pad=6 outline=none
+T3906.BIN/000	119,38,1,1	white	ボデー部分には	-	pad=6 outline=none
+T3906.BIN/000	133,37,1,1	white	ボデー部分には	-	pad=6 outline=none
+T3906.BIN/000	49,36,1,1	white	ボデー部分には	-	pad=6 outline=none
+T3906.BIN/000	36,48,1,1	white	ボデー部分には	-	pad=6 outline=none
+T3906.BIN/000	21,48,1,1	white	ボデー部分には	-	pad=6 outline=none
+T3906.BIN/000	207,192,1,1	white	ウシがすんでいるのだ	...there lives a Cow!	to=36,174,214,34 outline=303030 pad=6
+T3906.BIN/000	196,193,1,1	white	ウシがすんでいるのだ	-	pad=6 outline=none
+T3906.BIN/000	119,192,1,1	white	ウシがすんでいるのだ	-	pad=6 outline=none
+T3906.BIN/000	48,190,1,1	white	ウシがすんでいるのだ	-	pad=6 outline=none
+T3906.BIN/000	142,195,1,1	white	ウシがすんでいるのだ	-	pad=6 outline=none
+T3906.BIN/000	99,192,1,1	white	ウシがすんでいるのだ	-	pad=6 outline=none
+T3906.BIN/000	153,190,1,1	white	ウシがすんでいるのだ	-	pad=6 outline=none
+T3906.BIN/000	168,194,1,1	white	ウシがすんでいるのだ	-	pad=6 outline=none
+T3906.BIN/000	230,189,1,1	white	ウシがすんでいるのだ	-	pad=6 outline=none
+T3906.BIN/000	74,198,1,1	white	ウシがすんでいるのだ	-	pad=6 outline=none
+T3906.BIN/000	180,191,1,1	white	ウシがすんでいるのだ	-	pad=6 outline=none
+T3906.BIN/000	241,199,1,1	white	ウシがすんでいるのだ	-	pad=6 outline=none
+T3906.BIN/000	68,191,1,1	white	ウシがすんでいるのだ	-	pad=6 outline=none
+T3906.BIN/000	101,188,1,1	white	ウシがすんでいるのだ	-	pad=6 outline=none
+T3906.BIN/000	74,186,1,1	white	ウシがすんでいるのだ	-	pad=6 outline=none
+T3906.BIN/000	238,193,1,1	white	ウシがすんでいるのだ	-	pad=6 outline=none
+T3906.BIN/001	149,32,1,1	white	あたまには{n}ヒトがすんでいる。	In the head{n}there lives a Human.	to=130,16,180,56 outline=303030 pad=6
+T3906.BIN/001	192,30,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	208,54,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	287,55,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	232,32,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	223,57,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	144,55,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	183,54,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	248,50,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	166,54,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	258,55,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	163,27,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	203,31,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	223,29,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	213,36,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	204,41,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	271,52,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	172,38,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	212,25,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	296,60,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	232,46,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	172,31,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/001	192,50,1,1	white	あたまには{n}ヒトがすんでいる。	-	pad=6 outline=none
+T3906.BIN/002	27,53,1,1	white	ヒトがセケンを{n}みはってるゾ！	The Human keeps{n}an eye on the world!	to=12,16,156,52 outline=303030 pad=6
+T3906.BIN/002	113,53,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	96,28,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	162,29,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	60,53,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	27,29,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	75,29,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	115,27,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	93,49,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	57,29,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	123,40,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	139,33,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	135,54,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	77,53,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	46,51,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	150,49,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	82,39,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	129,24,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	126,49,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	144,41,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	149,59,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	78,25,1,1	white	ヒトがセケンを{n}みはってるゾ！	-	pad=6 outline=none
+T3906.BIN/002	78,179,1,1	white	なにかおきたら・・・	When something happens...	to=14,162,170,26 outline=303030 pad=6
+T3906.BIN/002	63,178,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/002	103,175,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/002	29,181,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/002	136,179,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/002	25,174,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/002	118,174,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/002	43,177,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/002	50,182,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/002	126,183,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/002	100,184,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/002	123,178,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/002	138,171,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/002	48,173,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/002	71,173,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/002	36,172,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/002	172,177,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/002	161,177,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/002	150,177,1,1	white	なにかおきたら・・・	-	pad=6 outline=none
+T3906.BIN/003	191,30,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	With the latest gadget,{n}the "Tin-Can Phone,"	to=96,20,202,42 outline=303030 pad=6
+T3906.BIN/003	200,47,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	197,40,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	254,34,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	164,34,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	243,48,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	281,28,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	208,29,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	238,34,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	148,34,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	164,52,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	151,51,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	131,49,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	121,28,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	140,39,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	127,33,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	227,31,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	191,54,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	217,56,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	154,44,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	137,30,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	119,46,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	276,37,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	164,46,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	221,25,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	185,46,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	117,37,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	289,37,1,1	white	さいしんのつうしんき、{n}「イトデンワ」で	-	pad=6 outline=none
+T3906.BIN/003	161,174,1,1	white	ボデーに{n}つたえるんだ	he tells{n}the body	to=76,141,128,46 outline=303030 pad=6
+T3906.BIN/003	179,176,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	94,152,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	138,177,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	108,172,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	101,155,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	115,162,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	188,171,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	118,171,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	117,154,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	148,158,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	137,153,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	144,149,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	125,180,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	196,180,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	101,149,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	143,167,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	93,159,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	81,159,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	193,175,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/003	124,175,1,1	white	ボデーに{n}つたえるんだ	-	pad=6 outline=none
+T3906.BIN/004	51,51,1,1	white	そして{n}オマケ	And a{n}bonus:	to=12,16,90,48 outline=303030 pad=6
+T3906.BIN/004	34,28,1,1	white	そして{n}オマケ	-	pad=6 outline=none
+T3906.BIN/004	74,49,1,1	white	そして{n}オマケ	-	pad=6 outline=none
+T3906.BIN/004	88,50,1,1	white	そして{n}オマケ	-	pad=6 outline=none
+T3906.BIN/004	70,26,1,1	white	そして{n}オマケ	-	pad=6 outline=none
+T3906.BIN/004	47,32,1,1	white	そして{n}オマケ	-	pad=6 outline=none
+T3906.BIN/004	235,45,1,1	white	しんぞう	Heart	to=182,32,92,30 outline=303030 pad=6
+T3906.BIN/004	213,48,1,1	white	しんぞう	-	pad=6 outline=none
+T3906.BIN/004	194,48,1,1	white	しんぞう	-	pad=6 outline=none
+T3906.BIN/004	254,45,1,1	white	しんぞう	-	pad=6 outline=none
+T3906.BIN/004	263,37,1,1	white	しんぞう	-	pad=6 outline=none
+T3906.BIN/004	249,135,1,1	white	うんこおきば	Poop storage	to=176,118,128,32 outline=303030 pad=6
+T3906.BIN/004	291,135,1,1	white	うんこおきば	-	pad=6 outline=none
+T3906.BIN/004	204,137,1,1	white	うんこおきば	-	pad=6 outline=none
+T3906.BIN/004	269,131,1,1	white	うんこおきば	-	pad=6 outline=none
+T3906.BIN/004	181,134,1,1	white	うんこおきば	-	pad=6 outline=none
+T3906.BIN/004	232,139,1,1	white	うんこおきば	-	pad=6 outline=none
+T3906.BIN/004	282,133,1,1	white	うんこおきば	-	pad=6 outline=none
+T3906.BIN/004	225,128,1,1	white	うんこおきば	-	pad=6 outline=none
+T3906.BIN/004	191,126,1,1	white	うんこおきば	-	pad=6 outline=none
+T3906.BIN/004	268,141,1,1	white	うんこおきば	-	pad=6 outline=none
+T3906.BIN/004	256,132,1,1	white	うんこおきば	-	pad=6 outline=none
+T3908.BIN/000	36,34,140,30	black	なにして？	What should{n}we play?	to=20,36,140,64 font=hand pad=2 outline=none
+T3908.BIN/000	78,66,62,46	black	あそ	-	pad=2 outline=none
+T3908.BIN/000	136,56,32,32	black	ぶ	-	pad=2 outline=none
+T3908.BIN/000	167,61,9,9	black	？	-	pad=2 outline=none
+T3908.BIN/001	22,32,116,56	black	かけっこ{n}しよう！	Let's{n}race!	font=hand pad=2 outline=none
+T3908.BIN/002	none
+T3908.BIN/003	78,36,148,166	black	あ	Oh!	size=80 pad=5 outline=none
+T3908.BIN/003	78,36,148,166	969696	あ	-	tol=90 pad=3 outline=none
+T3908.BIN/004	none
+T3909.BIN/000	28,106,264,30	white	うんこはみんなのいこいのば	The Poop: a place for all to relax	pad=4
+T3909.BIN/001	116,30,166,32	white	多目的ホール	Multipurpose Hall	pad=4
+T3909.BIN/001	124,16,76,13	white	たもくてき	-	pad=2
+T3909.BIN/001	24,193,172,24	white	床下収納もあるゾ！	Under-floor storage too!	to=18,186,250,32 pad=4
+T3909.BIN/001	16,181,104,12	white	ゆかしたしゅうのう	-	pad=2
+T3909.BIN/002	116,36,90,28	white	体育館	Gym	pad=3
+T3909.BIN/002	116,18,88,13	white	たいいくかん	-	pad=2
+T3909.BIN/002	16,190,196,30	red	さぁ、うんどうだ！	Time to work out!	pad=4
+T3909.BIN/003	184,32,120,52	white	屋根裏で{n}セケンの{n}みはりをする	The attic is for{n}keeping an eye{n}on the world	pad=4
+T3909.BIN/003	186,13,58,16	white	やねうら	-	pad=2
+T3909.BIN/003	84,176,162,30	white	ダンスホール	Dance Hall	pad=4
+T3909.BIN/004	126,44,148,26	white	キミもおいでよ	Come join us!	pad=4

@@ -1,0 +1,113 @@
+T3502.BIN/000	0,8,180,42	black	ピンポーン	Ding-dong!	font=hand size=34
+T3502.BIN/000	58,66,90,34	black	もうじゅう	wild beast	font=hand size=18
+T3502.BIN/000	199,92,18,52	black	ガルル・・・	Grrr...	to=200,40,110,45 font=hand pad=5 size=36
+T3502.BIN/001	24,36,90,20	black	こんち・・・	Hel-lo...	font=hand size=20
+T3502.BIN/001	168,32,84,26	black	なにやら	I sense	font=hand size=20
+T3502.BIN/001	197,58,118,46	black	もうじゅうの{n}けはい！	a wild{n}beast!	font=hand size=20
+T3502.BIN/002	38,44,92,24	black	いたな！	Gotcha!	font=hand size=25
+T3502.BIN/002	118,98,30,26	black	ガー	Rawr!	to=112,100,44,22 font=hand size=16
+T3502.BIN/002	134,122,14,28	black	ー	-	
+T3502.BIN/002	262,64,32,76	black	ガチャ	Click	to=250,30,65,30 font=hand
+T3502.BIN/003	35,16,163,30	black	おっ　おみやげだ	Ooh, a gift!	font=hand size=24
+T3502.BIN/003	32,159,42,22	black	どさ	Thud	font=hand size=22
+T3502.BIN/003	78,164,10,10	black	っ	-	
+T3502.BIN/004	40,36,48,26	black	ガー	Rawr	font=hand
+T3502.BIN/004	115,12,175,52	black	ど〜ん	BOOM!	
+T3502.BIN/004	165,70,95,42	black	モーレツ	Mega	font=hand size=24
+T3502.BIN/004	205,100,65,26	black	パンチ	Punch	font=hand size=24
+T3503.BIN/000	30,30,172,55	white	でたな！{n}もうじゅう！	There you are,{n}wild beast!	
+T3503.BIN/001	45,32,215,32	white	こっちからいくぞ！	Here I come!	
+T3503.BIN/002	204,60,80,28	white	がぁー	Rawr!	
+T3503.BIN/003	202,62,56,30	white	あー	Aah!	
+T3503.BIN/004	188,66,98,28	white	がるるる	Grrrr	
+T3505.BIN/000	14,16,152,58	red	ほら、{n}おみやげだよ	Here,{n}a gift for you!	
+T3505.BIN/000	162,80,122,32	black	ガルル・・・	Grrr...	font=hand
+T3505.BIN/001	74,8,80,50	black	ぬポ	Fwump!	font=hand size=26
+T3505.BIN/001	16,104,50,38	black	バリ	Rip	font=hand size=20
+T3505.BIN/001	36,152,50,40	black	バリ	Rip	font=hand size=20
+T3505.BIN/001	238,128,50,60	black	バリ	Rip	font=hand size=20
+T3505.BIN/003	142,120,48,52	black	ぱ	Pop!	font=hand size=24
+T3505.BIN/003	236,20,72,110	red	ガバッ	WHAM!	size=22
+T3505.BIN/004	76,44,140,28	black	まてやコラー	Hey, get{n}back here!	font=hand size=22
+T3507.BIN/000	none
+T3507.BIN/001	94,76,130,86	C8A030	モーレツに{n}くさいので{n}ありました	And it was{n}TERRIBLY{n}stinky.	
+T3507.BIN/002	62,36,156,88	pink	そして、{n}あまりのくささに{n}バターになって{n}しまいました。	And then, it{n}was so stinky{n}it melted{n}into butter.	
+T3508.BIN/000	28,68,270,92	black	ホントはあまりに{n}なので、{n}おみせできません・・・	It's honestly so{n} {n}I can't show you...	align=l size=24 shadow pad=5
+T3508.BIN/000	28,96,116,30	red	モーレツ	TERRIBLE,	align=l size=24 shadow
+T3508.BIN/001	none
+T3508.BIN/002	15,16,296,84	black	ちょっとだけ。さて、{n}モーレツに＊＊＊なパンツ{n}＊＊＊はなんでしょう	Just a peek. Now,{n}TERRIBLY *** pants.{n}What is ***?	align=l shadow pad=5
+T3508.BIN/002	136,46,78,26	purple	＊＊＊	-	pad=5
+T3508.BIN/002	62,72,78,26	purple	＊＊＊	-	pad=5
+T3508.BIN/002	96,98,130,112	purple	1　くさい{n}2　でかい{n}3　まずい{n}4　はやい	1  Stinky{n}2  Huge{n}3  Yucky{n}4  Fast	align=l shadow pad=5
+T3508.BIN/003	15,18,300,58	black	そのとおり！{n}モーレツにでかいのよ	That's right!{n}They're TERRIBLY huge!	align=l shadow pad=5
+T3508.BIN/004	none
+T3510.BIN/000	136,132,146,58	blue	でたな！{n}もうじゅう	There you are,{n}wild beast!	
+T3510.BIN/001	32,98,128,62	blue	これでも{n}くらえ！	Take{n}this!	
+T3510.BIN/002	none
+T3510.BIN/003	124,42,134,28	blue	もんくあんのか？	Got a problem?	
+T3510.BIN/003	212,114,66,22	blue	ガル・・・	Grr...	
+T3510.BIN/004	136,42,130,28	blue	みてんじゃねー。	Quit staring!	
+T3510.BIN/004	252,106,42,26	blue	ガー	Rawr!	
+T3511.BIN/000	22,58,146,60	yellow	かあさん、{n}おみやげだよ	Mom, I got{n}you a gift!	
+T3511.BIN/001	26,36,80,58	yellow	パンチ{n}パーマ	Punch{n}perm	font=hand size=20
+T3511.BIN/001	26,158,80,30	yellow	オムレツ	Omelet	font=hand size=18
+T3511.BIN/002	none
+T3511.BIN/003	26,84,150,26	pink	すててらっしゃい	Go throw it out!	
+T3514.BIN/000	91,58,24,20	black	あ	Oh!	font=hand size=16
+T3514.BIN/001	36,20,80,34	black	プッ！	Pfft!	font=hand size=24
+T3514.BIN/001	206,30,64,24	black	ガー	Rawr	font=hand
+T3514.BIN/001	232,186,54,22	black	ズズ	Scrape	font=hand size=18
+T3514.BIN/002	78,30,152,48	black	はやくしないと{n}さめちゃうわ	Hurry, or it'll{n}get cold!	font=hand
+T3514.BIN/002	172,112,82,26	black	ズズズ・・・	Scrape...	font=hand
+T3514.BIN/003	28,36,166,48	black	かあさん{n}よろこぶかな・・・	Will Mom{n}like it...?	font=hand size=20
+T3514.BIN/004	none
+T3516.BIN/000	32,30,262,30	white	オムレツなパンツだっ！	It's omelet pants!	
+T3516.BIN/001	200,66,108,30	white	ガブリ。	Chomp.	
+T3516.BIN/002	56,60,106,28	white	いやーん	Eeeek!	
+T3520.BIN/000	143,28,80,24	black	これは	This is a	font=hand shadow pad=5 size=22
+T3520.BIN/000	160,52,135,50	black	フツウの{n}パンチパーマ	normal{n}punch perm	font=hand shadow pad=5 size=22 to=160,54,140,48
+T3520.BIN/001	120,22,100,24	black	これだと	This one's	font=hand shadow pad=5
+T3520.BIN/001	140,48,160,30	black	ちょっとキテレツ	a little wacky	font=hand shadow pad=5
+T3520.BIN/001	145,100,160,86	black	ていうより{n}「あら、いささか{n}センセイ！」{n}てかんじ？	Or more like{n}"Oh my, it's{n}Mr. Isasaka!"{n}kind of?	font=hand shadow pad=5
+T3520.BIN/002	136,20,72,26	black	けっこう	A pretty	font=hand shadow pad=5 size=22
+T3520.BIN/002	150,46,155,58	black	キテレツな{n}パンチパーマ	wacky{n}punch perm	font=hand shadow pad=5 size=22
+T3520.BIN/003	46,60,228,80	black	でも、これには{n}かなわないヨ	But none of them{n}can beat THIS!	font=hand shadow pad=5 size=27
+T3520.BIN/004	158,16,146,140	red	なにしろ{n}でかい！{n}&{n}ふるい！	It's{n}HUGE!{n}&{n}OLD!	font=hand pad=5
+T3522.BIN/000	22,26,122,28	black	だいじょぶ？	You okay?	font=hand size=26
+T3522.BIN/000	176,66,94,26	black	ゴホゴホ	Cough cough	font=hand size=16
+T3522.BIN/001	32,22,212,30	black	おはなもってきたヨ	I brought you flowers!	font=hand size=20
+T3522.BIN/002	46,18,58,30	black	ハイ	Here.	font=hand
+T3522.BIN/003	228,76,72,20	black	アリガト	Thanks	font=hand to=226,76,90,22 size=20
+T3523.BIN/000	16,14,248,56	purple	おみやげの{n}キテレツなパンダ	The Wacky{n}Gift Panda	pad=5
+T3523.BIN/001	16,14,248,56	purple	おみやげの{n}キテレツなパンダ	The Wacky{n}Gift Panda	pad=5
+T3523.BIN/002	16,14,248,56	purple	おみやげの{n}キテレツなパンダ	The Wacky{n}Gift Panda	pad=5
+T3523.BIN/003	16,14,248,56	purple	おみやげの{n}キテレツなパンダ	The Wacky{n}Gift Panda	pad=5
+T3523.BIN/004	16,14,248,56	purple	おみやげの{n}キテレツなパンダ	The Wacky{n}Gift Panda	pad=5
+T3523.BIN/000	38,96,54,72	black	だら〜	Flop~	font=hand size=21
+T3523.BIN/000	98,196,120,24	black	コレがふつう。	This one's normal.	font=hand to=80,194,170,26 size=18
+T3523.BIN/001	16,80,46,50	black	ムシャムシャ	Munch{n}munch	to=0,76,70,40 font=hand size=16
+T3523.BIN/001	18,128,18,24	black	シャ	-	
+T3523.BIN/001	146,130,158,58	black	ま、これくらいなら{n}どっかにいる。	Well, you can find{n}these anywhere.	font=hand size=20
+T3523.BIN/002	170,126,114,62	black	あ、コレは{n}パンだ。	Oh, this one's{n}a PAN-DOUGH.	font=hand to=168,122,150,62 size=20
+T3523.BIN/003	130,66,134,42	gray	ま、きらくに{n}いきましょ！	Well, let's{n}take it easy!	font=hand
+T3523.BIN/003	156,156,138,32	black	どくもってるね。	This one's poison.	font=hand size=16
+T3523.BIN/004	146,76,138,32	black	ササよこせよ	Gimme bamboo!	font=hand size=18
+T3524.BIN/000	22,50,122,38	black	ごしゅみは？	Any hobbies?	font=hand size=19
+T3524.BIN/000	176,26,118,52	black	しょうぎを{n}しょうしょう	Shogi,{n}so-so.	font=hand
+T3524.BIN/001	92,86,128,62	yellow	おもうぞんぶん{n}つっこんで{n}ちょーだい	Go ahead,{n}groan all{n}you want!	pad=5
+T3525.BIN/000	28,50,124,48	black	やるか！？	Wanna go!?	font=hand size=23
+T3525.BIN/000	206,72,92,32	black	ガルル・・・	Grrr...	font=hand
+T3525.BIN/001	38,32,262,46	black	へんしんだっ	Transform!	font=hand
+T3525.BIN/002	none
+T3525.BIN/003	24,50,140,30	black	ちょっとチクチク・・・	A little prickly...	font=hand to=14,46,200,30 size=22
+T3525.BIN/004	108,26,120,52	black	うりゃ！	Hyah!	font=hand
+T3526.BIN/000	36,36,92,36	black	うわぁ	Whoa	font=hand
+T3526.BIN/000	156,32,102,50	black	ガウー	Grrraw!	size=26
+T3526.BIN/001	32,26,32,46	black	ガ	Grrr	font=hand to=20,20,110,30 size=26
+T3526.BIN/001	66,20,52,22	black	ルル	-	tol=110
+T3526.BIN/001	152,22,76,66	black	お！？	Oh!?	font=hand size=37
+T3526.BIN/002	16,16,266,56	black	コレは{n}なかなかよさげな	These look like{n}pretty nice	font=hand size=24
+T3526.BIN/002	150,66,112,22	black	パンツ	pants!	font=hand size=24
+T3526.BIN/003	72,26,212,52	black	かーさん{n}よろこぶかな・・・	Will Mom{n}like it...?	font=hand size=20
+T3526.BIN/003	52,162,66,30	black	てくてく	Step step	font=hand size=15
+T3505.BIN/002	none
