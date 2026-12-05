@@ -1,9 +1,9 @@
 """Build the English Track 1: patch the EXE (ASCII text hook + strings) and the font texture, write the files
 back into a copy of the original raw track (same sectors, EDC/ECC redone).
 Usage: build.py [--marker] [OUT_BIN]   (default build/Segare Ijiri (English) (Track 1).bin)"""
-import os, shutil, struct, sys
+import glob, os, shutil, struct, sys
 sys.path.insert(0, os.path.dirname(__file__))
-import cdsector, lzw, pack, mips, asciifont
+import cdsector, lzw, pack, mips, asciifont, gfx
 from disc import Disc, RAW
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -404,24 +404,72 @@ def rebuild_pack(comp, orig_len):
     return bytes(out)
 
 
-def write_file(f, disc, name, data):
-    lba, size, dlba, doff = disc.files[name]
-    old_secs, new_secs = (size + 2047) // 2048, (len(data) + 2047) // 2048
-    assert new_secs <= old_secs, f'{name} grew past its sectors ({len(data)} > {old_secs * 2048})'
-    for i in range(new_secs):
-        f.seek((lba + i) * RAW)
-        s = bytearray(f.read(RAW))
-        chunk = data[i * 2048:(i + 1) * 2048]
+DATA_END = 280881      # first sector after the last data file; then the 150-sector postgap, then CD-DA
+TRACK1_END = 281031
+POSTGAP = 150
+
+
+class Writer:
+    """Writes files into a copy of track 1 in place; a file that outgrows its sectors moves to the end of the
+    data area (the game opens files by name, CdSearchFile), and the CD-DA file records follow the shift."""
+
+    def __init__(self, f, disc):
+        self.f, self.disc, self.free = f, disc, DATA_END
+
+    def _sector(self, lba, chunk, sub):
+        s = bytearray(RAW)
+        s[0:12] = b'\x00' + b'\xff' * 10 + b'\x00'
+        s[15] = 2
+        s[16:24] = sub
         s[24:24 + 2048] = chunk + bytes(2048 - len(chunk))
-        f.seek((lba + i) * RAW)
-        f.write(cdsector.finish(s, lba + i))
-    if len(data) != size:  # directory record: size both-endian at +10
-        f.seek(dlba * RAW)
-        s = bytearray(f.read(RAW))
-        o = 24 + doff + 10
-        s[o:o + 8] = struct.pack('<I', len(data)) + struct.pack('>I', len(data))
-        f.seek(dlba * RAW)
-        f.write(cdsector.finish(s, dlba))
+        self.f.seek(lba * RAW)
+        self.f.write(cdsector.finish(s, lba))
+
+    def write(self, name, data):
+        lba, size, dlba, doff = self.disc.files[name]
+        old_secs, new_secs = (size + 2047) // 2048, (len(data) + 2047) // 2048
+        if new_secs > old_secs:
+            mid, last = self.disc.raw(lba)[16:24], self.disc.raw(lba + old_secs - 1)[16:24]
+            lba = self.free
+            self.free += new_secs
+            for i in range(new_secs):
+                self._sector(lba + i, data[i * 2048:(i + 1) * 2048], last if i == new_secs - 1 else mid)
+        else:
+            for i in range(new_secs):
+                self.f.seek((lba + i) * RAW)
+                s = bytearray(self.f.read(RAW))
+                chunk = data[i * 2048:(i + 1) * 2048]
+                s[24:24 + 2048] = chunk + bytes(2048 - len(chunk))
+                self.f.seek((lba + i) * RAW)
+                self.f.write(cdsector.finish(s, lba + i))
+        self._record(dlba, doff, lba, len(data))
+
+    def _record(self, dlba, doff, lba, size):
+        self.f.seek(dlba * RAW)
+        s = bytearray(self.f.read(RAW))
+        o = 24 + doff
+        s[o + 2:o + 10] = struct.pack('<I', lba) + struct.pack('>I', lba)
+        s[o + 10:o + 18] = struct.pack('<I', size) + struct.pack('>I', size)
+        self.f.seek(dlba * RAW)
+        self.f.write(cdsector.finish(s, dlba))
+
+    def finish(self):
+        """Close the track: postgap after the data, shift the CD-DA records, fix the volume size."""
+        end = max(TRACK1_END, self.free + POSTGAP)
+        shift = end - TRACK1_END
+        for lba in range(self.free, end):
+            self._sector(lba, b'', bytes(8))
+        self.f.truncate(end * RAW)
+        for name, (lba, size, dlba, doff) in self.disc.files.items():
+            if lba >= TRACK1_END and shift:
+                self._record(dlba, doff, lba + shift, size)
+        self.f.seek(16 * RAW)
+        s = bytearray(self.f.read(RAW))
+        vol = struct.unpack_from('<I', s, 24 + 80)[0] + shift
+        s[24 + 80:24 + 88] = struct.pack('<I', vol) + struct.pack('>I', vol)
+        self.f.seek(16 * RAW)
+        self.f.write(cdsector.finish(s, 16))
+        return shift
 
 
 def main():
@@ -438,10 +486,45 @@ def main():
         print('\n'.join(errors)); sys.exit(1)
     font = patch_font({'SGRTIMAZ.BIN': disc.read_file('SGRTIMAZ.BIN')})
     shutil.copyfile(ORIG, out)
+    packs = patch_graphics(disc)
     with open(out, 'r+b') as f:
-        write_file(f, disc, EXE_NAME, bytes(exe))
-        write_file(f, disc, 'SGRTIMAZ.BIN', font)
+        w = Writer(f, disc)
+        w.write(EXE_NAME, bytes(exe))
+        w.write('SGRTIMAZ.BIN', font)
+        for name, data in packs.items():
+            w.write(name, data)
+        shift = w.finish()
+    print(f'graphics: {len(packs)} packs; track 1 grew {shift} sectors')
     print('built', out)
+
+
+def patch_graphics(disc):
+    """Redraw every image named in text/gfx/<DIR>.tsv -> {disc file: new pack bytes}."""
+    out, errors = {}, []
+    for tsv in sorted(glob.glob(os.path.join(ROOT, 'text', 'gfx', '*.tsv'))):
+        d = os.path.splitext(os.path.basename(tsv))[0]
+        by_pack = {}
+        for image in gfx.load_spec(d):
+            p, _, n = image.partition('/')
+            by_pack.setdefault(p, []).append(image)
+        for p, images in sorted(by_pack.items()):
+            name = f'{d}/{p}'
+            src = disc.read_file(name)
+            ents = pack.entries(src)
+            comp = [src[a:b] for a, b in ents]
+            changed = False
+            for image in images:
+                i = int(image.partition('/')[2])
+                b, used = lzw.decode(comp[i])
+                nb, probs = gfx.apply(d, image, b)
+                errors += [f'{d}/{image}: {x}' for x in probs]
+                if nb is not None:
+                    comp[i] = lzw.encode(nb); changed = True
+            if changed:
+                out[name] = rebuild_pack(comp, len(src))
+    for e in errors:
+        print('gfx warning:', e)
+    return out
 
 
 if __name__ == '__main__':
