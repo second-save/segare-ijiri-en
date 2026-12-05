@@ -11,8 +11,9 @@ import extract_script as xs
 
 BASE, TABLE, FILE0 = xs.BASE, xs.TABLE, xs.FILE0
 DECODER, DECODER_END = 0x80025FD4, 0x8002608C
-NCODES = 0xFF - 2   # 253 codes, 0x02..0xFE
-JUMP = 0xFF
+NCODES = 0xF6 - 2   # 244 codes, 0x02..0xF5: the index fills the old table at TABLE exactly (0xF6..0xFD unused)
+JUMP = 0xFF        # lo hi: continue at BASE + 2*(hi<<8|lo)
+LJUMP = 0xFE       # lo hi: continue at LOW + 2*(hi<<8|lo)
 MAXLEN = 8
 
 DECODER_ASM = """
@@ -23,16 +24,22 @@ top:
     beq $v1, $v0, esc
     addiu $v0, $zero, 0xff
     beq $v1, $v0, jump
-    addiu $v1, $v1, -2
+    addiu $v0, $zero, 0xfe
+    beq $v1, $v0, jumplow
+    lui $t1, 0x8001
     sll $v1, $v1, 1
-    lui $t0, %hi(TABLE)
+    lui $t0, %hi(TABLEM4)
     addu $t0, $t0, $v1
-    lhu $t0, %lo(TABLE)($t0)
+    lhu $t0, %lo(TABLEM4)($t0)
+    andi $v0, $t0, 0x8000
+    beq $v0, $zero, low
+    sll $t0, $t0, 1
     lui $t1, %hi(BASE)
     addiu $t1, $t1, %lo(BASE)
-    sll $t0, $t0, 1
+low:
     addu $t1, $t1, $t0
     lbu $t2, 0($t1)
+entry:
     lw $t3, 0($a1)
 copy:
     lbu $v0, 1($t1)
@@ -46,26 +53,26 @@ copy:
     jr $ra
     sw $a2, 0($a0)
 esc:
-    lbu $v0, 1($a2)
-    lw $t3, 0($a1)
-    addiu $a2, $a2, 2
-    sb $v0, 0($t3)
-    addiu $t3, $t3, 1
-    sw $t3, 0($a1)
-    jr $ra
-    sw $a2, 0($a0)
+    move $t1, $a2
+    addiu $t2, $zero, 1
+    b entry
+    addiu $a2, $a2, 1
 jump:
+    lui $t1, %hi(BASE)
+    addiu $t1, $t1, %lo(BASE)
+jumplow:
     lbu $v0, 1($a2)
     lbu $v1, 2($a2)
     sll $v1, $v1, 8
     or $v0, $v0, $v1
     sll $v0, $v0, 1
-    lui $a2, %hi(BASE)
-    addiu $a2, $a2, %lo(BASE)
-    addu $a2, $a2, $v0
+    addu $a2, $t1, $v0
     b top
     sw $a2, 0($a0)
 """
+
+LOW = 0x80010000   # index entries below 0x8000 point at LOW + 2*v (EXE slot slack), others at BASE + 2*v
+
 
 
 def build_dict(corpus, n=NCODES, singles=60):
@@ -157,7 +164,13 @@ class Space:
         return s
 
 
-def layout(exe, rows, outputs):
+def put_jump(exe, at, a):
+    op, rel = (JUMP, a - BASE) if a >= BASE else (LJUMP, a - LOW)
+    assert not rel & 1 and 0 <= rel < 0x20000, hex(a)
+    struct.pack_into('<BHB', exe, at - FILE0, op, rel // 2, 0)
+
+
+def layout(exe, rows, outputs, low=()):
     """rows: extract_script rows; outputs: {addr: (kind, bytes)} target output per string ('raw'/'ascii'/'bin'
     = literal bytes kept as is). Writes text, dictionary and table into exe. Returns (report lines, stats)."""
     corpus = [o for k, o in outputs.values() if k == 'code']
@@ -186,7 +199,7 @@ def layout(exe, rows, outputs):
             else:
                 data = b''.join(enc[a]) + b'\0'
             if enc[a] is not None and last and o in placed and end - p >= 4:  # same text already placed: jump to it
-                struct.pack_into('<BHB', exe, p - FILE0, JUMP, (placed[o] - BASE) // 2, 0)
+                put_jump(exe, p, placed[o])
                 p += 4
                 continue
             if p + len(data) <= end or (enc[a] is None):
@@ -208,43 +221,50 @@ def layout(exe, rows, outputs):
                 used += len(units[k_]); k_ += 1
             head_bytes = b''.join(units[:k_])
             exe[p - FILE0:p - FILE0 + len(head_bytes)] = head_bytes
-            tails.append((p + len(head_bytes), b''.join(units[k_:])))
+            tails.append((p + len(head_bytes), units[k_:]))
             p = end
         space.add(p, end)
-    # dictionary entries
+    lowspace = Space()
+    for g in low:
+        lowspace.add(*g)
+
+    def alloc(n):  # text holes first (best fit), then the EXE slot gaps
+        return space.alloc(n) or lowspace.alloc(n)
+    # dictionary entries: short, so they fill the small holes the shorter English leaves
     table = bytearray(2 * NCODES)
-    tab_at = space.alloc(len(table))
-    if tab_at is None:
-        errors.append('no room for the code table'); tab_at = TABLE
-    for i, w in enumerate(words):
-        a = space.alloc(len(w) + 1)
+    tab_at = TABLE
+    for i, w in sorted(enumerate(words), key=lambda iw: -len(iw[1])):
+        a = alloc(len(w) + 1)
         if a is None:
             errors.append('no room for the dictionary'); break
+        v = (a - BASE) // 2 if a >= BASE else (a - LOW) // 2
+        assert (v >= 0x8000) == (a >= BASE + 0x10000) and v < 0x10000, hex(a)
         exe[a - FILE0:a - FILE0 + len(w) + 1] = bytes([len(w)]) + w
-        struct.pack_into('<H', table, 2 * i, (a - BASE) // 2)
+        struct.pack_into('<H', table, 2 * i, v)
     exe[tab_at - FILE0:tab_at - FILE0 + len(table)] = table
-    # overflow tails: JUMP to a piece, chaining when no span holds the rest
-    for at, rest in tails:
+    # overflow tails, longest first: JUMP to a piece; when no hole holds the rest, fill the largest hole and chain
+    for at, units in sorted(tails, key=lambda t: -sum(map(len, t[1]))):
         while True:
-            need = len(rest) + 1
-            a = space.alloc(need)
+            rest = b''.join(units)
+            a = alloc(len(rest) + 1)
             if a is not None:
-                piece, nxt = rest, None
-            else:
-                if space.biggest() < 8:
-                    errors.append(f'{at:08x}: out of text space'); break
-                s = space.take_largest()
-                a = s[0]
-                piece, nxt = rest[:s[1] - a - 4], rest[s[1] - a - 4:]
-                space.add(a + len(piece) + 4, s[1])
-            struct.pack_into('<BHB', exe, at - FILE0, JUMP, (a - BASE) // 2, 0)
-            exe[a - FILE0:a - FILE0 + len(piece)] = piece
-            if nxt is None:
-                exe[a - FILE0 + len(piece)] = 0
+                put_jump(exe, at, a)
+                exe[a - FILE0:a - FILE0 + len(rest) + 1] = rest + b'\0'
                 break
-            at, rest = a + len(piece), nxt
+            big = max([space, lowspace], key=lambda sp: sp.biggest())
+            if big.biggest() < 6:
+                errors.append(f'{at:08x}: out of text space ({len(rest) + 1} bytes short)'); break
+            s_ = big.take_largest()
+            a, room = s_[0], s_[1] - s_[0] - 4     # piece, then JUMP lo hi NUL
+            k_, used = 0, 0
+            while used + len(units[k_]) <= room:
+                used += len(units[k_]); k_ += 1
+            put_jump(exe, at, a)
+            exe[a - FILE0:a - FILE0 + used] = b''.join(units[:k_])
+            at, units = a + used, units[k_:]
     free = sum(s[1] - s[0] for s in space.spans)
-    return errors, {'dict': len(words), 'tails': len(tails), 'free': free, 'table': tab_at}
+    return errors, {'dict': len(words), 'tails': len(tails), 'free': free, 'table': tab_at,
+                    'low_free': sum(s_[1] - s_[0] for s_ in lowspace.spans)}
 
 
 def emulate(exe, addr, table=TABLE):
@@ -254,12 +274,12 @@ def emulate(exe, addr, table=TABLE):
         b = exe[p - FILE0]
         if b == 1:
             out.append(exe[p - FILE0 + 1]); p += 2
-        elif b == JUMP:
+        elif b in (JUMP, LJUMP):
             lo_, hi_ = exe[p - FILE0 + 1], exe[p - FILE0 + 2]
-            p = BASE + 2 * (hi_ << 8 | lo_)
+            p = (BASE if b == JUMP else LOW) + 2 * (hi_ << 8 | lo_)
         else:
             idx = struct.unpack_from('<H', exe, table - FILE0 + 2 * (b - 2))[0]
-            e = BASE + 2 * idx
+            e = (BASE if idx & 0x8000 else LOW) + 2 * idx
             n = exe[e - FILE0]
             out += exe[e - FILE0 + 1:e - FILE0 + 1 + n]; p += 1
     return bytes(out)
@@ -272,8 +292,8 @@ def next_string(exe, addr):
         b = exe[p - FILE0]
         if b == 1:
             p += 2
-        elif b == JUMP:
-            p = BASE + 2 * (exe[p - FILE0 + 1] | exe[p - FILE0 + 2] << 8)
+        elif b in (JUMP, LJUMP):
+            p = (BASE if b == JUMP else LOW) + 2 * (exe[p - FILE0 + 1] | exe[p - FILE0 + 2] << 8)
         else:
             p += 1
     return p + 1
@@ -281,7 +301,7 @@ def next_string(exe, addr):
 
 def patch_decoder(exe, table):
     import mips
-    code, _ = mips.assemble(DECODER_ASM, DECODER, {'TABLE': table, 'BASE': BASE})
+    code, _ = mips.assemble(DECODER_ASM, DECODER, {'TABLEM4': table - 4, 'BASE': BASE})
     assert len(code) <= DECODER_END - DECODER, len(code)
     exe[DECODER - FILE0:DECODER - FILE0 + len(code)] = code
 
@@ -306,26 +326,33 @@ def outputs_from_tsv(encode_en):
     return rows, outs, en
 
 
-def apply(exe, encode_en):
+def apply(exe, encode_en, low=()):
     rows, outs, en = outputs_from_tsv(encode_en)
-    errors, stats = layout(exe, rows, outs)
+    before = bytes(exe)
+    errors, stats = layout(exe, rows, outs, low)
     patch_decoder(exe, stats['table'])
-    # verify: every string decodes to its target, and list order survives
-    for a, h, k, n, jp in rows:
-        if k == 'code':
-            got = emulate(exe, a, stats['table'])
-            if got != outs[a][1]:
-                errors.append(f'{a:08x}: decodes wrong')
-        else:
-            if exe[a - FILE0:a - FILE0 + len(outs[a][1])] != outs[a][1]:
-                errors.append(f'{a:08x}: {k} bytes moved')
+    import numpy as np
+    allowed = [(xs.TEXT_LO, xs.TEXT_HI), (TABLE, TABLE + 2 * NCODES), (DECODER, DECODER_END)] + [tuple(g) for g in low]
+    for i in np.flatnonzero(np.frombuffer(before, np.uint8) != np.frombuffer(bytes(exe), np.uint8)):
+        a = int(i) + FILE0
+        if not any(x <= a < y for x, y in allowed):
+            errors.append(f'{a:08x}: script layout wrote outside its ranges'); break
+    # verify: walk each block as the list reader does (members follow each other); every string decodes to its target
     blocks = {}
     for a, h, *_ in rows:
         blocks.setdefault(h, []).append(a)
     for h, ms in blocks.items():
-        for x, y in zip(ms, ms[1:]):
-            if next_string(exe, x) > y and outs[x][0] == 'code':
-                pass  # strings inside a block may shift; the list reader only needs order
+        p = h
+        for a in ms:
+            k, want = outs[a]
+            if k == 'code':
+                if emulate(exe, p, stats['table']) != want:
+                    errors.append(f'{a:08x}: decodes wrong')
+                p = next_string(exe, p)
+            else:
+                if exe[p - FILE0:p - FILE0 + len(want) + 1] != want + b'\0':
+                    errors.append(f'{a:08x}: {k} bytes moved')
+                p += len(want) + 1
     stats['translated'] = len(en)
     return errors, stats
 
@@ -333,6 +360,8 @@ def apply(exe, encode_en):
 if __name__ == '__main__':
     import build
     exe = bytearray(open(xs.EXE, 'rb').read())
-    errors, stats = apply(exe, build.encode_en)
+    pool = build.patch_code(exe)   # same free EXE space as the build: slot gaps left by the EXE strings
+    build.patch_strings(exe, build.load_strings(os.path.join(build.ROOT, 'text', 'exe.tsv')), pool)
+    errors, stats = apply(exe, build.encode_en, [g for g in pool[3] if g[1] <= 0x80020000])
     print(stats)
     print('\n'.join(errors[:40]) or 'ok', f'({len(errors)} errors)')

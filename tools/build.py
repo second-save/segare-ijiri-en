@@ -384,6 +384,7 @@ def patch_strings(exe, rows, pool, marker=False):
         exe_put(exe, new, b + b'\0')
         gaps.append([addr, addr + cap])
     pool.append(sum(g[1] - g[0] for g in gaps))
+    pool.append(gaps)
     return errors
 
 
@@ -484,8 +485,10 @@ def main():
     print(f'free: cave {pool[1] - pool[0]} bytes, slot gaps {pool[2]} bytes')
     if not marker:
         import script_codec
-        serr, sstats = script_codec.apply(exe, encode_en)
-        print(f"script: {sstats['translated']} strings, {sstats['tails']} overflow tails, {sstats['free']} bytes free")
+        low = [g for g in pool[3] if g[1] <= 0x80020000] + [[pool[0], pool[1]]]
+        serr, sstats = script_codec.apply(exe, encode_en, low)
+        print(f"script: {sstats['translated']} strings, {sstats['tails']} overflow tails, {sstats['free']} bytes free, "
+              f"{sstats['low_free']} low bytes free")
         errors += serr
     if errors:
         print('\n'.join(errors)); sys.exit(1)

@@ -17,7 +17,7 @@ TSV = os.path.join(ROOT, 'text', 'script.tsv')
 FILE0 = 0x8000F800
 BASE = 0x800B5E08
 TABLE = 0x80083790
-TEXT_LO, TEXT_HI = 0x800C7330, 0x800CE6B0
+TEXT_LO, TEXT_HI = 0x800C7330, 0x800CE678   # binary tables follow (anim data: rewriting them crashes the game)
 
 
 def table(d):
@@ -42,7 +42,7 @@ def decode_raw(s):
         t = s.decode('cp932')
     except UnicodeDecodeError:
         return None
-    return t if all(ord(c) >= 0x3000 or c in ' ' for c in t) else None
+    return t if all(ord(c) >= 0x3000 or c in ' …' for c in t) else None
 
 
 def strings(d):
