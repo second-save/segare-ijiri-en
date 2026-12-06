@@ -2,7 +2,7 @@ T2701.BIN/000	18,20,92,52	black	ヨーイ	Ready...	pad=4 size=24
 T2701.BIN/001	18,30,120,95	black	どん！	Go!	pad=4 size=80
 T2701.BIN/002	none
 T2701.BIN/003	155,15,105,40	black	パーン	Bang!	pad=4 size=36
-T2701.BIN/003	165,155,90,60	black	つぶれてる	Squashed	pad=4 size=24 to=150,190,120,30
+T2701.BIN/003	165,155,90,60	black	つぶれてる	Squashed	pad=4 size=24 to=96,190,126,30 align=c
 T2701.BIN/004	40,18,240,40	black	そんなのアリかよー	That's ANT-fair!	
 T2702.BIN/000	42,98,75,30	black	ヨーイ	Ready...	
 T2702.BIN/001	25,102,72,32	black	ドン！	Go!	

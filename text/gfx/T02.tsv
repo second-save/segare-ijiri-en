@@ -39,7 +39,7 @@ T0225.BIN/002	105,78,125,38	black	ねぇ、{n}なんかいってよ。	Hey,{n}sa
 T0226.BIN/000	40,55,120,28	64F0C8	あいてをしまう？	Put the opponent{n}away?	to=30,50,130,45
 T0226.BIN/001	48,100,115,28	64F0C8	あいてってだれ？	Who's the{n}opponent?	to=45,92,110,40
 T0226.BIN/003	88,45,142,30	40E0B0	ぼーっとしてきたよ。	I'm spacing out.	size=14
-T0227.BIN/000	15,18,225,52	white	あいてをさがす{n}ってい いってもなぁ…	Looking for an opponent{n}is easier said than done...	shadow pad=6
+T0227.BIN/000	15,18,225,52	white	あいてをさがす{n}ってい いってもなぁ…	Looking for an opponent{n}is easier said than done...	shadow pad=6 to=12,16,240,54
 T0227.BIN/001	20,15,270,40	white	これじゃうごけないのよねー	I can't move like this, you know.	shadow
 T0227.BIN/002	20,15,170,55	white	そろそろ{n}ねちゃおうかな	Time to hit{n}the hay, maybe.	shadow
 T0214.BIN/000	none

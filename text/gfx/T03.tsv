@@ -3,6 +3,7 @@ T0301.BIN/000	60,106,125,30	7A14F0	おとこのこ	the boy	shadow pad=3
 T0301.BIN/000	180,106,26,30	black	を	-	shadow
 T0301.BIN/000	60,132,200,32	black	おみせしましょう	perfect for you	shadow
 T0301.BIN/001	210,22,95,168	7030F0	ハカマの{n}おうさま	Hakama{n}King	align=c valign=c pad=6
+T0301.BIN/001	124,112,18,26	black	王	K	size=24 outline=none pad=2 to=120,110,26,32 align=c
 T0302.BIN/000	60,78,200,30	black	キミにぴったりの	Let me show you	shadow
 T0302.BIN/000	60,106,125,30	7A14F0	おとこのこ	the boy	shadow pad=3
 T0302.BIN/000	180,106,26,30	black	を	-	shadow
@@ -70,6 +71,7 @@ T0314.BIN/000	42,82,175,30	black	キミのもとめる	Your ideal	to=45,82,170,3
 T0314.BIN/000	42,113,125,33	FF5010	おとこのこ	boy	to=45,112,60,34 align=l size=26 shadow pad=3
 T0314.BIN/000	160,113,125,33	black	はコレだ！	is this one!	to=102,112,180,34 align=l size=26 shadow pad=3
 T0314.BIN/001	82,28,55,125	000000	はくばの{n}おうじマン	White Horse{n}Princeman	align=c valign=c pad=6 to=5,28,125,125
+T0314.BIN/001	182,94,16,28	yellow	王子	P	size=28 pad=1 to=179,92,24,32 align=c outline=000000
 T0315.BIN/000	42,82,175,30	black	キミのもとめる	Your ideal	to=45,82,170,32 align=l size=26 shadow pad=5
 T0315.BIN/000	42,113,125,33	FF5010	おとこのこ	boy	to=45,112,60,34 align=l size=26 shadow pad=3
 T0315.BIN/000	160,113,125,33	black	はコレだ！	is this one!	to=102,112,180,34 align=l size=26 shadow pad=3

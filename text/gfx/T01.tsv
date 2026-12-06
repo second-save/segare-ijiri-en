@@ -27,10 +27,10 @@ T0105.BIN/000	30,30,168,66	black	むすめさん{n}なにしてるのかな…	I
 T0105.BIN/001	60,30,208,64	black	ハクショーーン！	ACHOO!!	
 T0105.BIN/002	98,16,210,104	black	あら。だれか{n}うわさしてる。{n}せがれかしら…	Oh my. Someone's{n}talking about me.{n}Is it Sonny...?	font=hand
 T0105.BIN/003	36,38,225,64	black	ハクショーーン！	ACHOO!!	
-T0105.BIN/004	24,26,118,34	black	むすめさんかな…	Is it the{n}girl...?	font=hand to=24,22,110,40
-T0105.BIN/004	188,28,110,32	black	ハクショーン！	ACHOO!	
-T0105.BIN/004	26,138,118,30	black	ハクショーン！	ACHOO!	to=20,132,118,26
-T0105.BIN/004	176,138,122,40	black	せがれ{n}かしら…	Is it{n}Sonny...?	font=hand
+T0105.BIN/004	24,26,118,30	black	むすめさんかな…	Is it the{n}girl...?	font=hand to=18,16,124,40 size=24 pad=5 shadow
+T0105.BIN/004	188,28,110,24	black	ハクショーン！	ACHOO!	pad=5 shadow size=26 to=188,20,112,32
+T0105.BIN/004	26,138,118,20	black	ハクショーン！	ACHOO!	pad=5 shadow size=26 to=20,128,120,30
+T0105.BIN/004	176,138,122,32	black	せがれ{n}かしら…	Is it{n}Sonny...?	font=hand pad=5 shadow to=176,128,126,42
 T0106.BIN/000	204,38,34,38	red	＊	-	
 T0106.BIN/000	110,114,22,24	red	＊	-	
 T0106.BIN/000	22,38,276,38	7020D0	せがれのう＊こ！！	Sonny's po*p!!	

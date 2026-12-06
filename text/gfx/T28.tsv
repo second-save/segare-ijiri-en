@@ -1,4 +1,14 @@
 T2803.BIN/000	150,50,60,85	black	しりのつゆ	Butt{n}Dew	size=24 outline=none to=140,62,80,64
+T2803.BIN/000	143,62,14,8	black	(fine print)	-	tol=30 pad=3 outline=none
+T2803.BIN/000	137,70,20,8	black	(fine print)	-	tol=30 pad=3 outline=none
+T2803.BIN/000	130,78,27,8	black	(fine print)	-	tol=30 pad=3 outline=none
+T2803.BIN/000	124,86,33,8	black	(fine print)	-	tol=30 pad=3 outline=none
+T2803.BIN/000	117,94,28,8	black	(fine print)	-	tol=30 pad=3 outline=none
+T2803.BIN/000	111,102,34,8	black	(fine print)	-	tol=30 pad=3 outline=none
+T2803.BIN/000	105,110,40,8	black	(fine print)	-	tol=30 pad=3 outline=none
+T2803.BIN/000	98,118,30,6	black	(fine print)	-	tol=30 pad=3 outline=none
+T2803.BIN/000	100,124,28,7	black	(fine print)	-	tol=30 pad=3 outline=none
+T2803.BIN/000	210,60,12,13	784008	銘菓	YUM	tol=50 pad=1 outline=none size=10 to=206,59,20,15
 T2803.BIN/001	70,25,24,23	000000	し	Butt{n}Dew	tol=50 pad=2 size=18 outline=none to=24,36,76,44
 T2803.BIN/001	48,50,22,13	000000	り	-	tol=50 pad=2
 T2803.BIN/001	34,64,20,14	000000	の	-	tol=50 pad=2

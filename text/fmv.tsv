@@ -344,7 +344,7 @@ MYHOME2/HS9E.STR	724-724	92,20,43,200	942CFE	ど{n}こ{n}な{n}の{n}?	Where{n}a
 MYHOME2/HS9E.STR	725-740	88,18,48,202	E628FF	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	ref=727 to=60,22,100,197 size=26 tol=45 pad=5
 MYHOME2/HS9E.STR	741-768	86,18,48,202	E628FF	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	ref=742 to=58,22,100,197 size=26 tol=45 pad=5
 # T0109: card still from 100 (hold). 91-99 (zigzag wipe, motion-blurred, card split in two halves shifted apart) left Japanese: erasing smears the bolt
-T01/T0109.STR	100-111	36,33,192,50	blue	わたしたち{n}けっこんしました	The two of us{n}just got married!	hold ref=105 shadow size=22
+T01/T0109.STR	100-111	36,33,192,50	blue	わたしたち{n}けっこんしました	The two of us{n}just got married!	hold ref=105 shadow size=22 pad=5
 T01/T0109.STR	100-111	203,90,84,47	black	これからも{n}ヨロシク!	Be nice{n}to us!	hold ref=105 font=hand size=15 pad=3 tol=70 to=200,100,80,36
 T01/T0109.STR	100-111	266,108,16,20	black	!	-	hold ref=105 tol=110
 T01/T0109.STR	100-111	34,163,262,50	404830	東京都新宿区大字便所字運子55{n}う*こ すすむ{n}モモヨ(旧姓う*ち)	55 Turd Lane, Loo Village, Shinjuku, Tokyo{n}Susumu P**p{n}Momoyo (née P**py)	hold ref=105 align=c font=hand tol=90 pad=4 to=34,167,262,46
@@ -568,8 +568,10 @@ T04/T0411.STR	0-19	95,76,34,116	801018	ウ{n}ル{n}ト{n}ラ	U{n}L{n}T{n}R{n}A	m
 T04/T0411.STR	20-21	98,60,36,125	801018	ウ{n}ル{n}ト{n}ラ	U{n}L{n}T{n}R{n}A	move tol=130 pad=4 outline=none align=c
 T04/T0411.STR	22-24	108,35,40,128	801018	ウ{n}ル{n}ト{n}ラ	U{n}L{n}T{n}R{n}A	move tol=130 pad=4 outline=none align=c
 T04/T0411.STR	25-25	105,25,60,150	b03030	ウルトラ	-	move tol=70 pad=4 outline=none align=c
+T10/T1001.STR	87-87	38,62,226,72	white	うんどうかい	SPORTS DAY	move pad=6 tol=80 outline=c01010 size=42 to=58,72,195,74
+T10/T1001.STR	87-87	40,160,150,36	202020	うんどうかい	SPORTS DAY	move pad=4 tol=110 outline=none size=24 to=62,160,134,30
 T10/T1001.STR	88-103	58,72,195,74	white	うんどうかい	SPORTS DAY	hold ref=95 pad=10 outline=c01010 size=42
-T10/T1001.STR	88-103	70,170,115,25	202020	うんどうかい	-	hold ref=95 pad=2 outline=none
+T10/T1001.STR	88-103	66,164,126,34	202020	うんどうかい	SPORTS DAY	hold ref=95 pad=4 tol=110 outline=none size=24 to=62,160,134,30
 T10/T1012.STR	0-69	81,145,34,20	black	めん	HEAD	ref=35 tol=70 outline=none
 T10/T1012.STR	0-69	205,145,34,20	black	どう	BODY	ref=35 tol=70 outline=none
 T11/T1114.STR	0-79	225,100,20,104	black	忍法しずまん	Ninja{n}Art:{n}Never{n}Sink	ref=40 tol=55 pad=2 outline=none to=217,102,33,100 valign=c

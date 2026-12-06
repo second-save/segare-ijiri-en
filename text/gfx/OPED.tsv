@@ -41,7 +41,7 @@ STAFF.BIN/005	none
 STAFF.BIN/006	none
 TM0003.BIN/001	150,46,155,70	black	ママ、じぶんで{n}うんだのに{n}しらないの！？	Mom, you gave birth{n}to me yourself,{n}and you don't know?!	
 TM0003.BIN/003	40,24,248,98	black	そのほうこうだけしか{n}きょうみがないんだ。{n}オトナはあっちもこっちも{n}どうじにOKなんだけどね。	I only care about that{n}one direction. Grown-ups{n}are fine going this way{n}and that way at once.	
-TM0003.BIN/000	124,58,56,28	red	やじるし	-	tol=100
+TM0003.BIN/000	124,58,82,28	red	やじるし	-	tol=100 pad=4
 TM0003.BIN/000	126,16,145,66	black	せがれ{n}アンタどうして{n}やじるしなの？	Sonny,{n}why are you{n}an Arrow?	valign=t
 TM0003.BIN/002	24,16,272,162	black	やじるしは{n}イキオイのほうこう、{n}すなわちベクトルなんだ。{n}ボクのようなこどもはみんな{n}イキオイだけでいきてでね、{n}しかも1つのほうこうだけに{n}おいてて。	An arrow is the{n}direction of momentum,{n}in other words, a vector.{n}Kids like me all{n}live on pure momentum,{n}and only ever head{n}in one direction.	
 TM0003.BIN/004	158,42,70,24	red	ヘリクツ	-	
