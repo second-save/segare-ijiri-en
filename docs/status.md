@@ -29,8 +29,14 @@
    (erase eats outlines), rainbow-letter T20 images. Generator follow-up: a no-grow erase option (strokes touching
    same-colour art), separate English colour, then revisit those. 305 "shrunk" warnings, mostly pinned/accepted.
    Next: in-game visual QA (needs the debug tool: blind routes drift, runs are not deterministic).
-2. FMV (239 STR, ~468 MB, intro and many scenes are text panels): needs an MDEC re-encoder. jPSXdec
-   (tools/jpsxdec, downloaded) was blocked by the permission checker: user decision pending.
+2. FMV (user allowed jPSXdec 2026-12-06): 239 videos surveyed (work/fmv/survey), 86 with Japanese; text/fmv.tsv
+   (1048 rows, 72 videos) redrawn by tools/fmv.py (render 17 min -> work/fmv/out; build patches with jPSXdec
+   partial-replace, then zeroes the old bytes jPSXdec leaves after each new frame). `fmv.py verify` decodes back:
+   147 frames lose quality (frames already full: item cards, OPEN1). Left Japanese: T26 wallpaper names (4 videos),
+   T1624 neon, T0420/T0421 price tag, T0704/T0705 carved カベ, T3304 ろぼ, 3D roof/wall lettering in HS9E, T0210/T0219
+   3D ハイ!, T0403 カメン, the せがれいじり logo, and short blurred/transition frames (agent reports).
+   PCSX-Redux shows MDEC glitches/stalls in the intro on the ORIGINAL disc too: FMV playback needs a check in
+   DuckStation or on hardware.
 3. AN2 animations (57): frame 0 = play order, frames = RLE line art (0x80-0xBF skip, 0xC0-0xFF ink). Likely no text.
 4. Word list (packed, 0x800C818E): reader unknown. News ticker (hash font): ASCII path exists now, strings
    untranslated.
