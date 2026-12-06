@@ -44,7 +44,9 @@
    through all pages; route in docs/re/text.md). SGRTIMAZ.BIN has no Japanese UI labels left to redraw.
    Fixed 2026-12-06: the scene-text decoder read registers in R3000 load delay slots (wrong dictionary entries; hung on the settings
    screen). mips.assemble now rejects load-delay hazards.
-6. Debug tool to reach scenes; New game route: work/qa/ng_route.txt (title -> no save -> New game -> intro FMV).
+6. Debug tool: tools/debug/warp.sh REC (warp.lua swaps the first stage menu record; record = the script block
+   after each "Txx xx", whose map then loads). Verified: rec 5 -> T05, rec 12 -> T12 played in English.
+   Circle-mash takes the first reel options only: other phrase branches need routes with down presses.
 
 ## Open questions
 - Save template 0x80015300 (digits written in place) and 0x80015388 kept byte layout; verify on a save.
