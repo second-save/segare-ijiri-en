@@ -19,9 +19,14 @@
 - Strings: 0x80012800-0x80016700 (.text consts, 4-aligned) and .sdata 0x801502C0-0x80150800; most are
   referenced by pointer tables (e.g. title menu 0x80116F0C: はじめ, とちゅう, たらい, せってい + suffix からいじる
   via 0x80150310). Byte 0x01 = line break inside a message.
-- Second renderer ("hash font", 0x8002BC4C via 0x8002C160): font object 0x800DC0AC, 16-bucket hash on the code,
-  mask-coded glyphs drawn 32 px wide. Used by the news ticker strings 0x800148B4-0x80014B30 (kanji not in the main
-  font). No ASCII path yet.
+- Thin font ("hash font", 0x8002BC4C via 0x8002C160): font object 0x800DC0AC, 16-bucket hash on the code,
+  mask-coded 32x32 glyphs. Used by the help bars; ASCII pairs hooked (build.py hash_hook/plane_hook -> ascii32).
+- News ticker (quake / acquaintance bulletins, 0x800376A0 / 0x80037970, strings 0x800148B4-0x80014B30 + .sdata
+  names 0x801501DC-0x80150228): sprintf into 0x801B6E68, then 0x800357AC draws it into a 256x32 4bpp buffer
+  (2 lines, 0x0A = line 2) with BIOS Krom2RawAdd kanji. build.py TICKER_ASM rewrites that function to draw
+  every unit through glyph(): 32 ASCII chars per line. Test: tools/lua/ticker_test.lua + tools/ticker_view.py.
+- Settings screen = scene script entry 4 (title option 3 -> 0x80027844(4)); its labels are script strings
+  0x800C7330.. read in sequence by 0x80026128 (NUL padding skipped).
 - Dead space used for code: MIDI debug strings 0x80013FC4-0x800143CC (their only printf, 0x8002EA20, is nopped).
 - Packed word list 0x800C818E-0x800C8714: ~140 names (doors/places/topics), each NUL-padded to even length, inside
   a scene-script area (bytecode with "T39 39", "OPED 00"). No pointer or lui/addiu reference: reader unknown.

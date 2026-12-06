@@ -34,3 +34,5 @@
 | むすめさん | the girl | |
 | アタリ / ハズレ | WIN!! / MISS!! | |
 | はくばのおうじさま | Prince on a White Horse | T03 title pun |
+| 地震速報 / 知人速報 | [QUAKE ALERT] / [ACQUAINTANCE ALERT] | news ticker; 震度 puns -> "-tensity"/"-ity" words |
+| セケン地方 | the Seken region | ticker |

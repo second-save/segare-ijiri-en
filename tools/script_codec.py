@@ -18,6 +18,7 @@ MAXLEN = 8
 
 DECODER_ASM = """
     lw $a2, 0($a0)
+    nop                           # load delay slot: a2 is not loaded yet
 top:
     lbu $v1, 0($a2)
     addiu $v0, $zero, 1
@@ -31,11 +32,11 @@ top:
     lui $t0, %hi(TABLEM4)
     addu $t0, $t0, $v1
     lhu $t0, %lo(TABLEM4)($t0)
+    lui $t3, %hi(BASE)            # load delay slot: t0 is not loaded yet
     andi $v0, $t0, 0x8000
     beq $v0, $zero, low
     sll $t0, $t0, 1
-    lui $t1, %hi(BASE)
-    addiu $t1, $t1, %lo(BASE)
+    addiu $t1, $t3, %lo(BASE)
 low:
     addu $t1, $t1, $t0
     lbu $t2, 0($t1)
@@ -63,9 +64,9 @@ jump:
 jumplow:
     lbu $v0, 1($a2)
     lbu $v1, 2($a2)
-    sll $v1, $v1, 8
-    or $v0, $v0, $v1
     sll $v0, $v0, 1
+    sll $v1, $v1, 9
+    or $v0, $v0, $v1
     addu $a2, $t1, $v0
     b top
     sw $a2, 0($a0)

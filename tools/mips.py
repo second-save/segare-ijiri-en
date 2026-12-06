@@ -42,10 +42,15 @@ def assemble(src, org, syms=None):
         if line:
             lines.append(line)
     out = bytearray()
+    loaded = None   # register the previous instruction loads: the R3000 load delay slot still sees its old value
     for i, line in enumerate(lines):
         pc = org + 4 * i
         op, _, rest = line.partition(' ')
         a = [x.strip() for x in rest.split(',')] if rest.strip() else []
+        srcs = a if op in MEM and op.startswith('s') or op in BR2 or op in BR1 or op in ('jr', 'jalr') else a[1:]
+        assert not loaded or not any(re.search(r'\$' + loaded + r'\b', x) for x in srcs), \
+            f'load delay: "{line}" reads ${loaded} right after it is loaded'
+        loaded = a[0].lstrip('$') if op in MEM and op.startswith('l') and a[0].lstrip('$') != 'zero' else None
         if op == 'nop':
             w = 0
         elif op == 'move':
@@ -100,6 +105,7 @@ def _selftest():
     addiu $sp, $sp, -0x20
     sw $ra, 0x1c($sp)
     lbu $t0, 1($a0)
+    nop
     sltiu $v0, $t0, 0x80
     beq $v0, $zero, start
     sll $t1, $t0, 3
@@ -115,13 +121,18 @@ def _selftest():
     code, _ = assemble(src, 0x80010000)
     md = capstone.Cs(capstone.CS_ARCH_MIPS, capstone.CS_MODE_MIPS32 | capstone.CS_MODE_LITTLE_ENDIAN)
     got = [f'{i.mnemonic} {i.op_str}' for i in md.disasm(code, 0x80010000)]
-    want = ['addiu $sp, $sp, -0x20', 'sw $ra, 0x1c($sp)', 'lbu $t0, 1($a0)', 'sltiu $v0, $t0, 0x80',
+    want = ['addiu $sp, $sp, -0x20', 'sw $ra, 0x1c($sp)', 'lbu $t0, 1($a0)', 'nop', 'sltiu $v0, $t0, 0x80',
             'beqz $v0, 0x80010000', 'sll $t1, $t0, 3', 'srav $v1, $t1, $a1', 'ori $at, $zero, 0xffff',
             'lui $a0, 0x8016', 'addiu $a0, $a0, -0x8000', 'jal 0x8001c364', 'move $s0, $a0',
             'bgez $a1, 0x80010000', 'jr $ra', 'nop']
     for g, w in zip(got, want):
         assert g.strip() == w, (g, w)
     assert len(got) == len(want)
+    try:
+        assemble('lw $a2, 0($a0)\nlbu $v1, 0($a2)', 0)
+        raise SystemExit('load delay not caught')
+    except AssertionError:
+        pass
     print('mips.py selftest ok')
 
 

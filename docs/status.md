@@ -38,10 +38,12 @@
    PCSX-Redux shows MDEC glitches/stalls in the intro on the ORIGINAL disc too: FMV playback needs a check in
    DuckStation or on hardware.
 3. AN2 animations (57): frame 0 = play order, frames = RLE line art (0x80-0xBF skip, 0xC0-0xFF ink). Likely no text.
-4. Word list (packed, 0x800C818E): reader unknown. News ticker (hash font): ASCII path exists now, strings
-   untranslated.
-5. SGRTIMAZ.BIN UI graphics (settings screen labels, load menu): not in a gfx spec yet (root-level pack also holds
-   the font: needs merging with patch_font).
+4. Word list (packed, 0x800C818E): reader unknown.
+5. News ticker: done (renderer rewritten to use glyph(), strings + place names translated; checked by
+   tools/lua/ticker_test.lua, not yet seen in its real scene). Settings screen: done (script text, verified in-game
+   through all pages; route in docs/re/text.md). SGRTIMAZ.BIN has no Japanese UI labels left to redraw.
+   Fixed 2026-12-06: the scene-text decoder read registers in R3000 load delay slots (wrong dictionary entries; hung on the settings
+   screen). mips.assemble now rejects load-delay hazards.
 6. Debug tool to reach scenes; New game route: work/qa/ng_route.txt (title -> no save -> New game -> intro FMV).
 
 ## Open questions

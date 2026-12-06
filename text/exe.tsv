@@ -13,22 +13,22 @@
 800146f0	24	０１２３４５６７８９	
 80014718	12	うちゅう	Space
 80014724	12	%sのふすま	%s Door
-800148b4	16	「地震速報」	
-800148c4	56	%s%d時%d分ごろセケン地方で{0a}ハゲしい揺れを感じました。	
-800148fc	40	詳しくは情報が入り次第お伝えしま{0a}す。	
-80014924	52	先ほどの地震の震源地は%s。{0a}マグニチュードは%d．%d。	
-80014958	40	震源の深さは%dメートルと{0a}推測されます。	
-80014980	60	各地の震度は、地面（震度%d）{0a}水面（震度%d）、岩山（震度%d）	
-800149bc	64	水中（震度%d）、空中（震度%d）{0a}宇宙（震度%d）、地中（震度%d）	
-800149fc	64	外周（震度%d）、壁（震度%d）{0a}地震による津波の心配はありません	
-80014a3c	20	「地震速報／終」	
-80014a50	16	「知人速報」	
-80014a60	44	知人の様子は情報が入り次第{0a}お伝えします。	
-80014a8c	36	ウンババ（印度%d）{0a}うんこ（鮮度%d）	
-80014ab0	52	むすめさん（感度%d）{0a}はくばのおじマン（人気度%d）	
-80014ae4	40	なんでもあり（アント%d）{0a}３号（粘土%d）	
-80014b0c	36	知人による津波の心配はありません	
-80014b30	20	「知人速報／終」	
+800148b4	16	「地震速報」	[QUAKE ALERT]
+800148c4	56	%s%d時%d分ごろセケン地方で{0a}ハゲしい揺れを感じました。	%s at %d:%02d, strong{0a}shaking hit the Seken region.
+800148fc	40	詳しくは情報が入り次第お伝えしま{0a}す。	More details as they come in.
+80014924	52	先ほどの地震の震源地は%s。{0a}マグニチュードは%d．%d。	Epicenter: %s.{0a}Magnitude %d.%d.
+80014958	40	震源の深さは%dメートルと{0a}推測されます。	Estimated depth:{0a}%d meters.
+80014980	60	各地の震度は、地面（震度%d）{0a}水面（震度%d）、岩山（震度%d）	Intensity: Ground %d,{0a}Water Surface %d, Crags %d,
+800149bc	64	水中（震度%d）、空中（震度%d）{0a}宇宙（震度%d）、地中（震度%d）	Underwater %d, Midair %d,{0a}Outer Space %d, Underground %d,
+800149fc	64	外周（震度%d）、壁（震度%d）{0a}地震による津波の心配はありません	Outer Rim %d, Wall %d.{0a}No tsunami risk from the quake.
+80014a3c	20	「地震速報／終」	[QUAKE ALERT: END]
+80014a50	16	「知人速報」	[ACQUAINTANCE ALERT]
+80014a60	44	知人の様子は情報が入り次第{0a}お伝えします。	Acquaintance updates to follow{0a}as reports come in.
+80014a8c	36	ウンババ（印度%d）{0a}うんこ（鮮度%d）	Unbaba (insanity %d){0a}Poop (freshness %d)
+80014ab0	52	むすめさん（感度%d）{0a}はくばのおじマン（人気度%d）	The girl (sensitivity %d){0a}Uncle on White Horse (fame %d)
+80014ae4	40	なんでもあり（アント%d）{0a}３号（粘土%d）	Anything Goes (antensity %d){0a}No. 3 (claytensity %d)
+80014b0c	36	知人による津波の心配はありません	Acquaintance tsunami risk: none.
+80014b30	20	「知人速報／終」	[ACQUAINTANCE ALERT: END]
 80014b8c	20	まにあわなかった	Too late!
 80014bac	28	＊ボタンれんだ{01}でにげろ！	Tap ＊ fast{01}to escape!
 80014bc8	16	たすかった！	Saved!
@@ -332,3 +332,14 @@
 801503b0	8	は～い	Okaaay
 801503f0	8	すすむ	Next
 80150428	8	やめる	Quit
+801501dc	4	壁	the wall
+801501e0	8	外周	the outer rim
+801501e8	8	地中	underground
+801501f0	8	宇宙	outer space
+801501f8	8	空中	midair
+80150200	8	水中	underwater
+80150208	8	岩山	the crags
+80150210	8	水面	the water surface
+80150218	8	地面	the ground
+80150220	8	午前	This morning
+80150228	8	午後	This afternoon

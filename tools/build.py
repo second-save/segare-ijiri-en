@@ -226,6 +226,81 @@ RENDERER_ASM = """
     nop
 """
 RENDERERS = [(0x8002BFD0, 0x8002C01C), (0x8002C5C0, 0x8002C60C)]
+
+# News ticker renderer (0x800357AC, a0 = text, a1 = 256x32 4bpp buffer), rewritten in place: the original
+# drew 16-px BIOS kanji (Krom2RawAdd) and full-width digits. Now every 2-byte unit (ASCII pair or Shift-JIS)
+# goes through glyph(), ink -> colour 1. 0x0A = second line (+0x800), as before.
+TICKER = 0x800357AC
+TICKER_END = 0x800358E0
+TICKER_ASM = """
+    addiu $sp, $sp, -0x20
+    sw $ra, 0x1c($sp)
+    sw $s0, 0x18($sp)
+    sw $s1, 0x14($sp)
+    sw $s2, 0x10($sp)
+    sw $s3, 0x0c($sp)
+    move $s1, $a0
+    move $s2, $a1
+    move $s3, $a1
+    addiu $v1, $zero, 0x3ff
+    addiu $v0, $a1, 0xffc
+clear:
+    sw $zero, 0($v0)
+    addiu $v1, $v1, -1
+    bgez $v1, clear
+    addiu $v0, $v0, -4
+next:
+    lbu $a0, 0($s1)
+    addiu $v0, $zero, 10
+    beq $a0, $zero, done
+    nop
+    bne $a0, $v0, chr
+    nop
+    addiu $s2, $s3, 0x800
+    b next
+    addiu $s1, $s1, 1
+chr:
+    lui $s0, 0x8019
+    addiu $s0, $s0, 0x51a0
+    move $a0, $s1
+    jal GLYPH
+    move $a1, $s0
+    lbu $v0, 1($s1)
+    addiu $s1, $s1, 1
+    sltiu $v0, $v0, 0x20
+    bne $v0, $zero, copy
+    nop
+    addiu $s1, $s1, 1
+copy:
+    move $t1, $s2
+    addiu $t2, $zero, 128
+cbyte:
+    lbu $t4, 0($s0)
+    addiu $s0, $s0, 1
+    andi $t5, $t4, 0xf0
+    sltu $t5, $zero, $t5
+    sll $t5, $t5, 4
+    andi $t4, $t4, 0x0f
+    sltu $t4, $zero, $t4
+    or $t4, $t4, $t5
+    sb $t4, 0($t1)
+    addiu $t2, $t2, -1
+    andi $v0, $t2, 7
+    bne $v0, $zero, cbyte
+    addiu $t1, $t1, 1
+    bne $t2, $zero, cbyte
+    addiu $t1, $t1, 0x78
+    b next
+    addiu $s2, $s2, 8
+done:
+    lw $ra, 0x1c($sp)
+    lw $s0, 0x18($sp)
+    lw $s1, 0x14($sp)
+    lw $s2, 0x10($sp)
+    lw $s3, 0x0c($sp)
+    jr $ra
+    addiu $sp, $sp, 0x20
+"""
 DEBUG_PRINTF = 0x8002EA20    # jal printf in the MIDI debug printer -> nop
 
 
@@ -255,6 +330,10 @@ def patch_code(exe):
         code, _ = mips.assemble(RENDERER_ASM, start, {'GLYPH': CAVE, 'CONVERT': convert})
         assert start + len(code) <= convert
         exe_put(exe, start, code)
+    assert exe_get(exe, TICKER, 4) == bytes.fromhex('d8ffbd27')
+    code, _ = mips.assemble(TICKER_ASM, TICKER, {'GLYPH': CAVE})
+    assert TICKER + len(code) <= TICKER_END
+    exe_put(exe, TICKER, code + bytes(TICKER_END - TICKER - len(code)))
     return [(CAVE + len(glyph_code) + 3) & ~3, halfbuf]   # free pool for moved strings
 
 
