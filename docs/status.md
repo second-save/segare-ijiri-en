@@ -1,4 +1,4 @@
-# Status (2026-12-06, build 8f0087e44b4e 22:20)
+# Status (2026-12-07, build 8fe5ff0fa35f 00:31)
 
 ## Done
 - Recon: disc layout (`tools/disc.py`), LZW codec byte-exact with the original (`tools/lzw.py`), packs = TIMs
@@ -40,7 +40,7 @@
 3. AN2 animations (57, `tools/an2.py sheet`): frame 0 = play order, frames = 1-bit RLE (00-BF skip b+1, C0-FF
    ink b-BF), 320x240. Line-art character animations, no text seen. The essay-card doodles (みたヨ stamp, おはよう
    T02, 何 T15, つる T21) are NOT AN2 nor any TIM: drawn straight into the framebuffer, likely vector strokes.
-   Left Japanese for now (source unknown).
+   Solved later: LZW 4bpp bit-plane frames, redrawn by tools/doodle.py (item 6).
 4. Word list (packed, 0x800C818E): reader unknown.
 5. News ticker: done (renderer rewritten to use glyph(), strings + place names translated; checked by
    tools/lua/ticker_test.lua, not yet seen in its real scene). Settings screen: done (script text, verified in-game
@@ -61,8 +61,11 @@
    Tours 3-4 (headless native PCSX-Redux, ~1 h for 144 runs; work/qa/tour4): essay pass 3, leftover pictures 2,
    font G (read as 6) and m/w/M/W (filled solid) fixed, creature card "came from <place>"; all verified in tour 4
    (docs/verify4-brief.md). Boot route work/qa/ng_house.txt uses "up" on the title (native emulator timing).
-   Open, cosmetic: open Butt Dew lid fine print (T2803/001, erase eats the label border), "Exerc ise?" reel gap,
-   faint blur band behind SPORTS DAY, みたヨ stamp + wedding card during its wipe (known).
+   Tour 5 (work/qa/tour5, 2026-12-07): leftover pictures pass 3 (gfx.py poly=, fmv.py track=/smear=/radial=;
+   docs/leftover3-brief.md) and essay doodles (tools/doodle.py: TODxxF.AZ = one LZW stream, EXE みたヨ stamp)
+   verified; "Workout?" whole. Doodle frames not captured: T21 Shiny, T40 Rock/Pa-per (shots every 50 frames).
+   Open, cosmetic: faint ghost strokes in the yellow cloud (rec48-p2 f2800, "Someone's talking about me"),
+   tiny 荷 remnant dash under BAG.
 7. Emulator: QA runs on the shared native build ~/develop/tools/pcsx-redux (tools/redux link), -no-ui, no window.
 
 ## Open questions
