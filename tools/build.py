@@ -644,8 +644,8 @@ def patch_graphics(disc):
         for p, images in sorted(by_pack.items()):
             name = f'{d}/{p}'
             src = disc.read_file(name)
-            ents = pack.entries(src)
-            comp = [src[a:b] for a, b in ents]
+            whole = p.startswith('TOD') and p.endswith('.AZ')  # TODxxF.AZ: one LZW stream, not a pack
+            comp = [src] if whole else [src[a:b] for a, b in pack.entries(src)]
             changed = False
             for image in images:
                 i = int(image.partition('/')[2])
@@ -666,7 +666,7 @@ def patch_graphics(disc):
                     os.makedirs(os.path.dirname(cpath), exist_ok=True)
                     open(cpath, 'wb').write(comp[i])
             if changed:
-                out[name] = rebuild_pack(comp, len(src))
+                out[name] = comp[0] if whole else rebuild_pack(comp, len(src))
     for e in errors:
         print('gfx warning:', e)
     return out
