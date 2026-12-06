@@ -54,6 +54,10 @@
    Tour of all 48 records (work/qa/tour) reviewed 2026-12-06: list garbling fixed (overflow tails return to the
    string's NUL), 48 mis-classified lines translated, essay reels reworked (docs/essay-brief.md).
    A stage's third menu row showing the next list item ("Hmm...") is the original's behaviour.
+   Tour 2 (work/qa/tour2, 48 stages x picks 1-3, 2026-12-06): fixed word-list names (read in place by index:
+   pinned at their addresses), stateless tail return (menu tails jump back to a NUL), picture-scene prompt
+   0x80150010, born card layout (20-byte line buffers). Open: essay pass 2 (docs/essay2-brief.md), leftover
+   pictures (docs/leftover-gfx-brief.md), essay doodles (vector, source unknown).
 
 ## Open questions
 - Save template 0x80015300 (digits written in place) and 0x80015388 kept byte layout; verify on a save.
