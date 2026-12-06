@@ -446,6 +446,6 @@ if __name__ == '__main__':
     exe = bytearray(open(xs.EXE, 'rb').read())
     pool = build.patch_code(exe)   # same free EXE space as the build: slot gaps left by the EXE strings
     build.patch_strings(exe, build.load_strings(os.path.join(build.ROOT, 'text', 'exe.tsv')), pool)
-    errors, stats = apply(exe, build.encode_en, [g for g in pool[3] if g[1] <= 0x80020000])
+    errors, stats = apply(exe, build.encode_en, [g for g in pool[3] if g[1] <= 0x80020000] + [[pool[0], pool[1]]])  # as build.py
     print(stats)
     print('\n'.join(errors[:40]) or 'ok', f'({len(errors)} errors)')
