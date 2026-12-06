@@ -31,8 +31,10 @@ OPED/OPEN1.STR	118-118	85,170,200,40	black	すんでいました	lived there.	re
 OPED/OPEN1.STR	119-150	50,30,135,40	red	せがれが	A Sonny	ref=130
 OPED/OPEN1.STR	119-150	140,30,45,40	black	が	-	ref=130
 OPED/OPEN1.STR	119-150	85,166,200,44	black	すんでいました	lived there.	ref=130
-OPED/OPEN1.STR	147-252	125,90,170,75	black	せがれは{n}サナギなので{n}やじるしです。	Sonny is a pupa,{n}so he is{n}an Arrow.	ref=175
-OPED/OPEN1.STR	147-252	125,140,95,25	red	やじるし	-	ref=175
+OPED/OPEN1.STR	147-205	125,90,170,75	black	せがれは{n}サナギなので{n}やじるしです。	Sonny is a pupa,{n}so he is{n}an Arrow.	ref=175
+OPED/OPEN1.STR	237-252	125,90,170,75	black	せがれは{n}サナギなので{n}やじるしです。	Sonny is a pupa,{n}so he is{n}an Arrow.	ref=250
+OPED/OPEN1.STR	147-205	125,140,95,25	red	やじるし	-	ref=175
+OPED/OPEN1.STR	237-252	125,140,95,25	red	やじるし	-	ref=250
 OPED/OPEN1.STR	297-368	25,40,175,140	black	あるひ、{n}超プリティな{n}むすめさん{n}をみつけ。	One day, he{n}spotted a{n}super-pretty{n}girl.	ref=330
 OPED/OPEN1.STR	297-368	55,118,135,40	red	むすめさん	-	ref=330
 OPED/OPEN1.STR	362-428	125,40,190,75	black	ママに{n}いいました。	He said{n}to Mom:	ref=395
