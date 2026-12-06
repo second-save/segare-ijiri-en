@@ -1,1 +1,1048 @@
-MYHOME2/GETKDNB.STR	376-410	55,112,150,52	red	おみずを{n}あげなさい	Now give it{n}some water	ref=400 pad=4 outline=301018
+# oped: OPED/OPEN1, OPEN2. PRETITLE/TITLE (せがれいじり logo) left as is on purpose.
+OPED/OPEN1.STR	2-105	50,90,215,65	white	むかしむかし、{n}とおいみらいに	Long ago, in{n}the far future,	ref=50
+OPED/OPEN1.STR	2-105	140,115,95,35	red	みらい	-	ref=50
+OPED/OPEN1.STR	106-106	50,75,215,69	white	むかしむかし、{n}とおいみらいに	Long ago, in{n}the far future,	ref=106 tol=150 pad=7
+OPED/OPEN1.STR	106-106	140,104,100,38	red	みらい	-	ref=106 tol=150 pad=7
+OPED/OPEN1.STR	107-107	50,52,215,74	white	むかしむかし、{n}とおいみらいに	Long ago, in{n}the far future,	ref=107 tol=150 pad=7
+OPED/OPEN1.STR	107-107	140,84,100,40	red	みらい	-	ref=107 tol=150 pad=7
+OPED/OPEN1.STR	108-108	50,22,215,77	white	むかしむかし、{n}とおいみらいに	Long ago, in{n}the far future,	ref=108 tol=150 pad=7
+OPED/OPEN1.STR	108-108	140,55,100,42	red	みらい	-	ref=108 tol=150 pad=7
+OPED/OPEN1.STR	109-109	50,0,215,69	white	むかしむかし、{n}とおいみらいに	Long ago, in{n}the far future,	ref=109 tol=150 pad=7
+OPED/OPEN1.STR	109-109	140,29,100,38	red	みらい	-	ref=109 tol=150 pad=7
+OPED/OPEN1.STR	110-110	50,0,215,36	white	むかしむかし、{n}とおいみらいに	-	ref=110 tol=150 pad=7
+OPED/OPEN1.STR	110-110	140,0,100,36	red	みらい	-	ref=110 tol=150 pad=7
+OPED/OPEN1.STR	112-112	50,195,100,45	red	せがれ	A Sonny	ref=112 tol=130 pad=6
+OPED/OPEN1.STR	112-112	145,195,40,45	black	が	-	ref=112 tol=200 pad=7
+OPED/OPEN1.STR	113-113	50,160,100,45	red	せがれ	A Sonny	ref=113 tol=130 pad=6
+OPED/OPEN1.STR	113-113	145,160,40,45	black	が	-	ref=113 tol=200 pad=7
+OPED/OPEN1.STR	114-114	50,130,100,45	red	せがれ	A Sonny	ref=114 tol=130 pad=6
+OPED/OPEN1.STR	114-114	145,130,40,45	black	が	-	ref=114 tol=200 pad=7
+OPED/OPEN1.STR	115-115	50,95,100,45	red	せがれ	A Sonny	ref=115 tol=130 pad=6
+OPED/OPEN1.STR	115-115	145,95,40,45	black	が	-	ref=115 tol=200 pad=7
+OPED/OPEN1.STR	116-116	50,70,100,45	red	せがれ	A Sonny	ref=116 tol=130 pad=6
+OPED/OPEN1.STR	116-116	145,70,40,45	black	が	-	ref=116 tol=200 pad=7
+OPED/OPEN1.STR	116-116	85,200,200,40	black	すんでいました	lived there.	ref=116 tol=90 pad=4
+OPED/OPEN1.STR	117-117	50,50,100,45	red	せがれ	A Sonny	ref=117 tol=130 pad=6
+OPED/OPEN1.STR	117-117	145,50,40,45	black	が	-	ref=117 tol=200 pad=7
+OPED/OPEN1.STR	117-117	85,180,200,45	black	すんでいました	lived there.	ref=117 tol=90 pad=4
+OPED/OPEN1.STR	118-118	50,38,100,45	red	せがれ	A Sonny	ref=118 tol=130 pad=6
+OPED/OPEN1.STR	118-118	145,38,40,45	black	が	-	ref=118 tol=200 pad=7
+OPED/OPEN1.STR	118-118	85,170,200,40	black	すんでいました	lived there.	ref=118 tol=90 pad=4
+OPED/OPEN1.STR	119-150	50,30,135,40	red	せがれが	A Sonny	ref=130
+OPED/OPEN1.STR	119-150	140,30,45,40	black	が	-	ref=130
+OPED/OPEN1.STR	119-150	85,166,200,44	black	すんでいました	lived there.	ref=130
+OPED/OPEN1.STR	147-252	125,90,170,75	black	せがれは{n}サナギなので{n}やじるしです。	Sonny is a pupa,{n}so he is{n}an Arrow.	ref=175
+OPED/OPEN1.STR	147-252	125,140,95,25	red	やじるし	-	ref=175
+OPED/OPEN1.STR	297-368	25,40,175,140	black	あるひ、{n}超プリティな{n}むすめさん{n}をみつけ。	One day, he{n}spotted a{n}super-pretty{n}girl.	ref=330
+OPED/OPEN1.STR	297-368	55,118,135,40	red	むすめさん	-	ref=330
+OPED/OPEN1.STR	362-428	125,40,190,75	black	ママに{n}いいました。	He said{n}to Mom:	ref=395
+OPED/OPEN1.STR	362-428	125,40,190,40	red	ママ	-	ref=395
+OPED/OPEN1.STR	418-418	30,50,260,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=438 pad=4 tol=100
+OPED/OPEN1.STR	419-419	30,50,260,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=439 pad=4 tol=100
+OPED/OPEN1.STR	420-420	30,50,260,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=440 pad=4 tol=100
+OPED/OPEN1.STR	421-421	30,50,260,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=441 pad=4 tol=100
+OPED/OPEN1.STR	422-422	30,50,260,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=442 pad=4 tol=100
+OPED/OPEN1.STR	423-423	30,50,260,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=443 pad=4 tol=100
+OPED/OPEN1.STR	424-424	30,50,260,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=444 pad=4 tol=100
+OPED/OPEN1.STR	425-425	30,50,260,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=445 pad=4 tol=100
+OPED/OPEN1.STR	426-426	30,50,260,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=446 pad=4 tol=100
+OPED/OPEN1.STR	427-427	30,50,260,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=447 pad=4 tol=100
+OPED/OPEN1.STR	428-428	30,50,260,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=448 pad=4 tol=100
+OPED/OPEN1.STR	429-429	30,50,260,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=449 pad=4 tol=100
+OPED/OPEN1.STR	418-418	30,50,260,135	F00878	ラブラブ	-	ref=438 pad=4
+OPED/OPEN1.STR	419-419	30,50,260,135	F00878	ラブラブ	-	ref=439 pad=4
+OPED/OPEN1.STR	420-420	30,50,260,135	F00878	ラブラブ	-	ref=440 pad=4
+OPED/OPEN1.STR	421-421	30,50,260,135	F00878	ラブラブ	-	ref=441 pad=4
+OPED/OPEN1.STR	422-422	30,50,260,135	F00878	ラブラブ	-	ref=442 pad=4
+OPED/OPEN1.STR	423-423	30,50,260,135	F00878	ラブラブ	-	ref=443 pad=4
+OPED/OPEN1.STR	424-424	30,50,260,135	F00878	ラブラブ	-	ref=444 pad=4
+OPED/OPEN1.STR	425-425	30,50,260,135	F00878	ラブラブ	-	ref=445 pad=4
+OPED/OPEN1.STR	426-426	30,50,260,135	F00878	ラブラブ	-	ref=446 pad=4
+OPED/OPEN1.STR	427-427	30,50,260,135	F00878	ラブラブ	-	ref=447 pad=4
+OPED/OPEN1.STR	428-428	30,50,260,135	F00878	ラブラブ	-	ref=448 pad=4
+OPED/OPEN1.STR	429-429	30,50,260,135	F00878	ラブラブ	-	ref=449 pad=4
+OPED/OPEN1.STR	430-480	30,40,265,150	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	move pad=4 tol=100
+OPED/OPEN1.STR	430-480	30,40,265,150	F00878	ラブラブ	-	move pad=4
+OPED/OPEN1.STR	481-481	30,50,265,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=441 pad=4 tol=100
+OPED/OPEN1.STR	482-482	30,50,265,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=442 pad=4 tol=100
+OPED/OPEN1.STR	483-483	30,50,265,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=443 pad=4 tol=100
+OPED/OPEN1.STR	484-484	30,50,265,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=444 pad=4 tol=100
+OPED/OPEN1.STR	485-485	30,50,265,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=445 pad=4 tol=100
+OPED/OPEN1.STR	486-486	30,50,265,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=446 pad=4 tol=100
+OPED/OPEN1.STR	487-487	30,50,265,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=447 pad=4 tol=100
+OPED/OPEN1.STR	488-488	30,50,265,135	blue	あのむすめさんと{n}ラブラブに{n}なりたいなぁ	"I wanna be{n}lovey-dovey{n}with that girl!"	ref=448 pad=4 tol=100
+OPED/OPEN1.STR	481-481	30,50,265,135	F00878	ラブラブ	-	ref=441 pad=4
+OPED/OPEN1.STR	482-482	30,50,265,135	F00878	ラブラブ	-	ref=442 pad=4
+OPED/OPEN1.STR	483-483	30,50,265,135	F00878	ラブラブ	-	ref=443 pad=4
+OPED/OPEN1.STR	484-484	30,50,265,135	F00878	ラブラブ	-	ref=444 pad=4
+OPED/OPEN1.STR	485-485	30,50,265,135	F00878	ラブラブ	-	ref=445 pad=4
+OPED/OPEN1.STR	486-486	30,50,265,135	F00878	ラブラブ	-	ref=446 pad=4
+OPED/OPEN1.STR	487-487	30,50,265,135	F00878	ラブラブ	-	ref=447 pad=4
+OPED/OPEN1.STR	488-488	30,50,265,135	F00878	ラブラブ	-	ref=448 pad=4
+OPED/OPEN1.STR	482-533	140,45,145,90	black	ママが{n}こういいました	And Mom{n}said:	ref=510
+OPED/OPEN1.STR	482-533	140,45,110,57	red	ママが	-	ref=510
+OPED/OPEN1.STR	549-549	0,0,70,240	black	おおきく{n}なったらネ	-	ref=549 tol=100 pad=5
+OPED/OPEN1.STR	550-550	0,0,95,210	black	おおきく{n}なったらネ	-	ref=550 tol=100 pad=5
+OPED/OPEN1.STR	551-551	0,0,95,180	black	おおきく{n}なったらネ	-	ref=551 tol=100 pad=5
+OPED/OPEN1.STR	552-552	0,0,95,150	black	おおきく{n}なったらネ	-	ref=552 tol=100 pad=5
+OPED/OPEN1.STR	553-553	0,0,95,145	black	おおきく{n}なったらネ	-	ref=553 tol=100 pad=5
+OPED/OPEN1.STR	554-554	0,0,95,140	black	おおきく{n}なったらネ	-	ref=554 tol=100 pad=5
+OPED/OPEN1.STR	555-555	0,0,140,135	black	おおきく{n}なったらネ	"When you're{n}bigger, OK?"	ref=555 tol=100 pad=5
+OPED/OPEN1.STR	556-556	0,0,149,132	black	おおきく{n}なったらネ	"When you're{n}bigger, OK?"	ref=556 tol=100 pad=5
+OPED/OPEN1.STR	557-557	0,0,159,128	black	おおきく{n}なったらネ	"When you're{n}bigger, OK?"	ref=557 tol=100 pad=5
+OPED/OPEN1.STR	558-558	0,0,168,125	black	おおきく{n}なったらネ	"When you're{n}bigger, OK?"	ref=558 tol=100 pad=5
+OPED/OPEN1.STR	559-559	5,5,175,123	black	おおきく{n}なったらネ	"When you're{n}bigger, OK?"	ref=559 tol=100 pad=5
+OPED/OPEN1.STR	560-560	10,10,183,122	black	おおきく{n}なったらネ	"When you're{n}bigger, OK?"	ref=560 tol=100 pad=5
+OPED/OPEN1.STR	561-561	15,15,190,120	black	おおきく{n}なったらネ	"When you're{n}bigger, OK?"	ref=561 tol=100 pad=5
+OPED/OPEN1.STR	562-562	25,20,181,117	black	おおきく{n}なったらネ	"When you're{n}bigger, OK?"	ref=562 tol=100 pad=5
+OPED/OPEN1.STR	563-563	35,25,172,113	black	おおきく{n}なったらネ	"When you're{n}bigger, OK?"	ref=563 tol=100 pad=5
+OPED/OPEN1.STR	564-564	45,30,163,110	black	おおきく{n}なったらネ	"When you're{n}bigger, OK?"	ref=564 tol=100 pad=5
+OPED/OPEN1.STR	565-565	42,28,168,112	black	おおきく{n}なったらネ	"When you're{n}bigger, OK?"	ref=565 tol=100 pad=5
+OPED/OPEN1.STR	566-637	40,25,170,115	black	おおきく{n}なったらネ	"When you're{n}bigger, OK?"	ref=590 pad=4
+OPED/OPEN1.STR	649-678	22,32,215,55	purple	さぁ、せがれをいじって{n}おおきくしましょう	Now, poke Sonny{n}and make him grow!	ref=660 pad=5 tol=110
+OPED/OPEN1.STR	649-678	78,32,52,28	red	せがれ	-	ref=660 pad=4
+OPED/OPEN1.STR	649-678	155,108,38,28	black	ネ!	OK?	ref=660 pad=2
+OPED/OPEN1.STR	649-678	100,152,215,58	purple	つぎにいじりかたを{n}せつめいします	Next, how to{n}poke him.	ref=660 pad=5 tol=110
+OPED/OPEN1.STR	649-678	140,156,125,27	red	いじりかた	-	ref=660 pad=4
+OPED/OPEN1.STR	641-641	0,32,297,55	purple	さぁ、せがれをいじって{n}おおきくしましょう	Now, poke Sonny{n}and make him grow!	ref=641 pad=5 tol=110
+OPED/OPEN1.STR	641-641	60,32,86,28	red	せがれ	-	ref=641 pad=4
+OPED/OPEN1.STR	641-641	170,108,56,28	black	ネ!	OK?	ref=641 pad=2
+OPED/OPEN1.STR	641-641	84,152,236,58	purple	つぎにいじりかたを{n}せつめいします	Next, how to{n}poke him.	ref=641 pad=5 tol=110
+OPED/OPEN1.STR	641-641	144,156,176,27	red	いじりかた	-	ref=641 pad=4
+OPED/OPEN1.STR	642-642	0,32,291,55	purple	さぁ、せがれをいじって{n}おおきくしましょう	Now, poke Sonny{n}and make him grow!	ref=642 pad=5 tol=110
+OPED/OPEN1.STR	642-642	62,32,83,28	red	せがれ	-	ref=642 pad=4
+OPED/OPEN1.STR	642-642	168,108,53,28	black	ネ!	OK?	ref=642 pad=2
+OPED/OPEN1.STR	642-642	84,152,236,58	purple	つぎにいじりかたを{n}せつめいします	Next, how to{n}poke him.	ref=642 pad=5 tol=110
+OPED/OPEN1.STR	642-642	142,156,178,27	red	いじりかた	-	ref=642 pad=4
+OPED/OPEN1.STR	643-643	0,32,284,55	purple	さぁ、せがれをいじって{n}おおきくしましょう	Now, poke Sonny{n}and make him grow!	ref=643 pad=5 tol=110
+OPED/OPEN1.STR	643-643	63,32,81,28	red	せがれ	-	ref=643 pad=4
+OPED/OPEN1.STR	643-643	165,108,52,28	black	ネ!	OK?	ref=643 pad=2
+OPED/OPEN1.STR	643-643	84,152,236,58	purple	つぎにいじりかたを{n}せつめいします	Next, how to{n}poke him.	ref=643 pad=5 tol=110
+OPED/OPEN1.STR	643-643	140,156,173,27	red	いじりかた	-	ref=643 pad=4
+OPED/OPEN1.STR	644-644	0,32,278,55	purple	さぁ、せがれをいじって{n}おおきくしましょう	Now, poke Sonny{n}and make him grow!	ref=644 pad=5 tol=110
+OPED/OPEN1.STR	644-644	64,32,79,28	red	せがれ	-	ref=644 pad=4
+OPED/OPEN1.STR	644-644	163,108,50,28	black	ネ!	OK?	ref=644 pad=2
+OPED/OPEN1.STR	644-644	85,152,235,58	purple	つぎにいじりかたを{n}せつめいします	Next, how to{n}poke him.	ref=644 pad=5 tol=110
+OPED/OPEN1.STR	644-644	139,156,167,27	red	いじりかた	-	ref=644 pad=4
+OPED/OPEN1.STR	645-645	0,32,271,55	purple	さぁ、せがれをいじって{n}おおきくしましょう	Now, poke Sonny{n}and make him grow!	ref=645 pad=5 tol=110
+OPED/OPEN1.STR	645-645	66,32,76,28	red	せがれ	-	ref=645 pad=4
+OPED/OPEN1.STR	645-645	161,108,48,28	black	ネ!	OK?	ref=645 pad=2
+OPED/OPEN1.STR	645-645	85,152,235,58	purple	つぎにいじりかたを{n}せつめいします	Next, how to{n}poke him.	ref=645 pad=5 tol=110
+OPED/OPEN1.STR	645-645	137,156,161,27	red	いじりかた	-	ref=645 pad=4
+OPED/OPEN1.STR	646-646	0,32,265,55	purple	さぁ、せがれをいじって{n}おおきくしましょう	Now, poke Sonny{n}and make him grow!	ref=646 pad=5 tol=110
+OPED/OPEN1.STR	646-646	67,32,73,28	red	せがれ	-	ref=646 pad=4
+OPED/OPEN1.STR	646-646	158,108,46,28	black	ネ!	OK?	ref=646 pad=2
+OPED/OPEN1.STR	646-646	85,152,235,58	purple	つぎにいじりかたを{n}せつめいします	Next, how to{n}poke him.	ref=646 pad=5 tol=110
+OPED/OPEN1.STR	646-646	136,156,154,27	red	いじりかた	-	ref=646 pad=4
+OPED/OPEN1.STR	647-647	3,32,256,55	purple	さぁ、せがれをいじって{n}おおきくしましょう	Now, poke Sonny{n}and make him grow!	ref=647 pad=5 tol=110
+OPED/OPEN1.STR	647-647	68,32,72,28	red	せがれ	-	ref=647 pad=4
+OPED/OPEN1.STR	647-647	156,108,44,28	black	ネ!	OK?	ref=647 pad=2
+OPED/OPEN1.STR	647-647	86,152,234,58	purple	つぎにいじりかたを{n}せつめいします	Next, how to{n}poke him.	ref=647 pad=5 tol=110
+OPED/OPEN1.STR	647-647	134,156,149,27	red	いじりかた	-	ref=647 pad=4
+OPED/OPEN1.STR	648-648	7,32,245,55	purple	さぁ、せがれをいじって{n}おおきくしましょう	Now, poke Sonny{n}and make him grow!	ref=648 pad=5 tol=110
+OPED/OPEN1.STR	648-648	70,32,68,28	red	せがれ	-	ref=648 pad=4
+OPED/OPEN1.STR	648-648	154,108,42,28	black	ネ!	OK?	ref=648 pad=2
+OPED/OPEN1.STR	648-648	86,152,234,58	purple	つぎにいじりかたを{n}せつめいします	Next, how to{n}poke him.	ref=648 pad=5 tol=110
+OPED/OPEN1.STR	648-648	132,156,143,27	red	いじりかた	-	ref=648 pad=4
+OPED/OPEN2.STR	0-3	15,25,240,65	7828F0	さぁ、せがれをいじって{n}おおきくしましょう	Now, poke Sonny{n}and make him grow!	move pad=5 tol=110
+OPED/OPEN2.STR	0-3	70,25,70,40	red	せがれ	-	move pad=4
+OPED/OPEN2.STR	0-1	155,108,38,28	black	ネ!	OK?	ref=0 pad=2
+OPED/OPEN2.STR	0-3	95,150,225,62	7828F0	つぎにいじりかたを{n}せつめいします	Next, how to{n}poke him.	move pad=5 tol=110
+OPED/OPEN2.STR	0-3	130,150,150,35	red	いじりかた	-	move pad=4
+OPED/OPEN2.STR	6-78	20,140,285,50	7828F0	ゲームせつめい	HOW TO PLAY	ref=40 pad=4 tol=90
+OPED/OPEN2.STR	5-78	178,88,105,40	F02080	おぼえてネ!	Remember it!	ref=40 pad=3 font=hand
+OPED/OPEN2.STR	65-127	38,56,152,52	7828F0	いじりかたは{n}たったの2つ	Only 2 ways{n}to poke!	ref=100 pad=4 tol=90
+OPED/OPEN2.STR	135-188	126,76,132,48	black	チョーカンタン!	Super easy!	ref=150 pad=3 font=hand
+OPED/OPEN2.STR	135-188	88,158,178,28	FFFF3C	せがれのいじりかた1	Poking Sonny	ref=150 pad=4
+OPED/OPEN2.STR	178-280	20,24,280,48	FFFF3C	なにかにちかづいて{n}なまえがでたら○ボタンをおす	Go near something. When its{n}name shows, press ○.	ref=230 pad=4 tol=90
+OPED/OPEN2.STR	178-280	132,46,108,25	F06070	○ボタン	-	ref=230 pad=4 tol=90
+OPED/OPEN2.STR	178-280	20,46,280,25	white	なまえがでたら をおす	-	ref=230 pad=4
+OPED/OPEN2.STR	178-280	30,82,100,60	102050	オカワリ!	Seconds!	ref=230 pad=4 tol=110 font=hand
+OPED/OPEN2.STR	178-280	192,190,95,35	white	オキモノ	Trinket	ref=230 pad=3
+OPED/OPEN2.STR	289-338	140,82,115,40	black	もひとつネ!	One more!	ref=300 pad=3 font=hand
+OPED/OPEN2.STR	289-338	88,158,182,28	FFFF3C	せがれのいじりかた2	Poking Sonny	ref=300 pad=4
+OPED/OPEN2.STR	328-390	30,30,260,32	FFF03C	でジャンプをする	Press × to jump.	ref=360 pad=4
+OPED/OPEN2.STR	328-390	30,30,105,32	80C0F0	×ボタン	-	ref=360 pad=4
+OPED/OPEN2.STR	399-473	35,42,210,52	7828F0	たったのそれだけで{n}さいごまでいじれます	That's all you need to{n}poke all the way!	ref=440 pad=4 tol=90
+OPED/OPEN2.STR	474-490	0,36,320,64	7828F0	たったのそれだけで{n}さいごまでいじれます	-	move pad=4 tol=90
+OPED/OPEN2.STR	399-473	48,145,100,40	black	ちょろいネ!	Easy peasy!	ref=440 pad=3 font=hand
+OPED/OPEN2.STR	474-490	0,140,170,50	black	ちょろいネ!	-	move pad=3
+OPED/OPEN2.STR	536-600	130,145,150,35	7000F0	いじりはじめ	START POKING	ref=560 pad=4
+MYHOME2/GETKDNB.STR	115-165	25,15,120,65	FFFFA8	ノリモノ	Ride	move to=25,30,125,45 tol=80 pad=6 outline=000070
+MYHOME2/GETKDNB.STR	115-165	150,25,155,115	FF009C	くだん	Kudan	move to=150,50,155,60 tol=90 pad=6 outline=000070
+MYHOME2/GETKDNB.STR	115-165	55,172,210,55	FFFF99	をてにいれた!	is yours!	move to=55,175,215,50 tol=80 pad=6 outline=000070
+MYHOME2/GETKDNB.STR	375-410	55,112,150,52	red	おみずを{n}あげなさい	Now give it{n}some water	ref=400 pad=4 outline=301018
+MYHOME2/GETKDNC.STR	0-17	55,112,150,52	red	おみずを{n}あげなさい	Now give it{n}some water	ref=0 pad=4 outline=301018
+MYHOME2/GETKDNC.STR	31-37	0,0,320,240	20C0C0	ジョウロ{n}をつかえ!	Use the{n}watering can!	move tol=70 to=30,62,260,110
+MYHOME2/GETKDNC.STR	38-57	40,70,240,115	BBF9FF	ジョウロ{n}をつかえ!	-	ref=45 tol=50
+MYHOME2/GETKDNC.STR	38-57	40,70,240,115	20C0C0	ジョウロ{n}をつかえ!	Use the{n}watering can!	ref=45 tol=70 to=35,72,250,110
+MYHOME2/GETKDNC.STR	199-249	15,15,175,38	green	オレ、くだん。	I'm Kudan.	ref=230 to=15,15,200,36 outline=004818
+MYHOME2/GETKDNC.STR	199-249	55,158,215,45	green	ヨロシクな。	Nice to meetcha.	ref=230 to=45,160,250,40 outline=004818
+MYHOME2/GETMAPB.STR	94-129	15,20,270,48	yellow	さぁ、まるボタンを	Go on, press	ref=115 size=30 outline=6A4A00
+MYHOME2/GETMAPB.STR	94-129	70,188,235,45	yellow	おしてみなさい	the circle button!	ref=115 to=40,188,270,45 outline=6A4A00
+MYHOME2/GETMAPC.STR	0-5	15,20,270,48	yellow	さぁ、まるボタンを	Go on, press	ref=0 size=30 outline=6A4A00
+MYHOME2/GETMAPC.STR	0-5	70,188,235,45	yellow	おしてみなさい	the circle button!	ref=0 to=40,188,270,45 outline=6A4A00
+MYHOME2/GETMAPC.STR	165-217	15,20,135,85	00AFFF	べんりモノ	Gadget	move to=20,35,125,40 pad=5 outline=10207A
+MYHOME2/GETMAPC.STR	165-217	140,10,178,120	FFFF00	ワープ{n}マップ	Warp{n}Map	move to=160,20,150,95 pad=6 outline=6A3A00
+MYHOME2/GETMAPC.STR	165-217	45,172,260,64	00AFFF	をてにいれた!	is yours!	move to=55,182,230,48 pad=5 outline=10207A
+MYHOME2/GETMAPC.STR	299-341	145,25,150,72	green	どうやって{n}つかうの?	So how do{n}I use it?	ref=320
+MYHOME2/GETMMB.STR	206-273	20,10,130,80	FFFF00	もぐりモノ	Diver	move to=25,30,115,40 pad=5 outline=202020
+MYHOME2/GETMMB.STR	206-273	135,15,175,125	8400FF	まい{n}まい	Maimai	move to=150,40,155,70 pad=6 outline=101010
+MYHOME2/GETMMB.STR	206-273	50,175,215,58	FFFF00	をてにいれた!	is yours!	move to=60,185,195,42 pad=5 outline=202020
+MYHOME2/GETMMB.STR	425-445	15,20,160,62	white	ママ、{n}ありがと!	Thanks,{n}Mom!	ref=440
+MYHOME2/GETMMZB.STR	158-229	25,30,120,85	00FFB5	ほりモノ	Digger	move to=30,45,110,40 pad=5 outline=A02000
+MYHOME2/GETMMZB.STR	158-229	160,10,135,150	F8FF40	ミミズちゃん	Wormy	move to=160,45,140,60 pad=6 outline=A02000
+MYHOME2/GETMMZB.STR	158-229	40,172,240,62	00FFB5	をてにいれた!	is yours!	move to=50,182,220,45 pad=5 outline=A02000
+MYHOME2/GETMMZB.STR	472-512	20,25,125,55	white	おいら、{n}みみずちゃん	Hiya, I'm{n}Wormy!	ref=500
+MYHOME2/GETMMZB.STR	472-512	30,125,110,30	white	ヨロシクね	Nice to meetcha!	ref=500 to=20,125,190,30
+MYHOME2/GETPGB.STR	190-203	50,90,220,70	20F0E0	超OK!	SO OK!	ref=195 pad=5 outline=E00000
+MYHOME2/GETPGB.STR	205-240	15,22,300,80	white	さぁ、タマゴちゃんに{n}「おいっす!」とこえを{n}かけなさい	Now then, give{n}little Eggy{n}a big "YO!"	ref=225 shadow
+MYHOME2/GETPGD.STR	0-6	0,0,320,240	red	おいっす	YO!	ref=0
+MYHOME2/GETPGD.STR	113-165	10,25,130,70	00FFB8	とびモノ	Flyer	move to=20,35,115,40 pad=5 outline=A02000
+MYHOME2/GETPGD.STR	113-165	145,10,165,125	FFFF60	ペンギン	Penguin	move to=150,35,155,60 pad=6 outline=A02000
+MYHOME2/GETPGD.STR	113-165	45,172,245,62	00FFB8	をてにいれた!	is yours!	move to=55,182,225,45 pad=5 outline=A02000
+MYHOME2/GETPGD.STR	214-255	60,95,200,55	6CF89C	ボク、ペンギン{n}よろしくネ!	I'm Penguin.{n}Nice to meet you!	ref=240 outline=1E5A30
+MYHOME2/GETUKWB.STR	123-151	70,105,175,35	white	どーすんの?	Now what?	ref=140
+MYHOME2/GETUKWD.STR	0-7	25,30,270,65	orange	おこづかいが{n}アップしますよーに	Please let my{n}allowance go up...	ref=0 font=hand
+MYHOME2/GETUKWD.STR	91-144	5,25,165,75	00FFC3	うきモノ	Floater	move to=15,40,140,40 pad=5 outline=4000A0
+MYHOME2/GETUKWD.STR	91-144	145,0,175,160	FCFF00	うきわちゃん	Ukiwa	move to=160,40,150,60 pad=6 outline=4000A0
+MYHOME2/GETUKWD.STR	91-144	20,165,300,70	00FFC3	をてにいれた!	is yours!	move to=55,180,235,45 pad=5 outline=4000A0
+MYHOME2/GETUKWD.STR	377-413	55,40,215,80	white	アタシ、{n}うきわちゃん。	I'm{n}Ukiwa!	ref=405 shadow
+MYHOME2/GETUKWD.STR	377-413	70,165,190,45	white	ヨロシクね!	Nice to meetcha!	ref=405 shadow to=45,165,240,42
+MYHOME2/HS9C.STR	332-384	38,35,165,22	00D8D0	やっとこられたよ	-	ref=370 tol=100
+MYHOME2/HS9C.STR	332-384	40,35,20,25	00D8D0	やっとこられたよ	I finally made it!	ref=370 to=20,30,200,28
+MYHOME2/HS9C.STR	346-384	175,65,125,30	F82090	うれしいワ!	I'm so happy!	ref=370 to=170,66,145,28
+# 0-14: whole picture fades to white; per-frame rows (faded hint colour) while detection works, then ref=7
+MYHOME2/HS9E.STR	0-0	12,15,262,62	white	じゃあボクは{n}さきにかえってまってるヨ	So I'll go home{n}and wait for you!	
+MYHOME2/HS9E.STR	0-0	140,143,130,47	F898E8	わかった。{n}あとでいくわ!	Got it.{n}See you later!	to=135,141,180,50 tol=40
+MYHOME2/HS9E.STR	1-1	12,15,262,62	white	じゃあボクは{n}さきにかえってまってるヨ	So I'll go home{n}and wait for you!	
+MYHOME2/HS9E.STR	1-1	140,143,130,47	F89EE9	わかった。{n}あとでいくわ!	Got it.{n}See you later!	to=135,141,180,50 tol=40 ref=2
+MYHOME2/HS9E.STR	2-2	12,15,262,62	white	じゃあボクは{n}さきにかえってまってるヨ	So I'll go home{n}and wait for you!	
+MYHOME2/HS9E.STR	2-2	140,143,130,47	F8A5EA	わかった。{n}あとでいくわ!	Got it.{n}See you later!	to=135,141,180,50 tol=40
+MYHOME2/HS9E.STR	3-3	12,15,262,62	white	じゃあボクは{n}さきにかえってまってるヨ	So I'll go home{n}and wait for you!	
+MYHOME2/HS9E.STR	3-3	140,143,130,47	F8ABEB	わかった。{n}あとでいくわ!	Got it.{n}See you later!	to=135,141,180,50 tol=40
+MYHOME2/HS9E.STR	4-4	12,15,262,62	white	じゃあボクは{n}さきにかえってまってるヨ	So I'll go home{n}and wait for you!	
+MYHOME2/HS9E.STR	4-4	140,143,130,47	F8B2EC	わかった。{n}あとでいくわ!	Got it.{n}See you later!	to=135,141,180,50 tol=40
+MYHOME2/HS9E.STR	5-5	12,15,262,62	white	じゃあボクは{n}さきにかえってまってるヨ	So I'll go home{n}and wait for you!	
+MYHOME2/HS9E.STR	5-5	140,143,130,47	F8B9ED	わかった。{n}あとでいくわ!	Got it.{n}See you later!	to=135,141,180,50 tol=40
+MYHOME2/HS9E.STR	6-6	12,15,262,62	white	じゃあボクは{n}さきにかえってまってるヨ	So I'll go home{n}and wait for you!	
+MYHOME2/HS9E.STR	6-6	140,143,130,47	F8BFEF	わかった。{n}あとでいくわ!	Got it.{n}See you later!	to=135,141,180,50 tol=40
+MYHOME2/HS9E.STR	7-7	12,15,262,62	white	じゃあボクは{n}さきにかえってまってるヨ	So I'll go home{n}and wait for you!	
+MYHOME2/HS9E.STR	7-7	140,143,130,47	F8C5F0	わかった。{n}あとでいくわ!	Got it.{n}See you later!	to=135,141,180,50 tol=40
+MYHOME2/HS9E.STR	8-14	12,15,262,62	white	じゃあボクは{n}さきにかえってまってるヨ	So I'll go home{n}and wait for you!	ref=7
+MYHOME2/HS9E.STR	8-14	140,143,130,47	F8C5F0	わかった。{n}あとでいくわ!	Got it.{n}See you later!	to=135,141,180,50 tol=40 ref=7
+MYHOME2/HS9E.STR	16-59	48,74,224,90	purple	ママ!{n}みつけたよ!	Mom!{n}I found it!	ref=33
+MYHOME2/HS9E.STR	813-841	100,104,118,32	white	てがみ!?	A letter!?	ref=830
+MYHOME2/HS9E.STR	153-201	28,45,56,165	purple	あ{n}れ{n}?	H{n}U{n}H{n}?	ref=172 size=42
+# ママ!? title cards: text slides/tilts/zooms on a flat card; one row per frame, box = text bbox
+MYHOME2/HS9E.STR	287-287	135,40,50,164	9E45FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	288-288	141,40,50,164	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	289-289	146,40,51,164	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	290-290	152,40,50,164	9D45FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	291-291	158,40,50,164	9E45FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	292-292	164,40,50,164	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	293-293	169,40,51,164	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	294-294	175,40,50,164	A451FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	295-295	181,40,50,164	B06AFE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	296-296	187,40,50,164	BD82FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	297-297	193,40,49,164	CA9CFF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	298-298	198,40,50,164	ECBCFC	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=55
+MYHOME2/HS9E.STR	299-300	204,40,49,163	F858FC	マ{n}マ{n}!?	M{n}O{n}M{n}!?	tol=36 ref=299 pad=8
+MYHOME2/HS9E.STR	371-371	215,40,50,164	9E45FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	372-372	210,40,50,164	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	373-373	204,40,51,164	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	374-374	199,40,50,164	9E45FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	375-375	194,40,50,164	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	376-376	188,40,51,164	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	377-377	183,40,50,164	9E45FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	378-378	178,40,50,164	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	379-379	172,40,51,164	A351FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	380-380	167,40,50,164	B06AFE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	381-381	162,40,50,164	BD82FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	382-382	157,40,49,164	CA9CFF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	383-383	152,40,49,164	ECBCFC	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=55
+MYHOME2/HS9E.STR	384-385	146,40,49,163	F858FC	マ{n}マ{n}!?	M{n}O{n}M{n}!?	tol=36 ref=384 pad=8
+MYHOME2/HS9E.STR	417-417	127,65,67,175	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	418-418	129,64,63,171	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	419-419	130,62,59,168	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	420-420	132,61,54,164	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	421-421	134,59,50,161	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	422-422	133,57,49,159	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	423-423	132,55,50,156	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	424-424	130,53,52,153	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	425-425	129,51,53,150	A350FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	426-426	127,49,55,148	B16AFE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	427-427	126,47,56,145	BD82FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	428-428	125,45,57,141	CB9CFF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	429-429	123,43,59,138	ECBCFC	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=55
+MYHOME2/HS9E.STR	430-431	122,41,59,135	F858FC	マ{n}マ{n}!?	M{n}O{n}M{n}!?	tol=36 ref=430 pad=8
+MYHOME2/HS9E.STR	509-509	110,71,57,101	9D44FF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	510-510	111,69,57,105	9E44FF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	511-511	112,66,58,111	9D44FF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	512-512	113,64,59,115	9E44FF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	513-513	115,62,58,119	9D44FF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	514-514	116,60,59,124	9D44FF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	515-515	118,58,58,128	9D44FF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	516-516	119,55,59,133	9D44FF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	517-517	121,53,58,137	A350FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	518-518	123,51,57,141	B06AFE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	519-519	125,49,56,145	BD82FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	520-520	127,47,55,149	CA9CFF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	521-521	129,46,53,152	ECBCFC	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=55
+MYHOME2/HS9E.STR	522-523	131,44,52,155	F858FC	マ{n}マ{n}!?	M{n}O{n}M{n}!?	tol=36 ref=522 pad=8
+MYHOME2/HS9E.STR	564-564	152,85,56,69	9D45FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	565-565	152,85,56,69	9D45FF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	566-566	151,84,56,71	9D44FF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	567-567	150,82,57,75	9E44FF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	568-568	149,80,57,79	9E45FF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	569-569	148,78,58,84	9E44FF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	570-570	146,74,58,92	9D44FF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	571-571	145,70,57,100	9E44FF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	572-572	145,66,55,108	A450FF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	573-573	145,62,51,117	B16AFE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	574-574	146,58,44,126	BD82FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	575-575	142,52,46,138	CA9BFF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	576-576	130,46,62,152	ECBCFC	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=54
+MYHOME2/HS9E.STR	577-578	115,40,83,164	F858FC	マ{n}マ{n}!?	M{n}O{n}M{n}!?	tol=36 ref=577 pad=8
+MYHOME2/HS9E.STR	609-609	98,41,122,154	9D45FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	610-610	100,42,116,153	9D45FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	611-611	102,43,109,151	9D45FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	612-612	104,44,103,150	9D45FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	613-613	106,45,96,148	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	614-614	108,47,90,145	9D45FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	615-615	110,48,84,143	9D44FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	616-616	112,50,77,140	9D45FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	617-617	114,51,71,138	A351FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	618-618	116,53,65,135	B16AFE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	619-619	117,55,60,131	BD82FE	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	620-620	119,57,53,127	CA9BFF	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=60
+MYHOME2/HS9E.STR	621-621	121,59,47,123	ECBCFC	マ{n}マ{n}!?	M{n}O{n}M{n}!?	 tol=55
+MYHOME2/HS9E.STR	622-623	122,61,42,119	F858FC	マ{n}マ{n}!?	M{n}O{n}M{n}!?	tol=36 ref=622 pad=8
+# どこなの? card part: text slides left on a fading card
+MYHOME2/HS9E.STR	704-705	133,21,42,199	FCECFC	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=103,23,100,195 size=26 tol=44 ref=705 pad=8
+MYHOME2/HS9E.STR	706-706	130,21,43,199	CD9DFE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=101,23,100,195 size=26 tol=60
+MYHOME2/HS9E.STR	707-707	128,21,43,199	BF80FE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=99,23,100,195 size=26 tol=60
+MYHOME2/HS9E.STR	708-708	126,21,43,199	AF64FE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=97,23,100,195 size=26 tol=60
+MYHOME2/HS9E.STR	709-709	124,20,43,200	A247FE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=95,22,100,196 size=26 tol=60
+MYHOME2/HS9E.STR	710-710	122,20,43,200	952DFE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=93,22,100,196 size=26 tol=60
+MYHOME2/HS9E.STR	711-711	119,20,43,200	942CFE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=90,22,100,196 size=26 tol=60
+MYHOME2/HS9E.STR	712-712	117,20,44,200	942CFE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=88,22,100,196 size=26 tol=60
+MYHOME2/HS9E.STR	713-713	115,20,43,200	942BFE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=86,22,100,196 size=26 tol=60
+MYHOME2/HS9E.STR	714-714	113,20,43,200	942BFE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=84,22,100,196 size=26 tol=60
+MYHOME2/HS9E.STR	715-715	111,20,43,200	942BFE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=82,22,100,196 size=26 tol=60
+MYHOME2/HS9E.STR	716-716	109,20,43,200	942BFE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=80,22,100,196 size=26 tol=60
+MYHOME2/HS9E.STR	717-717	107,20,43,200	942CFE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=78,22,100,196 size=26 tol=60
+MYHOME2/HS9E.STR	718-718	105,20,43,200	942CFE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=76,22,100,196 size=26 tol=60
+MYHOME2/HS9E.STR	719-719	102,20,44,200	942CFE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=73,22,100,196 size=26 tol=60
+MYHOME2/HS9E.STR	720-720	100,20,44,200	942CFE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=71,22,100,196 size=26 tol=60
+MYHOME2/HS9E.STR	721-721	98,20,43,200	942CFE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=69,22,100,196 size=26 tol=60
+MYHOME2/HS9E.STR	722-722	96,20,43,200	942BFE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=67,22,100,196 size=26 tol=60
+MYHOME2/HS9E.STR	723-723	94,20,43,200	942BFE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=65,22,100,196 size=26 tol=60
+MYHOME2/HS9E.STR	724-724	92,20,43,200	942CFE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=63,22,100,196 size=26 tol=60
+MYHOME2/HS9E.STR	725-740	88,18,48,202	E628FF	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	ref=727 to=60,22,100,197 size=26 tol=45 pad=5
+MYHOME2/HS9E.STR	741-768	86,18,48,202	E628FF	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	ref=742 to=58,22,100,197 size=26 tol=45 pad=5
+# T0109: card shakes in behind a zigzag wipe (94-99, one row per frame, box shifted), then still (hold)
+T01/T0109.STR	100-111	36,33,192,50	blue	わたしたち{n}けっこんしました	The two of us{n}just got married!	hold ref=105 shadow size=22
+T01/T0109.STR	100-111	203,90,84,47	black	これからも{n}ヨロシク!	Be nice{n}to us!	hold ref=105 font=hand size=15 pad=3 tol=70 to=200,100,80,36
+T01/T0109.STR	100-111	34,167,262,46	404830	東京都新宿区大字便所字運子55{n}う*こ すすむ{n}モモヨ(旧姓う*ち)	55 Turd Lane, Loo Village, Shinjuku, Tokyo{n}Susumu P**p{n}Momoyo (née P**py)	hold ref=105 align=c font=hand to=34,167,262,46
+# T02 オハヨウ balloons: one row per frame, box = balloon body (inset until the text no longer joins the white background)
+T02/T0201.STR	3-3	185,71,58,54	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=181,67,66,62 pad=3 tol=130
+T02/T0201.STR	4-4	162,63,68,71	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=158,59,76,79 pad=3 tol=130
+T02/T0201.STR	5-5	170,56,64,87	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=166,52,72,95 pad=3 tol=130
+T02/T0201.STR	6-6	211,49,43,102	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,45,51,110 pad=3 tol=130
+T02/T0201.STR	7-7	245,45,27,110	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=241,41,35,118 pad=3 tol=130
+T02/T0201.STR	8-8	236,51,31,97	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=232,47,39,105 pad=3 tol=130
+T02/T0201.STR	9-9	210,61,45,75	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=206,57,53,83 pad=3 tol=130
+T02/T0201.STR	10-10	214,61,43,75	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=210,57,51,83 pad=3 tol=130
+T02/T0201.STR	11-11	228,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=224,53,43,92 pad=3 tol=130
+T02/T0201.STR	12-12	231,57,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=227,53,42,92 pad=3 tol=130
+T02/T0201.STR	13-13	230,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=226,53,43,92 pad=3 tol=90
+T02/T0201.STR	14-14	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	15-15	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	16-16	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	17-17	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	18-18	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	19-19	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	20-20	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	21-21	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	22-22	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	23-23	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	24-24	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	25-25	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	26-26	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	27-27	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	28-28	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	29-29	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	30-30	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	31-31	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	32-32	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	33-33	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	34-34	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	35-35	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	36-36	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	37-37	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	38-38	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	39-39	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	40-40	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	41-41	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	42-42	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	43-43	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	44-44	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	45-45	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	46-46	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	47-47	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	48-48	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	49-49	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	50-50	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	51-51	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	52-52	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	53-53	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0201.STR	54-54	229,57,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=225,53,43,92 pad=3 tol=90
+T02/T0202.STR	4-4	93,18,77,125	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=89,14,85,133 pad=3 tol=130
+T02/T0202.STR	5-5	101,16,70,129	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=97,12,78,137 pad=3 tol=130
+T02/T0202.STR	7-7	207,37,35,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=203,33,43,92 pad=3 tol=130
+T02/T0202.STR	8-8	220,39,30,80	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=216,35,38,88 pad=3 tol=130
+T02/T0202.STR	9-9	217,39,31,80	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=213,35,39,88 pad=3 tol=130
+T02/T0202.STR	10-10	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	11-11	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	12-12	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	13-13	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	14-14	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	15-15	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	16-16	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	17-17	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	18-18	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	19-19	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	20-20	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	21-21	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	22-22	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	23-23	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	24-24	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	25-25	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	26-26	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	27-27	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	28-28	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	29-29	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	30-30	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	31-31	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	32-32	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	33-33	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	34-34	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	35-35	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	36-36	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	37-37	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	38-38	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	39-39	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	40-40	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	41-41	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	42-42	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	43-43	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	44-44	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	45-45	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	46-46	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	47-47	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	48-48	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	49-49	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	50-50	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	51-51	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	52-52	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	53-53	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	54-54	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	55-55	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	56-56	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	57-57	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	58-58	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	59-59	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	60-60	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	61-61	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	62-62	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	63-63	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	64-64	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	65-65	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	66-66	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	67-67	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	68-68	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0202.STR	69-69	211,37,34,84	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=207,33,42,92 pad=3 tol=90
+T02/T0219.STR	6-6	97,11,98,218	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=91,5,110,230 pad=3 tol=130
+T02/T0219.STR	7-7	116,41,82,188	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=108,33,98,204 pad=3 tol=130
+T02/T0219.STR	8-8	117,38,82,191	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=109,30,98,207 pad=3 tol=130
+T02/T0219.STR	9-9	109,18,95,209	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=105,14,103,217 pad=3 tol=90
+T02/T0219.STR	10-10	109,14,95,208	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=105,10,103,216 pad=3 tol=90
+T02/T0219.STR	11-11	109,14,95,209	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=105,10,103,217 pad=3 tol=90
+T02/T0219.STR	12-12	109,15,95,209	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=105,11,103,217 pad=3 tol=90
+T02/T0219.STR	13-13	109,15,95,210	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=105,11,103,218 pad=3 tol=90
+T02/T0219.STR	14-14	109,15,95,210	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=105,11,103,218 pad=3 tol=90
+T02/T0219.STR	15-15	109,15,95,210	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=105,11,103,218 pad=3 tol=90
+T02/T0219.STR	16-16	109,15,95,210	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=105,11,103,218 pad=3 tol=90
+T02/T0219.STR	17-17	109,15,95,210	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=105,11,103,218 pad=3 tol=90
+T02/T0219.STR	18-18	109,15,95,210	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=105,11,103,218 pad=3 tol=90
+T02/T0219.STR	19-19	109,15,95,210	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=105,11,103,218 pad=3 tol=90
+T02/T0219.STR	20-20	109,56,95,169	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=105,52,103,177 pad=3 tol=90
+# T02 ハイ! bursts: one row per frame, box = white pixels enclosed by the pink burst
+T02/T0201.STR	32-32	71,34,27,27	B4FFFF	ハイ!	Hi!	to=71,34,27,27 pad=2 tol=30
+T02/T0201.STR	33-33	49,22,42,37	B4FFFF	ハイ!	Hi!	to=49,22,42,37 pad=2 tol=30
+T02/T0201.STR	34-34	59,21,44,34	B4FFFF	ハイ!	Hi!	to=59,21,44,34 pad=2 tol=30
+T02/T0201.STR	36-36	101,44,29,20	B4FFFF	ハイ!	Hi!	to=101,44,29,20 pad=2 tol=30
+T02/T0201.STR	37-37	114,57,38,15	B4FFFF	ハイ!	Hi!	to=114,57,38,15 pad=2 tol=30
+T02/T0201.STR	39-39	103,59,43,15	B4FFFF	ハイ!	Hi!	to=103,59,43,15 pad=2 tol=30
+T02/T0201.STR	40-40	94,51,49,21	B4FFFF	ハイ!	Hi!	to=94,51,49,21 pad=2 tol=30
+T02/T0201.STR	41-41	92,49,45,21	B4FFFF	ハイ!	Hi!	to=92,49,45,21 pad=2 tol=30
+T02/T0201.STR	42-42	93,48,45,20	B4FFFF	ハイ!	Hi!	to=93,48,45,20 pad=2 tol=30
+T02/T0201.STR	43-43	95,46,49,23	B4FFFF	ハイ!	Hi!	to=95,46,49,23 pad=2 tol=30
+T02/T0201.STR	44-44	96,46,49,23	B4FFFF	ハイ!	Hi!	to=96,46,49,23 pad=2 tol=30
+T02/T0201.STR	45-45	96,46,49,23	B4FFFF	ハイ!	Hi!	to=96,46,49,23 pad=2 tol=30
+T02/T0201.STR	46-46	96,46,49,23	B4FFFF	ハイ!	Hi!	to=96,46,49,23 pad=2 tol=30
+T02/T0201.STR	47-47	96,46,49,23	B4FFFF	ハイ!	Hi!	to=96,46,49,23 pad=2 tol=30
+T02/T0201.STR	48-48	96,46,49,23	B4FFFF	ハイ!	Hi!	to=96,46,49,23 pad=2 tol=30
+T02/T0201.STR	49-49	96,46,49,23	B4FFFF	ハイ!	Hi!	to=96,46,49,23 pad=2 tol=30
+T02/T0201.STR	50-50	96,46,49,23	B4FFFF	ハイ!	Hi!	to=96,46,49,23 pad=2 tol=30
+T02/T0201.STR	51-51	96,46,49,23	B4FFFF	ハイ!	Hi!	to=96,46,49,23 pad=2 tol=30
+T02/T0201.STR	52-52	96,46,49,23	B4FFFF	ハイ!	Hi!	to=96,46,49,23 pad=2 tol=30
+T02/T0201.STR	53-53	96,46,49,23	B4FFFF	ハイ!	Hi!	to=96,46,49,23 pad=2 tol=30
+T02/T0201.STR	54-54	96,46,49,23	B4FFFF	ハイ!	Hi!	to=96,46,49,23 pad=2 tol=30
+T02/T0202.STR	18-18	97,103,25,14	B4FFFF	ハイ!	Hi!	to=97,103,25,14 pad=2 tol=30
+T02/T0202.STR	19-19	58,64,105,46	B4FFFF	ハイ!	Hi!	to=58,64,105,46 pad=2 tol=30
+T02/T0202.STR	20-20	61,53,93,44	B4FFFF	ハイ!	Hi!	to=61,53,93,44 pad=2 tol=30
+T02/T0202.STR	21-21	77,62,53,25	B4FFFF	ハイ!	Hi!	to=77,62,53,25 pad=2 tol=30
+T02/T0202.STR	22-22	84,71,35,15	B4FFFF	ハイ!	Hi!	to=84,71,35,15 pad=2 tol=30
+T02/T0202.STR	23-23	83,69,37,18	B4FFFF	ハイ!	Hi!	to=83,69,37,18 pad=2 tol=30
+T02/T0202.STR	24-24	84,70,34,15	B4FFFF	ハイ!	Hi!	to=84,70,34,15 pad=2 tol=30
+T02/T0202.STR	25-25	82,68,38,18	B4FFFF	ハイ!	Hi!	to=82,68,38,18 pad=2 tol=30
+T02/T0202.STR	26-26	81,67,40,19	B4FFFF	ハイ!	Hi!	to=81,67,40,19 pad=2 tol=30
+T02/T0202.STR	27-27	81,67,40,18	B4FFFF	ハイ!	Hi!	to=81,67,40,18 pad=2 tol=30
+T02/T0202.STR	28-28	80,66,42,18	B4FFFF	ハイ!	Hi!	to=80,66,42,18 pad=2 tol=30
+T02/T0202.STR	29-29	79,65,44,19	B4FFFF	ハイ!	Hi!	to=79,65,44,19 pad=2 tol=30
+T02/T0202.STR	30-30	78,64,46,20	B4FFFF	ハイ!	Hi!	to=78,64,46,20 pad=2 tol=30
+T02/T0202.STR	31-31	76,61,51,24	B4FFFF	ハイ!	Hi!	to=76,61,51,24 pad=2 tol=30
+T02/T0202.STR	32-32	77,61,49,22	B4FFFF	ハイ!	Hi!	to=77,61,49,22 pad=2 tol=30
+T02/T0202.STR	33-33	76,59,51,24	B4FFFF	ハイ!	Hi!	to=76,59,51,24 pad=2 tol=30
+T02/T0202.STR	34-34	76,58,52,25	B4FFFF	ハイ!	Hi!	to=76,58,52,25 pad=2 tol=30
+T02/T0202.STR	35-35	76,58,52,25	B4FFFF	ハイ!	Hi!	to=76,58,52,25 pad=2 tol=30
+T02/T0202.STR	36-36	76,58,52,25	B4FFFF	ハイ!	Hi!	to=76,58,52,25 pad=2 tol=30
+T02/T0202.STR	38-38	54,58,57,29	B4FFFF	ハイ!	Hi!	to=54,58,57,29 pad=2 tol=30
+T02/T0202.STR	39-39	53,81,52,24	B4FFFF	ハイ!	Hi!	to=53,81,52,24 pad=2 tol=30
+T02/T0202.STR	41-41	54,57,52,18	B4FFFF	ハイ!	Hi!	to=54,57,52,18 pad=2 tol=30
+# T0204 ぶっ: one row per frame, box = pink text bbox
+T02/T0204.STR	21-21	102,124,60,37	EB3F78	ぶっ	Pfft!	outline=none size=18
+T02/T0204.STR	22-22	75,122,89,72	F52E87	ぶっ	Pfft!	outline=none size=28
+T02/T0204.STR	23-23	67,119,99,78	E61579	ぶっ	Pfft!	outline=none size=31
+T02/T0204.STR	24-24	67,124,102,70	F01C83	ぶっ	Pfft!	outline=none size=32
+T02/T0204.STR	25-25	69,126,101,59	F01984	ぶっ	Pfft!	outline=none size=31
+T02/T0204.STR	26-26	73,120,97,66	F81B88	ぶっ	Pfft!	outline=none size=31
+T02/T0204.STR	27-27	79,111,90,68	F51C87	ぶっ	Pfft!	outline=none size=28
+T02/T0204.STR	28-28	76,102,91,62	EF177C	ぶっ	Pfft!	outline=none size=28
+T02/T0204.STR	29-29	73,93,96,59	F31A83	ぶっ	Pfft!	outline=none size=30
+T02/T0204.STR	30-30	72,87,95,59	F5168D	ぶっ	Pfft!	outline=none size=30
+T02/T0204.STR	31-31	67,84,98,57	F11681	ぶっ	Pfft!	outline=none size=30
+T02/T0204.STR	32-32	65,82,101,63	F1178B	ぶっ	Pfft!	outline=none size=32
+T02/T0204.STR	33-33	65,80,97,69	F51583	ぶっ	Pfft!	outline=none size=31
+T02/T0204.STR	34-34	67,72,97,74	F41481	ぶっ	Pfft!	outline=none size=31
+T02/T0204.STR	35-35	69,68,95,74	F7178A	ぶっ	Pfft!	outline=none size=30
+T02/T0204.STR	36-36	71,67,94,71	EF1789	ぶっ	Pfft!	outline=none size=30
+T02/T0204.STR	37-37	72,63,97,67	F71586	ぶっ	Pfft!	outline=none size=31
+T02/T0204.STR	38-38	74,59,100,64	F31887	ぶっ	Pfft!	outline=none size=32
+T02/T0204.STR	39-39	78,55,95,63	EF167E	ぶっ	Pfft!	outline=none size=30
+T02/T0204.STR	40-40	79,51,98,56	F7158B	ぶっ	Pfft!	outline=none size=29
+T02/T0204.STR	41-41	81,45,98,58	EE1A7D	ぶっ	Pfft!	outline=none size=30
+T02/T0204.STR	42-42	86,37,95,63	F21984	ぶっ	Pfft!	outline=none size=30
+T02/T0204.STR	43-43	88,35,97,58	F31687	ぶっ	Pfft!	outline=none size=30
+T02/T0204.STR	44-44	91,29,94,62	F41E86	ぶっ	Pfft!	outline=none size=30
+T02/T0204.STR	45-45	97,20,90,66	E81577	ぶっ	Pfft!	outline=none size=28
+T02/T0204.STR	46-46	95,14,97,60	F51788	ぶっ	Pfft!	outline=none size=31
+T02/T0204.STR	47-47	102,6,94,62	F61C86	ぶっ	Pfft!	outline=none size=30
+T02/T0204.STR	48-48	106,1,95,62	F51C84	ぶっ	Pfft!	outline=none size=30
+T02/T0204.STR	49-49	107,0,100,51	F91A94	ぶっ	Pfft!	outline=none size=32 valign=b
+T02/T0204.STR	50-50	113,0,97,44	EE307D	ぶっ	Pfft!	outline=none size=31 valign=b
+T02/T0204.STR	51-51	119,0,96,39	F11986	ぶっ	Pfft!	outline=none size=30 valign=b
+T02/T0204.STR	52-52	118,0,100,25	F31886	ぶっ	Pfft!	outline=none size=32 valign=b
+T02/T0204.STR	53-53	125,0,94,17	E63275	ぶっ	Pfft!	outline=none size=30 valign=b
+T02/T0204.STR	54-54	126,0,97,12	F51B88	ぶっ	Pfft!	outline=none size=31 valign=b
+T04/T0405.STR	17-89	0,0,320,240	5a3c9a	冷やし中華	-	move pad=10 tol=110
+T04/T0405.STR	17-89	0,0,320,240	70e0e8	冷やし中華	COLD{n}NOODLES	move pad=6 tol=80 outline=202040 to=30,45,260,150
+T04/T0406.STR	17-89	0,0,320,240	5a3c9a	冷やし中華	-	move pad=10 tol=110
+T04/T0406.STR	17-89	0,0,320,240	70e0e8	冷やし中華	COLD{n}NOODLES	move pad=6 tol=80 outline=202040 to=30,45,260,150
+T04/T0411.STR	0-19	95,76,34,116	801018	ウ{n}ル{n}ト{n}ラ	U{n}L{n}T{n}R{n}A	move tol=130 pad=4 outline=none align=c
+T04/T0411.STR	20-21	98,60,36,125	801018	ウ{n}ル{n}ト{n}ラ	U{n}L{n}T{n}R{n}A	move tol=130 pad=4 outline=none align=c
+T04/T0411.STR	22-24	108,35,40,128	801018	ウ{n}ル{n}ト{n}ラ	U{n}L{n}T{n}R{n}A	move tol=130 pad=4 outline=none align=c
+T04/T0411.STR	25-25	105,25,60,150	b03030	ウルトラ	-	move tol=70 pad=4 outline=none align=c
+T10/T1001.STR	88-103	58,72,195,74	white	うんどうかい	SPORTS DAY	hold ref=95 pad=10 outline=c01010 size=42
+T10/T1001.STR	88-103	70,170,115,25	202020	うんどうかい	-	hold ref=95 pad=2 outline=none
+T10/T1012.STR	0-69	81,145,34,20	black	めん	HEAD	ref=35 tol=70 outline=none
+T10/T1012.STR	0-69	205,145,34,20	black	どう	BODY	ref=35 tol=70 outline=none
+T11/T1114.STR	0-79	225,100,20,104	black	忍法しずまん	Ninja{n}Art:{n}Never{n}Sink	ref=40 tol=55 pad=2 outline=none to=217,102,33,100 valign=c
+T11/T1125.STR	40-67	55,50,32,85	7020b0	ト{n}イ{n}レ	W{n}C	ref=55 tol=90 pad=5 to=52,55,40,75 align=c
+T11/T1125.STR	68-90	40,25,75,125	7020b0	ト{n}イ{n}レ	W{n}C	move tol=90 pad=5 align=c
+T11/T1125.STR	91-109	44,30,64,112	7020b0	ト{n}イ{n}レ	W{n}C	ref=100 tol=90 pad=5 to=48,35,56,95 align=c
+T14/T1403.STR	55-69	90,95,42,40	301808	せが	SONNY BUN	ref=62 tol=35 pad=4 outline=none to=86,96,136,44
+T14/T1403.STR	55-69	125,100,40,35	301808	れ	-	ref=62 tol=35 pad=4 outline=none
+T14/T1403.STR	55-69	165,105,50,35	301808	ぱん	-	ref=62 tol=35 pad=4 outline=none
+T15/T1503.STR	27-69	120,15,170,70	0000f0	セーッフ!	-	move tol=90 pad=3
+T15/T1503.STR	27-69	120,15,170,70	00f0c8	セーッフ!	SAAAFE!	move tol=90 pad=3 outline=0000e0
+T15/T1512.STR	0-14	216,96,44,88	black	王{n}将	KING	move tol=55 pad=3 outline=none align=c valign=c
+T15/T1512.STR	15-21	204,76,52,94	black	王{n}将	KING	move tol=55 pad=3 outline=none align=c valign=c
+T15/T1512.STR	28-44	135,55,90,85	black	王将	KING	move tol=70 pad=3 outline=none align=c valign=c
+T15/T1512.STR	53-89	60,80,86,108	black	王将	KING	move tol=70 pad=3 outline=none to=58,105,90,50 align=c
+T15/T1523.STR	16-16	72,50,46,16	f8f000	ほいしょ!	Heave-ho!	move tol=90 pad=4 outline=3030a0
+T15/T1523.STR	17-17	62,45,66,30	f8f000	ほいしょ!	Heave-ho!	move tol=90 pad=4 outline=3030a0
+T15/T1523.STR	18-18	54,40,82,30	f8f000	ほいしょ!	Heave-ho!	move tol=90 pad=4 outline=3030a0
+T15/T1523.STR	19-23	50,38,90,44	f8f000	ほいしょ!	Heave-ho!	ref=21 tol=90 pad=4 outline=3030a0
+T15/T1523.STR	24-25	50,40,92,34	f8f000	ほいしょ!	Heave-ho!	move tol=90 pad=4 outline=3030a0
+T15/T1523.STR	26-26	50,40,92,34	f8f000	ほいしょ!	Heave-ho!	ref=25 tol=90 pad=4 outline=3030a0
+T16/T1601.STR	none
+T16/T1605.STR	5-14	143,166,28,40	black	飛車	Rook	ref=10 size=10
+T16/T1607.STR	4-11	44,50,36,36	white	強	HI	ref=7
+T16/T1607.STR	14-21	44,50,36,36	white	強	HI	ref=17
+T16/T1607.STR	24-31	44,50,36,36	white	強	HI	ref=27
+T16/T1607.STR	34-41	46,92,32,30	white	弱	LO	ref=37 tol=120
+T16/T1607.STR	44-51	46,92,32,30	white	弱	LO	ref=47 tol=120
+T16/T1607.STR	54-61	46,92,32,30	white	弱	LO	ref=57 tol=120
+T16/T1607.STR	64-71	48,133,28,28	white	半	MID	ref=67
+T16/T1607.STR	74-81	48,133,28,28	white	半	MID	ref=77
+T16/T1607.STR	84-91	48,133,28,28	white	半	MID	ref=87
+T16/T1611.STR	none
+T16/T1613.STR	none
+T17/T1705.STR	none
+T17/T1710.STR	24-38	112,15,95,222	pink	グラフいく？	WANNA{n}GO{n}CG?	hold ref=30 tol=110 pad=4 to=90,40,140,160 align=c valign=c size=28 outline=000000
+T17/T1710.STR	55-69	112,15,95,222	purple	うん いく！	YEAH,{n}LET'S{n}GO!	hold ref=62 tol=110 pad=4 to=90,40,140,160 align=c valign=c size=28 outline=000000
+T17/T1727.STR	none
+T18/T1802.STR	none
+T18/T1811.STR	none
+T18/T1827.STR	none
+T19/T1901.STR	59-75	232,32,42,128	CCCCCC	びじょの	THE{n}BEAST	ref=66 to=212,105,106,56 size=26 align=c
+T19/T1901.STR	59-75	50,80,42,130	CCCCCC	やじゅう	BEAUTY	ref=66 to=0,118,100,30 size=26 align=c
+T19/T1901.STR	59-75	100,22,75,35	white	んがー	RAWR	ref=66 size=16 font=hand
+T19/T1902.STR	none
+T19/T1907.STR	none
+T19/T1908.STR	none
+T19/T1909.STR	none
+T19/T1910.STR	none
+T19/T1911.STR	none
+T19/T1912.STR	none
+T20/T2001.STR	none
+T20/T2003.STR	62-74	15,140,290,90	F07030	どうなることか？	WHAT'S NEXT?	move align=c outline=401808
+T20/T2003.STR	75-94	15,140,290,90	F07030	どうなることか？	WHAT'S NEXT?	hold ref=80 align=c outline=401808
+T20/T2012.STR	62-74	10,140,300,95	F07030	どうなることか？	WHAT'S NEXT?	move align=c outline=401808
+T20/T2012.STR	75-94	10,140,300,95	F07030	どうなることか？	WHAT'S NEXT?	hold ref=80 align=c outline=401808
+T20/T2014.STR	none
+T20/T2021.STR	62-74	30,15,260,78	F07030	どうなることか？	WHAT'S NEXT?	move align=c outline=401808 pad=2
+T20/T2021.STR	75-94	30,15,260,78	F07030	どうなることか？	WHAT'S NEXT?	hold ref=80 align=c outline=401808 pad=2
+T21/T2101.STR	57-79	186,100,12,80	F0C000	いくもう	G{n}R{n}O{n}W	ref=65 tol=40 align=c size=10 pad=1 to=184,110,16,70
+T21/T2103.STR	0-64	140,90,35,95	F0C000	いくもう	G{n}R{n}O{n}W	move tol=50 align=c
+T21/T2104.STR	0-40	230,133,27,82	F0C000	いくもう	G{n}R{n}O{n}W	ref=20 tol=50 align=c
+T21/T2105.STR	0-54	150,119,14,50	F0C000	いくもう	G{n}R{n}O{n}W	ref=27 tol=50 align=c size=10 pad=1 to=149,119,16,48
+T21/T2106.STR	0-56	177,143,20,60	F0C000	いくもう	G{n}R{n}O{n}W	ref=28 tol=50 align=c
+T21/T2111.STR	none
+T21/T2116.STR	none
+T21/T2117.STR	none
+T21/T2118.STR	none
+T22/T2202.STR	none
+T22/T2203.STR	none
+T22/T2204.STR	none
+T22/T2205.STR	none
+T22/T2206.STR	none
+T22/T2211.STR	none
+T22/T2212.STR	none
+T23/T2301.STR	none
+T23/T2302.STR	none
+T23/T2303.STR	0-9	40,130,240,90	000000	ぼう	-	move
+T23/T2303.STR	0-9	40,130,240,90	green	ぼう	STICK	move align=c outline=000000
+T23/T2303.STR	25-35	30,140,260,85	000000	いぬ	-	move
+T23/T2303.STR	25-35	30,140,260,85	00F0F8	いぬ	DOG	move align=c outline=000000
+T23/T2305.STR	none
+T18/T1801.STR	0-17	70,80,195,140	C00000	あけるな！{n}みちゃダメ！	DON'T OPEN!{n}NO PEEKING!	ref=10 tol=38 size=20 align=c
+T18/T1801.STR	18-30	60,80,215,160	C00000	あけるな！{n}みちゃダメ！	DON'T OPEN!{n}NO PEEKING!	move tol=38 size=20 align=c
+T18/T1804.STR	0-17	70,80,195,140	C00000	あけるな！{n}みちゃダメ！	DON'T OPEN!{n}NO PEEKING!	ref=10 tol=38 size=20 align=c
+T18/T1804.STR	18-30	60,80,215,160	C00000	あけるな！{n}みちゃダメ！	DON'T OPEN!{n}NO PEEKING!	move tol=38 size=20 align=c
+T18/T1810.STR	0-17	70,80,195,140	C00000	あけるな！{n}みちゃダメ！	DON'T OPEN!{n}NO PEEKING!	ref=10 tol=38 size=20 align=c
+T18/T1810.STR	18-30	60,80,215,160	C00000	あけるな！{n}みちゃダメ！	DON'T OPEN!{n}NO PEEKING!	move tol=38 size=20 align=c
+T18/T1813.STR	0-17	70,80,195,140	C00000	あけるな！{n}みちゃダメ！	DON'T OPEN!{n}NO PEEKING!	ref=10 tol=38 size=20 align=c
+T18/T1813.STR	18-30	60,80,215,160	C00000	あけるな！{n}みちゃダメ！	DON'T OPEN!{n}NO PEEKING!	move tol=38 size=20 align=c
+T18/T1819.STR	0-17	70,80,195,140	C00000	あけるな！{n}みちゃダメ！	DON'T OPEN!{n}NO PEEKING!	ref=10 tol=38 size=20 align=c
+T18/T1819.STR	18-30	60,80,215,160	C00000	あけるな！{n}みちゃダメ！	DON'T OPEN!{n}NO PEEKING!	move tol=38 size=20 align=c
+T18/T1822.STR	0-17	70,80,195,140	C00000	あけるな！{n}みちゃダメ！	DON'T OPEN!{n}NO PEEKING!	ref=10 tol=38 size=20 align=c
+T18/T1822.STR	18-30	60,80,215,160	C00000	あけるな！{n}みちゃダメ！	DON'T OPEN!{n}NO PEEKING!	move tol=38 size=20 align=c
+T23/T2309.STR	57-69	124,58,28,86	red	目玉商品	EYE-{n}POP-{n}PING{n}DEAL	ref=66 align=c to=123,58,30,86
+T23/T2311.STR	none
+T24/T2413.STR	none
+T24/T2414.STR	none
+T25/T2507.STR	none
+T25/T2512.STR	none
+T25/T2515.STR	none
+T25/T2518.STR	none
+T26/T2605.STR	none
+T27/T2710.STR	none
+T27/T2711.STR	none
+T27/T2713.STR	none
+T28/T2801.STR	none
+T28/T2802.STR	none
+T28/T2804.STR	none
+T28/T2805.STR	none
+T28/T2806.STR	none
+T28/T2807.STR	none
+T28/T2812.STR	none
+T29/T2901.STR	none
+T29/T2902.STR	none
+T29/T2903.STR	none
+T29/T2904.STR	none
+T29/T2905.STR	none
+T29/T2906.STR	none
+T30/T3001.STR	none
+T30/T3004.STR	none
+T30/T3005.STR	none
+T30/T3006.STR	none
+T31/T3101.STR	none
+T31/T3102.STR	none
+T31/T3103.STR	none
+T31/T3104.STR	none
+T31/T3105.STR	none
+T31/T3106.STR	none
+T31/T3107.STR	none
+T31/T3108.STR	none
+T32/T3201.STR	none
+T32/T3203.STR	none
+T25/T2510.STR	0	97,31,171,49	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	1	113,34,131,48	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	2	93,51,149,19	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	3	90,47,162,27	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	4	88,47,159,30	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	5	86,49,156,27	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	6	87,47,147,37	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	7	82,55,136,21	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	8	83,49,142,36	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	9	78,60,146,16	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	10	76,60,144,18	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	11	85,59,119,21	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	12	83,58,116,25	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	13	92,56,90,37	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	14	68,63,131,24	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	15	63,68,100,14	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	16	72,65,111,21	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	17	62,66,120,20	white	もみあげ	SIDEBURNS	move tol=60
+T25/T2510.STR	18	57,67,127,18	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	19	54,68,126,16	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	20	55,64,119,24	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	21	50,69,124,15	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	22	48,68,123,19	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	23	47,64,118,26	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	30	27,60,124,30	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	30	160,58,124,30	ff28ff	おみあげ	SIDEVENIRS	move tol=70
+T25/T2510.STR	31	33,58,112,30	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	31	160,58,124,30	ff28ff	おみあげ	SIDEVENIRS	move tol=70
+T25/T2510.STR	32	36,58,106,30	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	32	160,58,124,30	ff28ff	おみあげ	SIDEVENIRS	move tol=70
+T25/T2510.STR	33	36,58,116,32	white	もみあげ	SIDEBURNS	move tol=90
+T25/T2510.STR	33	162,56,126,32	ff28ff	おみあげ	SIDEVENIRS	move tol=70
+T25/T2510.STR	34-50	33,62,122,26	white	もみあげ	SIDEBURNS	ref=40 tol=90
+T25/T2510.STR	34-50	162,60,128,26	ff28ff	おみあげ	SIDEVENIRS	ref=40 tol=70 pad=5
+T25/T2513.STR	0	38,11,244,48	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	1	38,11,244,48	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	2	38,11,244,48	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	3	38,11,244,48	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	4	38,11,244,48	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	5	42,20,235,47	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	6	77,58,165,18	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	8	106,108,108,25	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	9	84,125,152,26	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	10	95,130,130,30	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	11	87,131,147,30	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	12	87,129,147,30	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	12	108,0,104,14	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	13	108,10,104,13	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	13	86,124,149,30	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	14	110,22,100,10	ffdcdc	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	14	85,122,150,30	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	15	95,130,130,30	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	16	98,117,125,15	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	19	111,37,93,11	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	19	103,125,114,24	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	20	117,41,86,7	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	20	98,131,124,17	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	21	113,43,94,7	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	21	98,131,124,17	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	22	111,37,93,11	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	22	103,125,114,24	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	23	115,40,90,15	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	23	107,126,106,13	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	24	113,43,94,7	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	24	107,126,106,13	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	25	127,40,66,15	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	25	107,126,106,13	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	26	119,40,82,14	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	26	111,118,98,20	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	27	120,39,77,15	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	27	114,118,91,11	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	28	119,40,82,14	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	28	121,124,78,13	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	29	122,39,76,13	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	29	116,112,88,18	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	30	119,40,82,14	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	30	116,112,88,18	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	31	122,39,70,13	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	31	116,112,88,18	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	32	119,40,82,14	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	32	116,112,88,18	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	33	119,40,82,14	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	33	116,112,88,18	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	34	119,40,82,14	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	34	116,112,88,18	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	35	122,39,70,13	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	35	116,112,88,18	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	36	122,39,76,13	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	36	116,112,88,18	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	37	122,39,76,13	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	37	116,112,88,18	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	38	122,39,76,13	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	38	116,112,88,18	ffc8c8	もみあげ	SIDEBURNS	move tol=90
+T25/T2513.STR	39	122,39,76,13	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2513.STR	39	116,112,88,18	white	もみあげ	SIDEBURNS	move tol=80
+T25/T2516.STR	0-8	130,70,102,30	50c8ff	かりあげ	BUZZ CUTS	ref=2
+T26/T2604.STR	18	127,38,37,83	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	19	123,37,41,83	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	20	122,35,44,85	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	21	115,26,55,95	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	22	112,13,63,108	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	23	115,0,65,123	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	24	125,10,60,114	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	25	133,8,58,117	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	26	140,10,59,116	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	27	140,1,60,127	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	28	138,0,60,138	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	29	136,0,60,142	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	30	134,0,56,146	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	31	132,9,51,143	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	32	130,26,46,132	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	33	128,40,43,124	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	34	126,49,44,120	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	35	122,53,49,122	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	36	119,54,54,127	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	37	117,53,58,134	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	38	114,50,62,143	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	39	113,48,67,151	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	40	115,50,67,152	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	41	121,56,68,146	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	42	131,64,63,137	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	43	140,73,55,127	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	44	141,82,53,109	ff001e	い{n}ず{n}み{n}〜	I{n}Z{n}U{n}M{n}I{n}~	move tol=70 align=c pad=4
+T26/T2604.STR	45	141,92,50,104	ff001e	い{n}ず{n}み	I{n}Z{n}U{n}M{n}I	move tol=70 align=c pad=4
+T26/T2604.STR	46	141,101,46,93	ff001e	い{n}ず{n}み	I{n}Z{n}U{n}M{n}I	move tol=70 align=c pad=4
+T26/T2604.STR	47	146,109,37,84	ff001e	い{n}ず{n}み	I{n}Z{n}U{n}M{n}I	move tol=70 align=c pad=4
+T26/T2604.STR	48	146,117,33,75	ff001e	い{n}ず	I{n}Z{n}U	move tol=70 align=c pad=4
+T26/T2604.STR	49	145,124,31,68	ff001e	い{n}ず	I{n}Z{n}U	move tol=70 align=c pad=4
+T26/T2604.STR	50	143,130,29,62	ff001e	い{n}ず	I{n}Z{n}U	move tol=70 align=c pad=4
+T26/T2604.STR	51	141,136,28,59	ff001e	い{n}ず	I{n}Z{n}U	move tol=70 align=c pad=4
+T26/T2604.STR	52	140,142,26,57	ff001e	い{n}ず	I{n}Z{n}U	move tol=70 align=c pad=4
+T26/T2604.STR	53	138,151,26,52	ff001e	い{n}ず	I{n}Z{n}U	move tol=70 align=c pad=4
+T26/T2604.STR	54	136,161,28,48	ff001e	い{n}ず	I{n}Z{n}U	move tol=70 align=c pad=4
+T26/T2604.STR	55	134,174,26,33	ff001e	い{n}ず	I{n}Z{n}U	move tol=70 align=c pad=4
+T26/T2604.STR	56	137,188,25,27	ff001e	い{n}ず	I{n}Z{n}U	move tol=70 align=c pad=4
+T27/T2716.STR	0	102,30,114,42	ff28ff	1リットル{n}きょうそう	1-LITER{n}CHUG-OFF	move tol=80
+T27/T2716.STR	1	102,30,114,42	ff28ff	1リットル{n}きょうそう	1-LITER{n}CHUG-OFF	move tol=80
+T27/T2716.STR	2	102,30,114,42	ff28ff	1リットル{n}きょうそう	1-LITER{n}CHUG-OFF	move tol=80
+T27/T2716.STR	3	102,30,114,42	ff28ff	1リットル{n}きょうそう	1-LITER{n}CHUG-OFF	move tol=80
+T27/T2716.STR	4	102,30,114,42	ff28ff	1リットル{n}きょうそう	1-LITER{n}CHUG-OFF	move tol=80
+T27/T2716.STR	5	102,30,114,42	ff28ff	1リットル{n}きょうそう	1-LITER{n}CHUG-OFF	move tol=80
+T27/T2716.STR	6	102,30,114,42	ff28ff	1リットル{n}きょうそう	1-LITER{n}CHUG-OFF	move tol=80
+T27/T2716.STR	7	102,30,114,42	ff28ff	1リットル{n}きょうそう	1-LITER{n}CHUG-OFF	move tol=80
+T27/T2716.STR	8	102,30,114,42	ff28ff	1リットル{n}きょうそう	1-LITER{n}CHUG-OFF	move tol=80
+T27/T2716.STR	9	102,30,114,42	ff28ff	1リットル{n}きょうそう	1-LITER{n}CHUG-OFF	move tol=80
+T27/T2716.STR	10	102,30,114,42	ff28ff	1リットル{n}きょうそう	1-LITER{n}CHUG-OFF	move tol=80
+T27/T2716.STR	11	102,38,116,44	ff28ff	1リットル{n}きょうそう	1-LITER{n}CHUG-OFF	move tol=80
+T27/T2716.STR	12	102,38,116,44	ff28ff	1リットル{n}きょうそう	1-LITER{n}CHUG-OFF	move tol=80
+T27/T2716.STR	13	102,38,116,44	ff28ff	1リットル{n}きょうそう	1-LITER{n}CHUG-OFF	move tol=80
+T27/T2716.STR	14	102,38,116,44	ff28ff	1リットル{n}きょうそう	1-LITER{n}CHUG-OFF	move tol=80
+T27/T2716.STR	15-59	100,38,120,46	ff28ff	1リットル{n}きょうそう	1-LITER{n}CHUG-OFF	ref=30 tol=80
+T27/T2716.STR	60-74	100,38,120,46	ff28ff	1リットル{n}きょうそう	1-LITER{n}CHUG-OFF	ref=30 tol=80 to=114,38,108,46
+T27/T2722.STR	33-48	112,148,95,48	white	まだ?	Done yet?	ref=40 tol=90 to=90,150,140,40 size=26
+T27/T2722.STR	61	108,145,100,50	ff60ff	まだ。	Not yet.	ref=63 tol=90 pad=5 to=90,150,140,40 size=26
+T27/T2722.STR	62-74	105,140,105,55	ff60ff	まだ。	Not yet.	move tol=90 pad=5 size=26
+T27/T2722.STR	75-76	108,145,100,50	ff60ff	まだ。	Not yet.	ref=74 tol=90 pad=5 to=90,150,140,40 size=26
+T30/T3002.STR	0	50,116,110,28	white	ブルガリア	BULGARIA	move tol=60
+T30/T3002.STR	1	50,116,110,28	white	ブルガリア	BULGARIA	move tol=60
+T30/T3002.STR	2	72,115,102,30	c8ccff	ブルガリア	BULGARIA	move tol=70
+T30/T3002.STR	3	83,115,98,29	c8ccff	ブルガリア	BULGARIA	move tol=70
+T30/T3002.STR	4	83,115,98,29	white	ブルガリア	BULGARIA	move tol=60
+T30/T3002.STR	5	105,114,90,28	c8ccff	ブルガリア	BULGARIA	move tol=70
+T30/T3002.STR	6	115,113,76,28	white	ブルガリア	BULGARIA	move tol=60
+T30/T3002.STR	7	125,120,80,12	c8ccff	ブルガリア	BULGARIA	move tol=70
+T30/T3002.STR	8	135,113,75,24	c8ccff	ブルガリア	BULGARIA	move tol=70
+T30/T3002.STR	9	141,113,72,23	white	ブルガリア	BULGARIA	move tol=60
+T30/T3002.STR	10	147,113,70,22	white	ブルガリア	BULGARIA	move tol=60
+T30/T3002.STR	11	153,113,67,21	white	ブルガリア	BULGARIA	move tol=60
+T30/T3002.STR	12	160,111,65,24	c8ccff	ブルガリア	BULGARIA	move tol=70
+T30/T3002.STR	13	163,113,61,19	c8ccff	ブルガリア	BULGARIA	move tol=70
+T30/T3002.STR	14	167,113,57,18	c8ccff	ブルガリア	BULGARIA	move tol=70
+T30/T3002.STR	15	171,113,53,17	c8ccff	ブルガリア	BULGARIA	move tol=70
+T30/T3002.STR	16	171,113,53,17	white	ブルガリア	BULGARIA	move tol=60
+T30/T3002.STR	17	176,113,46,15	c8ccff	ブルガリア	BULGARIA	move tol=70
+T30/T3002.STR	18	177,113,42,14	c8ccff	ブルガリア	BULGARIA	move tol=70
+T30/T3002.STR	19	178,113,38,13	c8ccff	ブルガリア	BULGARIA	move tol=70
+T30/T3002.STR	20	180,114,35,12	c8ccff	ブルガリア	BULGARIA	move tol=70
+T30/T3002.STR	35-79	55,183,220,28	black	ブルガリア行きは、欠航です。	All flights to Bulgaria are canceled.	ref=40 to=20,183,280,28
+T30/T3002.STR	35-79	190,180,50,10	505050	けっこう	-	ref=40 tol=80 pad=2
+T30/T3003.STR	0-27	44,36,232,30	white	けっこうたぶがに・・・?	Kinda-crabby...?	ref=10 tol=60 pad=4 outline=6e6e78 shadow
+T30/T3003.STR	29	44,36,232,26	white	けっこうたぶがに・・・?	Kinda-crabby...?	move tol=60 pad=4 outline=6e6e78 shadow
+T30/T3003.STR	30	39,27,232,34	white	けっこうたぶがに・・・?	Kinda-crabby...?	move tol=60 pad=4 outline=6e6e78 shadow
+T30/T3003.STR	34	43,36,232,28	white	けっこうたぶがに・・・?	Kinda-crabby...?	move tol=60 pad=4 outline=6e6e78 shadow
+T30/T3003.STR	35-49	44,36,232,30	white	けっこうたぶがに・・・?	Kinda-crabby...?	ref=40 tol=60 pad=4 outline=6e6e78 shadow
+T30/T3009.STR	0-27	44,36,232,26	white	まっこうたぶがに・・・?	Totally-crabby...?	ref=10 tol=50 pad=4 outline=6e6e78 shadow
+T30/T3009.STR	29	44,36,232,26	white	まっこうたぶがに・・・?	Totally-crabby...?	move tol=40 pad=4 outline=6e6e78 shadow
+T30/T3009.STR	30	39,27,232,34	white	まっこうたぶがに・・・?	Totally-crabby...?	move tol=50 pad=4 outline=6e6e78 shadow
+T30/T3009.STR	34	43,36,232,28	white	まっこうたぶがに・・・?	Totally-crabby...?	move tol=50 pad=4 outline=6e6e78 shadow
+T30/T3009.STR	35-49	44,36,232,26	white	まっこうたぶがに・・・?	Totally-crabby...?	ref=40 tol=50 pad=4 outline=6e6e78 shadow
+T31/T3109.STR	30	121,30,26,52	ff28c8	チ{n}ャ{n}ン{n}ー	C{n}H{n}A{n}M{n}P	move align=c
+T31/T3109.STR	31	116,28,31,59	ff28c8	チ{n}ャ{n}ン{n}ー	C{n}H{n}A{n}M{n}P	move align=c
+T31/T3109.STR	32	110,28,30,66	ff28c8	チ{n}ャ{n}ン{n}ー	C{n}H{n}A{n}M{n}P	move align=c
+T31/T3109.STR	33	103,28,29,74	ff28c8	チ{n}ャ{n}ン{n}ー	C{n}H{n}A{n}M{n}P	move align=c
+T31/T3109.STR	34	96,28,36,89	ff28c8	チ{n}ャ{n}ン{n}ー	C{n}H{n}A{n}M{n}P	move align=c
+T31/T3109.STR	35	81,13,46,109	ff28c8	チ{n}ャ{n}ン{n}ー	C{n}H{n}A{n}M{n}P	move align=c
+T32/T3209.STR	none
+T32/T3210.STR	none
+T32/T3213.STR	none
+T32/T3218.STR	none
+T33/T3301.STR	0-31	114,94,76,62	yellow	ろぼ	ROBO	move pad=4 size=30 ref=20
+T33/T3301.STR	32-59	105,98,112,80	yellow	ろぼ	ROBO	move tol=80 pad=4 size=32 ref=45
+T33/T3302.STR	none
+T33/T3303.STR	none
+T33/T3305.STR	54-57	160,128,92,48	blue	ラブ	LOVE	move tol=90 ref=55 size=28
+T33/T3305.STR	58-69	165,124,82,46	blue	ラブ	LOVE	tol=90 ref=62 to=166,128,80,32 size=28
+T33/T3306.STR	none
+T33/T3307.STR	none
+T33/T3308.STR	none
+T33/T3309.STR	0-19	58,172,210,48	red	にちようび	SUNDAY	ref=8
+T33/T3309.STR	20-42	56,172,212,48	red	げつようび	MONDAY	ref=30
+T33/T3309.STR	43-63	78,172,170,48	red	かようび	TUESDAY	ref=52
+T33/T3309.STR	64-87	60,181,204,36	red	すいようび	WEDNESDAY	ref=75 to=58,180,208,36
+T33/T3309.STR	88-109	58,172,206,48	red	もくようび	THURSDAY	ref=100
+T33/T3309.STR	110-132	58,172,206,48	red	きんようび	FRIDAY	ref=120
+T33/T3309.STR	134-134	86,177,155,40	ff0010	どようび	SATURDAY	move ref=134 to=89,180,149,34
+T33/T3309.STR	135-135	84,177,156,42	ff0010	どようび	SATURDAY	move ref=135 to=87,180,150,36
+T33/T3309.STR	136-136	85,179,153,42	ff0010	どようび	SATURDAY	move ref=136 to=88,182,147,36
+T33/T3309.STR	137-137	86,183,148,40	ff0010	どようび	SATURDAY	move ref=137 to=89,186,142,34
+T33/T3309.STR	138-138	88,187,142,39	ff0010	どようび	SATURDAY	move ref=138 to=91,190,136,33
+T33/T3309.STR	139-139	90,191,135,37	ff0010	どようび	SATURDAY	move ref=139 to=93,194,129,31
+T33/T3309.STR	140-140	92,194,127,36	ff0010	どようび	SATURDAY	move ref=140 to=95,197,121,30
+T33/T3309.STR	141-141	95,196,118,34	ff0010	どようび	SATURDAY	move ref=141 to=98,199,112,28
+T33/T3309.STR	142-142	97,198,110,32	ff0010	どようび	SATURDAY	move ref=142 to=100,201,104,26
+T33/T3309.STR	143-143	99,198,102,31	ff0010	どようび	SATURDAY	move ref=143 to=102,201,96,25
+T33/T3309.STR	144-144	101,197,96,29	ff0080	どようび	SATURDAY	move tol=40 pad=4 ref=144 to=104,200,90,23
+T33/T3309.STR	145-145	103,195,89,28	ff0080	どようび	SATURDAY	move tol=40 pad=4 ref=145 to=106,198,83,22
+T33/T3309.STR	146-146	105,193,84,25	ff0080	どようび	SATURDAY	move tol=40 pad=4 ref=146 to=108,196,78,19
+T33/T3309.STR	147-147	107,189,78,25	ff0080	どようび	SATURDAY	move tol=40 pad=4 ref=147 to=110,192,72,19
+T33/T3309.STR	148-148	109,183,74,26	ff0080	どようび	SATURDAY	move tol=40 pad=4 ref=148 to=112,186,68,20
+T33/T3309.STR	149-149	110,183,70,21	ff0080	どようび	SATURDAY	move tol=40 pad=4 ref=149 to=113,186,64,15
+T33/T3309.STR	150-150	111,179,67,21	ff0080	どようび	SATURDAY	move tol=40 pad=4 ref=150 to=114,182,61,15
+T33/T3309.STR	151-151	112,175,65,20	ff0080	どようび	SATURDAY	move tol=40 pad=4 ref=151 to=115,178,59,14
+T33/T3309.STR	152-152	113,171,63,21	ff0080	どようび	SATURDAY	move tol=40 pad=4 ref=152 to=116,174,57,15
+T33/T3309.STR	153-153	111,169,67,23	ff0080	どようび	SATURDAY	move tol=40 pad=4 ref=153 to=114,172,61,17
+T33/T3309.STR	157-166	106,165,76,18	ff0000	にちようび	SUNDAY	ref=160 to=106,166,76,16
+T34/T3401.STR	none
+T34/T3402.STR	none
+T34/T3403.STR	none
+T34/T3404.STR	0-0	94,57,69,35	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	move font=hand align=r tol=45 ref=0
+T34/T3404.STR	1-1	94,57,69,35	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	font=hand align=r tol=45 ref=0
+T34/T3404.STR	2-3	91,55,69,35	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	move font=hand align=r tol=45 ref=2
+T34/T3404.STR	4-4	88,52,70,36	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	move font=hand align=r tol=45 ref=4
+T34/T3404.STR	5-5	88,52,70,36	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	font=hand align=r tol=45 ref=4
+T34/T3404.STR	6-7	85,51,75,38	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	move font=hand align=r tol=45 ref=6
+T34/T3404.STR	8-9	81,48,79,40	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	move font=hand align=r tol=45 ref=8
+T34/T3404.STR	10-11	78,47,82,42	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	move font=hand align=r tol=45 ref=10
+T34/T3404.STR	12-13	75,44,84,43	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	move font=hand align=r tol=45 ref=12
+T34/T3404.STR	14-15	70,41,89,45	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	move font=hand align=r tol=45 ref=14
+T34/T3404.STR	16-17	65,39,93,47	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	move font=hand align=r tol=45 ref=16
+T34/T3404.STR	18-19	60,36,97,49	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	move font=hand align=r tol=45 ref=18
+T34/T3404.STR	20-21	55,33,101,51	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	move font=hand align=r tol=45 ref=20
+T34/T3404.STR	22-22	49,30,107,53	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	move font=hand align=r tol=38 ref=22
+T34/T3404.STR	23-23	49,30,107,53	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	move font=hand align=r tol=45 ref=23
+T34/T3404.STR	24-25	43,27,112,56	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	move font=hand align=r tol=45 ref=24
+T34/T3404.STR	26-27	36,23,118,59	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	move font=hand align=r tol=45 ref=26
+T34/T3404.STR	28-29	28,19,126,63	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	move font=hand align=r tol=45 ref=28
+T34/T3404.STR	30-44	26,18,122,60	ffffff	なんか{n}ばかやろう	Kind of{n}a nitwit{n}↓	font=hand align=r tol=45 ref=37
+T34/T3405.STR	18-19	108,180,84,42	white	なんか{n}またやろう	-	move ref=19
+T34/T3405.STR	20-44	108,175,84,45	white	なんか{n}またやろう	↑{n}Kind of{n}a crotchwit	move ref=30 to=90,140,120,80 size=18
+T34/T3406.STR	20-44	156,183,36,15	red	カップメン	RAMEN	tol=50 ref=30 to=154,183,40,15
+T34/T3407.STR	16-40	100,60,148,102	black	クリスマスプレゼント{n}愛を込めて…サンタより	Christmas present{n}With love... Santa	pad=5 ref=32 to=104,88,140,42
+T34/T3407.STR	16-40	110,128,60,34	404040	愛を込めて	-	tol=90 pad=5 ref=32
+T34/T3408.STR	none
+T34/T3409.STR	none
+T35/T3501.STR	none
+T35/T3504.STR	none
+T35/T3506.STR	none
+T35/T3509.STR	none
+T35/T3512.STR	none
+T35/T3513.STR	none
+T35/T3515.STR	none
+T35/T3517.STR	none
+T35/T3518.STR	none
+T35/T3519.STR	none
+T35/T3527.STR	none
+T36/T3601.STR	none
+T37/T3701.STR	none
+T37/T3702.STR	none
+T37/T3703.STR	none
+T37/T3704.STR	none
+T37/T3705.STR	none
+T37/T3706.STR	none
+T38/T3801.STR	0-24	112,76,102,102	white	ゲキカラ{n}アマトウ{n}ジゴク{n}ジュース	MEGA HOT{n}SWEET{n}HELL{n}JUICE	ref=10 to=113,80,96,96 size=20 align=c
+T38/T3801.STR	0-24	184,80,20,24	8c8c8c	ラ	-	tol=50 pad=3 ref=10
+T38/T3801.STR	83-104	205,25,60,120	black	あまーい	Sooo{n}sweet!	ref=95 to=207,30,46,110 align=c size=17
+T38/T3802.STR	none
+T38/T3803.STR	0-19	36,78,236,74	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	ref=10 outline=ffffff
+T38/T3803.STR	20-20	39,88,232,71	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=20 outline=ffffff to=43,92,224,63
+T38/T3803.STR	21-21	43,101,224,68	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=21 outline=ffffff to=47,105,216,60
+T38/T3803.STR	22-22	48,114,215,66	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=22 outline=ffffff to=52,118,207,58
+T38/T3803.STR	23-23	53,128,205,62	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=23 outline=ffffff to=57,132,197,54
+T38/T3803.STR	24-24	59,140,195,60	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=24 outline=ffffff to=63,144,187,52
+T38/T3803.STR	25-25	63,150,188,58	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=25 outline=ffffff to=67,154,180,50
+T38/T3803.STR	26-26	67,159,180,55	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=26 outline=ffffff to=71,163,172,47
+T38/T3803.STR	27-27	71,166,173,54	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=27 outline=ffffff to=75,170,165,46
+T38/T3803.STR	28-28	73,171,169,52	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=28 outline=ffffff to=77,175,161,44
+T38/T3803.STR	29-29	75,174,166,51	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=29 outline=ffffff to=79,178,158,43
+T38/T3803.STR	30-30	75,175,165,51	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=30 outline=ffffff to=79,179,157,43
+T38/T3803.STR	31-31	77,176,163,50	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=31 outline=ffffff to=81,180,155,42
+T38/T3803.STR	32-32	77,177,162,49	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=32 outline=ffffff to=81,181,154,41
+T38/T3803.STR	33-33	78,177,160,49	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=33 outline=ffffff to=82,181,152,41
+T38/T3803.STR	34-34	79,176,159,50	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=34 outline=ffffff to=83,180,151,42
+T38/T3803.STR	35-35	79,176,158,49	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=35 outline=ffffff to=83,180,150,41
+T38/T3803.STR	36-36	80,176,157,48	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=36 outline=ffffff to=84,180,149,40
+T38/T3803.STR	37-37	80,174,156,48	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=37 outline=ffffff to=84,178,148,40
+T38/T3803.STR	38-38	81,174,155,47	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=38 outline=ffffff to=85,178,147,39
+T38/T3803.STR	39-39	81,172,155,48	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=39 outline=ffffff to=85,176,147,40
+T38/T3803.STR	40-40	81,171,154,48	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=40 outline=ffffff to=85,175,146,40
+T38/T3803.STR	41-41	82,170,153,47	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=41 outline=ffffff to=86,174,145,39
+T38/T3803.STR	42-42	82,169,153,47	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=42 outline=ffffff to=86,173,145,39
+T38/T3803.STR	43-43	82,168,153,47	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=43 outline=ffffff to=86,172,145,39
+T38/T3803.STR	44-44	82,167,153,47	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=44 outline=ffffff to=86,171,145,39
+T38/T3803.STR	45-45	82,166,152,48	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=45 outline=ffffff to=86,170,144,40
+T38/T3803.STR	46-46	82,166,153,47	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=46 outline=ffffff to=86,170,145,39
+T38/T3803.STR	47-47	82,166,153,47	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=47 outline=ffffff to=86,170,145,39
+T38/T3803.STR	48-48	81,166,154,47	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=48 outline=ffffff to=85,170,146,39
+T38/T3803.STR	49-49	81,166,155,48	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=49 outline=ffffff to=85,170,147,40
+T38/T3803.STR	50-50	80,166,157,49	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=50 outline=ffffff to=84,170,149,41
+T38/T3803.STR	51-51	79,168,158,48	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=51 outline=ffffff to=83,172,150,40
+T38/T3803.STR	52-52	78,169,160,49	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=52 outline=ffffff to=82,173,152,41
+T38/T3803.STR	53-53	77,171,162,50	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=53 outline=ffffff to=81,175,154,42
+T38/T3803.STR	54-54	75,174,165,50	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=54 outline=ffffff to=79,178,157,42
+T38/T3803.STR	55-55	72,179,169,51	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=55 outline=ffffff to=76,183,161,43
+T38/T3803.STR	56-56	68,191,181,49	ff2059	よいこの{n}にんぎょうげき	Puppet Show{n}for Good Kids	move ref=56 outline=ffffff to=72,195,173,45
+T38/T3804.STR	none
+T38/T3805.STR	none
+T38/T3806.STR	none
+T38/T3807.STR	0-2	141,96,46,68	ffff78	総長	BOSS	move ref=0
+T38/T3807.STR	0-2	141,96,46,68	8c7d50	総	-	move tol=45 ref=0
+T38/T3807.STR	3-5	146,93,44,62	ffff78	総長	BOSS	move ref=3
+T38/T3807.STR	3-5	146,93,44,62	8c7d50	総	-	move tol=45 ref=3
+T38/T3807.STR	6-8	140,92,36,52	ffff78	総長	BOSS	move ref=7 to=136,105,44,24 size=14
+T38/T3807.STR	9-11	124,95,36,46	ffff78	総長	BOSS	move ref=9
+T38/T3808.STR	none
+T38/T3809.STR	0-3	141,100,48,58	ffff78	総長	BOSS	move ref=0
+T38/T3809.STR	0-3	141,100,48,58	8c7d50	総	-	move tol=45 ref=0
+T38/T3809.STR	4-8	138,112,38,46	ffff78	総長	BOSS	move ref=4
+T38/T3809.STR	4-8	138,112,38,46	8c7d50	総	-	move tol=45 ref=4
+T38/T3809.STR	9-15	145,118,30,38	ffff78	総長	BOSS	move ref=9
+T38/T3809.STR	9-15	145,118,30,38	8c7d50	総	-	move tol=45 ref=9
+T38/T3809.STR	16-22	144,118,28,36	ffff78	総長	BOSS	move ref=16
+T39/T3902.STR	69-104	45,15,90,110	black	バーカ	Dumbo!	move ref=90 outline=e02090
+T39/T3902.STR	66-104	45,15,90,110	e02090	バーカ	-	move tol=95 pad=4 ref=90
+T40/T4002.STR	none
+T40/T4004.STR	none
+T40/T4007.STR	none

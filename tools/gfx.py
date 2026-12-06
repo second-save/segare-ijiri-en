@@ -168,6 +168,7 @@ def draw_block(out, row, plan):
     box = tuple(map(int, row['box'].split(',')))
     o = row['opts']
     core, col, outline, _, probs = plan
+    probs = list(probs)  # the plan is cached across frames
     en = row['en']
     if en == '-' or not en:
         return out, probs

@@ -14,6 +14,9 @@
 
 | Japanese | English | Note |
 |---|---|---|
+| ミミズちゃん | Wormy | FMV item card |
+| タマゴちゃん | Eggy | FMV |
+| せがれいじり (logo) | Segare Ijiri | title logo stays the title |
 | とびモノ | Flyer | |
 | もぐりモノ | Diver | |
 | ほりモノ | Digger | |

@@ -67,7 +67,9 @@ def load_spec():
 
 
 def frame_path(video, n):
-    return os.path.join(PNG, f'{video}[0][{n:03d}].png')
+    p = os.path.join(PNG, f'{video}[0][{n:03d}].png')
+    q = os.path.join(PNG, f'{video}[0][{n:02d}].png')  # jPSXdec pads to the frame count's digits
+    return q if not os.path.exists(p) and os.path.exists(q) else p
 
 
 def frames(video):
