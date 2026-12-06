@@ -37,7 +37,10 @@
    3D ハイ!, T0403 カメン, the せがれいじり logo, and short blurred/transition frames (agent reports).
    PCSX-Redux shows MDEC glitches/stalls in the intro on the ORIGINAL disc too: FMV playback needs a check in
    DuckStation or on hardware.
-3. AN2 animations (57): frame 0 = play order, frames = RLE line art (0x80-0xBF skip, 0xC0-0xFF ink). Likely no text.
+3. AN2 animations (57, `tools/an2.py sheet`): frame 0 = play order, frames = 1-bit RLE (00-BF skip b+1, C0-FF
+   ink b-BF), 320x240. Line-art character animations, no text seen. The essay-card doodles (みたヨ stamp, おはよう
+   T02, 何 T15, つる T21) are NOT AN2 nor any TIM: drawn straight into the framebuffer, likely vector strokes.
+   Left Japanese for now (source unknown).
 4. Word list (packed, 0x800C818E): reader unknown.
 5. News ticker: done (renderer rewritten to use glyph(), strings + place names translated; checked by
    tools/lua/ticker_test.lua, not yet seen in its real scene). Settings screen: done (script text, verified in-game
@@ -47,6 +50,9 @@
 6. Debug tool: tools/debug/warp.sh REC (warp.lua swaps the first stage menu record; record = the script block
    after each "Txx xx", whose map then loads). Verified: rec 5 -> T05, rec 12 -> T12 played in English.
    Circle-mash takes the first reel options only: other phrase branches need routes with down presses.
+   Tour of all 48 records (work/qa/tour) reviewed 2026-12-06: list garbling fixed (overflow tails return to the
+   string's NUL), 48 mis-classified lines translated, essay reels reworked (docs/essay-brief.md).
+   A stage's third menu row showing the next list item ("Hmm...") is the original's behaviour.
 
 ## Open questions
 - Save template 0x80015300 (digits written in place) and 0x80015388 kept byte layout; verify on a save.
