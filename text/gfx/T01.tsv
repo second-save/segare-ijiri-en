@@ -25,8 +25,10 @@ T0104.BIN/003	230,32,50,152	5A3010	むすこの{n}たんじょうです	A son{n}
 T0104.BIN/004	212,32,62,168	5A3010	このゲームを{n}さいごまでいじれば{n}みられます	Play this game{n}to the end and{n}you'll see it.	to=162,30,148,80
 T0105.BIN/000	30,30,168,66	black	むすめさん{n}なにしてるのかな…	I wonder what{n}the girl is doing...	font=hand
 T0105.BIN/001	60,30,208,64	black	ハクショーーン！	ACHOO!!	
+T0105.BIN/001	40,28,242,86	gray	(grey motion shadow)	-	tol=75 pad=2 outline=none poly=40,28,282,28,282,95,105,95,80,114,40,114
 T0105.BIN/002	98,16,210,104	black	あら。だれか{n}うわさしてる。{n}せがれかしら…	Oh my. Someone's{n}talking about me.{n}Is it Sonny...?	font=hand
 T0105.BIN/003	36,38,225,64	black	ハクショーーン！	ACHOO!!	
+T0105.BIN/003	28,30,257,73	gray	(grey motion shadow)	-	tol=75 pad=2 outline=none poly=28,30,285,30,285,96,225,98,205,101,130,105,28,108
 T0105.BIN/004	24,26,118,30	black	むすめさんかな…	Is it the{n}girl...?	font=hand to=18,16,124,40 size=24 pad=5 shadow
 T0105.BIN/004	188,28,110,24	black	ハクショーン！	ACHOO!	pad=5 shadow size=26 to=188,20,112,32
 T0105.BIN/004	26,138,118,20	black	ハクショーン！	ACHOO!	pad=5 shadow size=26 to=20,128,120,30

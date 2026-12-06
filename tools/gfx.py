@@ -9,7 +9,8 @@ Spec: text/gfx/<DIR>.tsv, one row per text block, blocks of one image applied in
   opts   = space-separated: to=x,y,w,h (draw English here instead of box), align=l|c|r, valign=t|c|b,
            size=N (font px), outline=RRGGBB|none (default: detected), shadow (soft dark shadow),
            tol=N (colour distance for text pixels, default 60), pad=N (erase margin, default 3),
-           font=hand (thinner font)
+           font=hand (thinner font),
+           poly=x,y,x,y,... (text is detected and erased only inside this polygon: keeps a same-colour border)
 
 gfx.py grid TIM OUT.png                    2x view with a 20 px coordinate grid (for writing boxes)
 gfx.py preview DIR [IMAGE..] --out O.png   original | redrawn pairs for the rows of text/gfx/DIR.tsv
@@ -89,10 +90,11 @@ def parse_color(s):
     return tuple(int(s[i:i + 2], 16) for i in (0, 2, 4))
 
 
-def text_pixels(im, box, hint, tol):
+def text_pixels(im, box, hint, tol, clip=None):
     """Pixels of the block's text colour inside box: the commonest colour near the hint, +- tol."""
     x, y, w, h = box
-    sub = im[y:y + h, x:x + w].reshape(-1, 3).astype(np.int32)
+    sub = im[y:y + h, x:x + w]
+    sub = (sub[clip[y:y + h, x:x + w]] if clip is not None else sub).reshape(-1, 3).astype(np.int32)
     d = np.sqrt(((sub - np.array(hint)) ** 2).sum(1))
     near = sub[d < 130]
     ref = np.array(hint)
@@ -100,6 +102,8 @@ def text_pixels(im, box, hint, tol):
         v, c = np.unique(near, axis=0, return_counts=True)
         ref = v[c.argmax()]
     full = np.sqrt(((im.astype(np.int32) - ref) ** 2).sum(2)) < tol
+    if clip is not None:
+        full &= clip
     m = np.zeros(im.shape[:2], bool)
     m[y:y + h, x:x + w] = full[y:y + h, x:x + w]
     # grow into strokes that the loose box cut off (up to 24 px past it)
@@ -144,7 +148,13 @@ def erase_plan(im, row):
     box = tuple(map(int, row['box'].split(',')))
     o = row['opts']
     hint = parse_color(row['color'])
-    core, col = text_pixels(im, box, hint, int(o.get('tol', 60)))
+    pm = None
+    if 'poly' in o:
+        pim = Image.new('1', (im.shape[1], im.shape[0]), 0)
+        v = list(map(int, o['poly'].split(',')))
+        ImageDraw.Draw(pim).polygon(list(zip(v[0::2], v[1::2])), fill=1)
+        pm = np.array(pim)
+    core, col = text_pixels(im, box, hint, int(o.get('tol', 60)), pm)
     probs = []
     if core.sum() < 10:
         probs.append('no text pixels in box')
@@ -160,6 +170,8 @@ def erase_plan(im, row):
     t = bbox(core) or box
     clip = np.zeros_like(mask); clip[max(0, t[1] - 6):t[1] + t[3] + 6, max(0, t[0] - 6):t[0] + t[2] + 6] = True
     mask &= clip
+    if pm is not None:
+        mask &= pm
     return core, col, outline, mask, probs
 
 

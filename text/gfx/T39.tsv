@@ -215,7 +215,7 @@ T3909.BIN/001	16,181,104,12	white	ゆかしたしゅうのう	-	pad=2
 T3909.BIN/002	116,36,90,28	white	体育館	Gym	pad=3
 T3909.BIN/002	116,18,88,13	white	たいいくかん	-	pad=2
 T3909.BIN/002	16,190,196,30	red	さぁ、うんどうだ！	Time to work out!	pad=4
-T3909.BIN/003	184,32,120,52	white	屋根裏で{n}セケンの{n}みはりをする	The attic is for{n}keeping an eye{n}on the world	pad=4
+T3909.BIN/003	184,32,120,52	white	屋根裏で{n}セケンの{n}みはりをする	The attic is{n}for keeping{n}an eye on{n}the world	pad=4 to=204,18,106,70 align=l size=17
 T3909.BIN/003	186,13,58,16	white	やねうら	-	pad=2
-T3909.BIN/003	84,176,162,30	white	ダンスホール	Dance Hall	pad=4
+T3909.BIN/003	84,176,162,30	white	ダンスホール	Dance Hall	pad=4 to=84,176,144,30
 T3909.BIN/004	126,44,148,26	white	キミもおいでよ	Come join us!	pad=4

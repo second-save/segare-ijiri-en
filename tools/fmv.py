@@ -8,6 +8,13 @@ Spec text/fmv.tsv, one row per text block (same idea as text/gfx, see tools/gfx.
                  the whole range (default the middle frame); on the other frames the English fades with the text
           move   the text moves/zooms: detect it on every frame instead (English follows it)
           hold   the whole picture is still: the ref frame's redraw is pasted on every frame of the range
+          track=A-B  (with hold) on frames A-B the picture is the ref frame split in a left and a right part,
+                 each shifted sideways (a wipe): the redraw is pasted with each part's shift, where it matches
+          radial=X,Y[,X,Y..]  fill the erased text from the picture at the same distance round X,Y
+                 (rings of a tunnel centred there; a far centre = parallel stripes) instead of blurring it in from
+                 all sides; several centres: per pixel the one whose two sides agree best
+          smear=N  no English: blur the box sideways by N px (unreadable motion blur); bg=M leaves the pixels
+                 that equal frame M (the scene the wipe covers) alone
 
 fmv.py frames VIDEO                     decode VIDEO's frames to work/fmv/png (from the original disc)
 fmv.py grid VIDEO N OUT.png             frame N at 2x with a 20 px grid
@@ -19,7 +26,7 @@ fmv.py verify                           decode the patched videos back and compa
 """
 import os, re, subprocess, sys
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, os.path.dirname(__file__))
 import gfx
 
@@ -125,21 +132,38 @@ class Video:
             return None, []
         f = frame(self.name, n)
         out, probs = f.copy(), []
+        for r in rows:
+            if 'smear' in r['opts']:
+                out = smear(out, f, r, self.name)
+        rows = [r for r in rows if 'smear' not in r['opts']]
         hold = [r for r in rows if 'hold' in r['opts']]
+        tracked = []
         for r in hold:  # paste the ref frame's redraw over the row's area
             k = r['line']
             if k not in self.held:
                 g = frame(self.name, ref_of(r))
                 p = self.plan(r)
-                e, pr = gfx.draw_block(inpaint_crop(g, p[3]), r, p)
+                bg, rest = radial_rows(g, [r], [p])
+                e, pr = gfx.draw_block(inpaint_crop(bg, rest), r, p)
                 self.held[k] = (e, (e != g).any(2) | p[3])
                 probs += pr
             e, m = self.held[k]
-            out[m] = e[m]
+            a, _, b = r['opts'].get('track', '1-0').partition('-')
+            if int(a) <= n <= int(b):
+                tracked.append(r)
+            else:
+                out[m] = e[m]
+        if tracked:  # all tracked rows at once: one row's widened mask must not paste over another's English
+            E, M = frame(self.name, ref_of(tracked[0])).copy(), np.zeros(f.shape[:2], bool)
+            for r in tracked:
+                e, m = self.held[r['line']]
+                E[m], M = e[m], M | m
+            out = self.track(out, f, n, tracked[0], E, M)
         rows = [r for r in rows if 'hold' not in r['opts']]
         plans = [gfx.erase_plan(f, r) if 'move' in r['opts'] else self.plan(r) for r in rows]
         if plans:
-            bg = inpaint_crop(out, np.logical_or.reduce([p[3] for p in plans]))
+            bg, rest = radial_rows(out, rows, plans)
+            bg = inpaint_crop(bg, rest)
             vis = [1.0 if 'move' in r['opts'] else alpha(f, bg, p[0], p[1]) for r, p in zip(rows, plans)]
             out = bg
             for r, p, a in zip(rows, plans, vis):
@@ -147,6 +171,121 @@ class Video:
                 probs += pr
                 out = (out + a * (e.astype(np.float32) - out)).round().astype(np.uint8) if a < 1 else e
         return out, probs
+
+    def track(self, out, f, n, r, e, m):
+        """Paste the held redraw (e on mask m, made on the ref frame) shifted like the two wipe halves of frame n."""
+        key = (n, ref_of(r))
+        if key not in self.held:
+            soft = lambda a: np.stack([box3(box3(a[..., i].astype(np.float32))) for i in range(3)], 2)
+            g, F = soft(frame(self.name, ref_of(r))), soft(f)  # compared soft: the wipe's echoes still match
+            W = F.shape[1]
+            def err(dx):
+                s, ok = hshift(g, dx)
+                return box3(np.where(ok, np.abs(F - s).sum(2), 765))
+            R = 140  # widest shift searched (px)
+            means = {dx: (lambda x: (x[:, :W // 2].mean(), x[:, W // 2:].mean()))(err(dx)) for dx in range(-R, R + 1)}
+            left = min(means, key=lambda d: means[d][0])
+            right = min(means, key=lambda d: means[d][1])
+            eL, eR = err(left), err(right)
+            # per image row, the cut c minimising sum(eL[:c]) + sum(eR[c:]): left part, then right part
+            z = np.zeros((eL.shape[0], 1), np.float32)
+            cost = np.hstack([z, eL.cumsum(1)]) + np.hstack([eR[:, ::-1].cumsum(1)[:, ::-1], z])
+            lab = np.arange(W)[None] < cost.argmin(1)[:, None]
+            self.held[key] = (lab, box3(box3(box3(np.where(lab, eL, eR)))), left, right)
+        lab, er, left, right = self.held[key]
+        o = out.copy()
+        wide = np.logical_or.reduce([np.roll(m, k, 1) for k in range(-10, 11)])  # also covers the wipe's echoes
+        for dx, part in ((left, lab), (right, ~lab)):
+            se, ok = hshift(e, dx)
+            sm, _ = hshift(wide, dx)
+            use = part & ok & sm & (er < 150)  # 150 = summed RGB error, 7x7 mean: the part is there, not the bolt
+            o[use] = se[use]
+        return o
+
+
+def radial_rows(im, rows, plans):
+    """Fill the erase masks of rows with radial= by radial_fill -> (image, mask still to inpaint)."""
+    rest = np.zeros(im.shape[:2], bool)
+    for r, p in zip(rows, plans):
+        if 'radial' in r['opts']:
+            v = list(map(int, r['opts']['radial'].split(',')))
+            im, left = radial_fill(im, p[3], list(zip(v[0::2], v[1::2])))
+            rest |= left
+        else:
+            rest |= p[3]
+    return im, rest
+
+
+def radial_fill(im, mask, centres):
+    """Masked pixels from the nearest unmasked ones on their circle round a centre, both ways, blended by
+    distance; with several centres, per pixel the one whose two sides agree best (wall rings vs floor stripes)
+    -> (image, mask of pixels no circle could fill)."""
+    ys, xs = np.nonzero(mask)
+    H, W = mask.shape
+    best, bad = np.zeros((len(xs), 3), np.float32), np.full(len(xs), np.inf)
+    for cx, cy in centres:
+        r = np.maximum(np.hypot(xs - cx, ys - cy), 1)
+        th = np.arctan2(ys - cy, xs - cx)
+        sides = []
+        for side in (1, -1):
+            col, dist = np.zeros((len(xs), 3), np.float32), np.full(len(xs), np.inf)
+            for k in range(1, 700):  # 1 px steps along the arc
+                a = th + side * k / r
+                x, y = np.round(cx + r * np.cos(a)).astype(int), np.round(cy + r * np.sin(a)).astype(int)
+                ok = np.isinf(dist) & (x >= 0) & (x < W) & (y >= 0) & (y < H)
+                ok[ok] = ~mask[y[ok], x[ok]]
+                col[ok], dist[ok] = im[y[ok], x[ok]], k
+                if not np.isinf(dist).any():
+                    break
+            sides.append((col, dist))
+        (c1, d1), (c2, d2) = sides
+        w1, w2 = 1 / d1, 1 / d2
+        c = (c1 * w1[:, None] + c2 * w2[:, None]) / np.maximum(w1 + w2, 1e-9)[:, None]
+        dis = np.where(np.isinf(d1) | np.isinf(d2), 1e6, np.abs(c1 - c2).sum(1))
+        dis[np.isinf(d1) & np.isinf(d2)] = np.inf
+        take = dis < bad
+        best[take], bad[take] = c[take], dis[take]
+    out = im.copy()
+    have = ~np.isinf(bad)
+    out[ys[have], xs[have]] = best[have].round().astype(np.uint8)
+    rest = np.zeros_like(mask)
+    rest[ys[~have], xs[~have]] = True
+    return out, rest
+
+
+def hshift(a, dx):
+    """a moved dx px right (zeros where nothing moved in) and the mask of moved-in pixels."""
+    s = np.zeros_like(a)
+    ok = np.zeros(a.shape[:2], bool)
+    W = a.shape[1]
+    if dx >= 0:
+        s[:, dx:], ok[:, dx:] = a[:, :W - dx], True
+    else:
+        s[:, :dx], ok[:, :dx] = a[:, -dx:], True
+    return s, ok
+
+
+def box3(a):
+    p = np.pad(a, 1, mode='edge')
+    return sum(p[dy:dy + a.shape[0], dx:dx + a.shape[1]] for dy in range(3) for dx in range(3)) / 9
+
+
+def smear(out, f, r, video):
+    """Blur row r's box sideways (feathered edges), except where the frame equals the bg frame."""
+    x, y, w, h = map(int, r['box'].split(','))
+    k = int(r['opts']['smear'])
+    o = out.astype(np.float32)
+    p = np.pad(o, ((0, 0), (k, k), (0, 0)), mode='edge')
+    c = np.concatenate([np.zeros_like(p[:, :1]), p.cumsum(1)], 1)
+    bl = (c[:, 2 * k + 1:] - c[:, :-2 * k - 1]) / (2 * k + 1)
+    a = np.zeros(o.shape[:2], np.float32)
+    a[y:y + h, x:x + w] = 1
+    a = np.asarray(Image.fromarray((a * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(3)), np.float32) / 255
+    if 'bg' in r['opts']:
+        same = box3(np.abs(f.astype(np.float32) - frame(video, int(r['opts']['bg']))).sum(2)) < 60
+        a *= np.asarray(Image.fromarray((~same * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(5))
+                        .filter(ImageFilter.GaussianBlur(2)), np.float32) / 255
+    return (o + a[..., None] * (bl - o)).round().astype(np.uint8)
 
 
 def render(videos=None):
