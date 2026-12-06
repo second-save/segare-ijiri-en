@@ -343,10 +343,11 @@ MYHOME2/HS9E.STR	723-723	94,20,43,200	942BFE	ど{n}こ{n}な{n}の{n}?	Where{n}a
 MYHOME2/HS9E.STR	724-724	92,20,43,200	942CFE	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	to=63,22,100,196 size=26 tol=60
 MYHOME2/HS9E.STR	725-740	88,18,48,202	E628FF	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	ref=727 to=60,22,100,197 size=26 tol=45 pad=5
 MYHOME2/HS9E.STR	741-768	86,18,48,202	E628FF	ど{n}こ{n}な{n}の{n}?	Where{n}are{n}you?	ref=742 to=58,22,100,197 size=26 tol=45 pad=5
-# T0109: card shakes in behind a zigzag wipe (94-99, one row per frame, box shifted), then still (hold)
+# T0109: card still from 100 (hold). 91-99 (zigzag wipe, motion-blurred, card split in two halves shifted apart) left Japanese: erasing smears the bolt
 T01/T0109.STR	100-111	36,33,192,50	blue	わたしたち{n}けっこんしました	The two of us{n}just got married!	hold ref=105 shadow size=22
 T01/T0109.STR	100-111	203,90,84,47	black	これからも{n}ヨロシク!	Be nice{n}to us!	hold ref=105 font=hand size=15 pad=3 tol=70 to=200,100,80,36
-T01/T0109.STR	100-111	34,167,262,46	404830	東京都新宿区大字便所字運子55{n}う*こ すすむ{n}モモヨ(旧姓う*ち)	55 Turd Lane, Loo Village, Shinjuku, Tokyo{n}Susumu P**p{n}Momoyo (née P**py)	hold ref=105 align=c font=hand to=34,167,262,46
+T01/T0109.STR	100-111	266,108,16,20	black	!	-	hold ref=105 tol=110
+T01/T0109.STR	100-111	34,163,262,50	404830	東京都新宿区大字便所字運子55{n}う*こ すすむ{n}モモヨ(旧姓う*ち)	55 Turd Lane, Loo Village, Shinjuku, Tokyo{n}Susumu P**p{n}Momoyo (née P**py)	hold ref=105 align=c font=hand tol=90 pad=4 to=34,167,262,46
 # T02 オハヨウ balloons: one row per frame, box = balloon body (inset until the text no longer joins the white background)
 T02/T0201.STR	3-3	185,71,58,54	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=181,67,66,62 pad=3 tol=130
 T02/T0201.STR	4-4	162,63,68,71	white	オ{n}ハ{n}ヨ{n}ウ	Mor-{n}nin'!	to=158,59,76,79 pad=3 tol=130

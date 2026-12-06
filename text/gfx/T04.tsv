@@ -50,8 +50,14 @@ T0421.BIN/000	158,116,86,34	black	冷し中華	COLD{n}NOODLES	tol=110 size=17
 T0424.BIN/000	84,132,80,36	black	ヒヤシチュウカ{n}オメン	Cold-noodle{n}mask	
 T0424.BIN/000	90,158,72,34	red	650えん	650 yen	size=18
 T0425.BIN/000	134,38,124,22	white	はじめました。	Now open!	
+T0425.BIN/000	78,36,72,74	d0c018	冷し	-	tol=40 pad=4
+T0425.BIN/000	140,78,92,92	d0c018	中華	COLD{n}NOODLES	tol=40 pad=4 to=122,70,120,70 size=22
 T0425.BIN/001	86,62,148,36	black	ぱーんち！	Puuunch!	
 T0426.BIN/000	134,38,124,22	white	はじめました。	Now open!	
+T0426.BIN/000	78,36,72,74	d0c018	冷し	-	tol=40 pad=4
+T0426.BIN/000	140,78,92,92	d0c018	中華	COLD{n}NOODLES	tol=40 pad=4 to=122,70,120,70 size=22
 T0426.BIN/001	28,74,98,24	white	キーック！	Kiiick!	
 T0427.BIN/000	134,38,124,22	white	はじめました。	Now open!	
+T0427.BIN/000	78,36,72,74	d0c018	冷し	-	tol=40 pad=4
+T0427.BIN/000	140,78,92,92	d0c018	中華	COLD{n}NOODLES	tol=40 pad=4 to=122,70,120,70 size=22
 T0427.BIN/001	94,54,134,24	yellow	まいりました	I give up.	

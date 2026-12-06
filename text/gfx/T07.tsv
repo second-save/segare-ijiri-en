@@ -104,6 +104,6 @@ T0726.BIN/002	44,144,42,24	black	ナン	Naan	font=hand size=18
 T0726.BIN/003	none
 T0727.BIN/000	118,44,84,30	white	うわー！	Whoaaa!	
 T0727.BIN/001	114,44,88,48	white	もーやだ{n}しらないっ！	Ugh, I give{n}up! I quit!	to=92,40,136,54
-T0727.BIN/002	130,28,176,48	white	そらはいいな、{n}ひろいから。	The sky is nice.{n}It's so big.	size=24
-T0727.BIN/003	14,26,198,48	white	うみもいいよねぇ、{n}あおいから。	The sea's nice too.{n}It's so blue.	size=24 to=8,24,210,52
-T0727.BIN/004	64,34,192,50	white	かべはやだな、{n}おもいから。	Walls are no fun.{n}They're heavy.	
+T0727.BIN/002	130,28,176,48	white	そらはいいな、{n}ひろいから。	The sky is nice.{n}It's so big.	size=24 pad=7
+T0727.BIN/003	14,26,198,48	white	うみもいいよねぇ、{n}あおいから。	The sea's nice too.{n}It's so blue.	size=24 to=8,24,210,52 pad=6
+T0727.BIN/004	64,34,192,50	white	かべはやだな、{n}おもいから。	Walls are no fun.{n}They're heavy.	pad=7

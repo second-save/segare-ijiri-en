@@ -54,6 +54,7 @@ T3511.BIN/001	26,158,80,30	yellow	オムレツ	Omelet	font=hand size=18
 T3511.BIN/002	none
 T3511.BIN/003	26,84,150,26	pink	すててらっしゃい	Go throw it out!	
 T3514.BIN/000	91,58,24,20	black	あ	Oh!	font=hand size=16
+T3514.BIN/000	213,34,95,34	black	ガオー!	Rawr!	font=hand size=22 to=213,38,95,30
 T3514.BIN/001	36,20,80,34	black	プッ！	Pfft!	font=hand size=24
 T3514.BIN/001	206,30,64,24	black	ガー	Rawr	font=hand
 T3514.BIN/001	232,186,54,22	black	ズズ	Scrape	font=hand size=18
