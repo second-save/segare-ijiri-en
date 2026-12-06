@@ -39,3 +39,6 @@ T4009.BIN/001	none
 T4009.BIN/002	none
 T4009.BIN/003	none
 T4009.BIN/004	none
+TOD40F.AZ/000	2,38,27,38	white	じ、	Rock	size=13 frames=1
+TOD40F.AZ/000	2,29,26,47	white	ちょ	Snip	size=13 frames=2 erase=12,62,18,18
+TOD40F.AZ/000	3,26,21,36	white	パ	Pa-{n}per	size=12 frames=3

@@ -3,7 +3,7 @@ back into a copy of the original raw track (same sectors, EDC/ECC redone).
 Usage: build.py [--marker] [--no-gfx] [OUT_BIN]   (--no-gfx: skip the image redraws, for quick text tests)   (default build/Segare Ijiri (English) (Track 1).bin)"""
 import glob, hashlib, json, os, shutil, struct, sys
 sys.path.insert(0, os.path.dirname(__file__))
-import cdsector, lzw, pack, mips, asciifont, gfx
+import cdsector, lzw, pack, mips, asciifont, gfx, doodle
 from disc import Disc, RAW
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -575,6 +575,8 @@ def main():
         print(f"script: {sstats['translated']} strings, {sstats['tails']} overflow tails, {sstats['free']} bytes free, "
               f"{sstats['low_free']} low bytes free")
         errors += serr
+    if '--no-gfx' not in sys.argv:
+        errors += doodle.exe_patch(exe)
     if errors:
         print('\n'.join(errors)); sys.exit(1)
     font = patch_font({'SGRTIMAZ.BIN': disc.read_file('SGRTIMAZ.BIN')})
@@ -625,7 +627,7 @@ def patch_bdm(disc):
     return out, errs
 
 
-GFX_VERSION = open(os.path.join(ROOT, 'tools', 'gfx.py'), 'rb').read()  # cache is void when the generator changes
+GFX_VERSION = b''.join(open(os.path.join(ROOT, 'tools', f), 'rb').read() for f in ('gfx.py', 'doodle.py'))  # cache is void when a generator changes
 
 
 def patch_graphics(disc):
@@ -633,6 +635,8 @@ def patch_graphics(disc):
     out, errors = {}, []
     for tsv in sorted(glob.glob(os.path.join(ROOT, 'text', 'gfx', '*.tsv'))):
         d = os.path.splitext(os.path.basename(tsv))[0]
+        if d == 'EXE':  # doodles compressed in the EXE: doodle.exe_patch
+            continue
         by_pack = {}
         for image in gfx.load_spec(d):
             p, _, n = image.partition('/')
@@ -655,7 +659,7 @@ def patch_graphics(disc):
                     comp[i] = open(cpath, 'rb').read(); changed = True
                     continue
                 b, used = lzw.decode(comp[i])
-                nb, probs = gfx.apply(d, image, b)
+                nb, probs = (doodle if doodle.is_doodle(b) else gfx).apply(d, image, b)
                 errors += [f'{d}/{image}: {x}' for x in probs]
                 if nb is not None:
                     comp[i] = lzw.encode(nb); changed = True

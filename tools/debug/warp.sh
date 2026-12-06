@@ -22,5 +22,5 @@ fi
 # from the house: circle opens the trinket screen, cross closes it, then circle reaches the first stage menu
 CARD="$CARD" CUE="$CUE" "$R/tools/run.sh" "$OUT" --debugger --script "$R/tools/debug/warp.lua" --var "REC=$REC" --var "PICK=${PICK:-1}" \
   --state-in "$STATE" --route-str "4 circle;200 -;4 cross;200 -;60 right;100 -;4 circle;150 -" \
-  --mash "$MASH" --mash-key circle --frames "$FRAMES" --shot-every "${EVERY:-50}" >/dev/null
+  --mash "$MASH" --mash-key circle --frames "$FRAMES" --shot-every "${EVERY:-50}" $WARP_ARGS >/dev/null
 grep -v '^frame' "$OUT/log.txt"
