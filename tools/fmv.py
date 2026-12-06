@@ -171,11 +171,31 @@ def render(videos=None):
             xml.append(f'<partial-replace frame="{n}" tolerance="2" rect="{b[0]},{b[1]},{b[2]},{b[3]}">{p}</partial-replace>')
         xml.append('</str-replace>')
         open(d + '.xml', 'w').write('\n'.join(xml) + '\n')
+        open(d + '.rows', 'w').write(rows_key(rows))
         print(f'{name}: {len(xml) - 3} frames')
     return sorted(set(bad))
 
 
+def rows_key(rows):
+    return repr([{k: v for k, v in r.items() if k != 'line'} for r in rows])
+
+
+def stale():
+    """Videos whose rows changed since they were last rendered."""
+    out = []
+    for name, rows in load_spec().items():
+        p = os.path.join(OUT, name + '.rows')
+        if any(r['en'] for r in rows) and (not os.path.exists(p) or open(p).read() != rows_key(rows)):
+            out.append(name)
+    return out
+
+
 def apply(image):
+    todo = stale()
+    if todo:   # first run after this check existed re-renders everything once (~17 min)
+        bad = render(todo)
+        if bad:
+            print('\n'.join(bad))
     idx = os.path.join(OUT, 'target.idx')
     if os.path.exists(idx):
         os.remove(idx)
