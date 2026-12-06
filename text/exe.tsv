@@ -296,7 +296,7 @@
 800161f8	28	○ボタンをおしてみなさい	Try pressing ○!
 80016214	20	なまえがでたわよ	It got a name!
 80016228	12	うちゅう	Space
-80016234	20	%sが{01}%sにうまれた	%s was born{01}in %s!
+80016234	20	%sが{01}%sにうまれた	%s{01}born in %s
 80016248	16	はじめて！{01}＋鳩	First time!{01}＋鳩
 800163d0	24	ＮＯＷ空ＬＯＡＤＩＮＧ	NOW LOADING
 800163e8	28	うみにまうペンギンかかか	
@@ -320,7 +320,7 @@
 80150308	8	はじめ	New game
 8015031c	8	*だいじ	*Key Items
 8015032c	8	*おと	*Sounds
-80150350	8	すすむ	Next
+80150350	8	すすむ	Next  
 80150364	8	かべ	Wall
 8015036c	8	つち	Dirt
 80150374	8	そら	Sky
@@ -330,7 +330,7 @@
 80150394	8	じめん	Ground
 8015039c	8	おんも	Outside
 801503b0	8	は～い	Okaaay
-801503f0	8	すすむ	Next
+801503f0	8	すすむ	Next  
 80150428	8	やめる	Quit
 801501dc	4	壁	the wall
 801501e0	8	外周	the outer rim
@@ -343,3 +343,13 @@
 80150218	8	地面	the ground
 80150220	8	午前	This morning
 80150228	8	午後	This afternoon
+80150010	8	すすむ	Next  
+80150138	8	おと	Sounds
+8015014c	8	かべ	Wall
+80150154	8	つち	Dirt
+8015015c	8	そら	Sky
+80150164	8	みず	Water
+8015016c	8	やま	Mountain
+80150174	8	みなも	Shallows
+8015017c	8	じめん	Ground
+80150184	8	おんも	Outside

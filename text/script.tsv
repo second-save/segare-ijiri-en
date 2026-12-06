@@ -476,19 +476,19 @@
 800c8184	800c8156	code	4	みよう	Let's see
 800c8188	800c8156	code	6	のべよう	Let's tell
 800c818e	800c8156	raw	8	おうち	Home
-800c8196	800c8156	raw	8	あした	Tomorrow
-800c819e	800c819e	raw	12	あなたは？	Who are you?
+800c8196	800c8156	raw	8	あした	Morrow
+800c819e	800c819e	raw	12	あなたは？	Who are u?
 800c81aa	800c819e	raw	12	あのはなし	That Story
 800c81b6	800c819e	raw	12	あらいさん	Arai
 800c81c2	800c819e	raw	8	あんた	You
-800c81ca	800c819e	raw	12	いけでは…	In the pond...
+800c81ca	800c819e	raw	12	いけでは…	In a pond
 800c81d6	800c819e	raw	18	いらっしゃいませ	Welcome!
 800c81e8	800c819e	raw	8	うんこ	Poop
 800c81f0	800c819e	raw	14	うんどうかい	Sports Day
-800c81fe	800c819e	raw	10	おつかれ	Good Work
+800c81fe	800c819e	raw	10	おつかれ	Good job
 800c8208	800c819e	raw	12	おとこのこ	Boy
 800c8214	800c819e	raw	10	おにもつ	Baggage
-800c821e	800c821e	raw	10	おはよう	Good morning
+800c821e	800c821e	raw	10	おはよう	Morning!
 800c8228	800c821e	raw	12	おんなのこ	Girl
 800c8234	800c821e	raw	6	かべ	Wall
 800c823a	800c821e	raw	16	かわいこちゃん	Angel
@@ -498,20 +498,20 @@
 800c826a	800c821e	raw	6	ＣＧ	CG
 800c8270	800c821e	raw	14	しらないヒト	Stranger
 800c827e	800c821e	raw	12	しょうかい	Intro
-800c828a	800c821e	raw	8	すうじ	Numbers
+800c828a	800c821e	raw	8	すうじ	Digits
 800c8292	800c821e	raw	10	てっぱん	Griddle
 800c829c	800c829c	raw	6	どあ	Door
 800c82a2	800c829c	raw	8	とけい	Timer
-800c82aa	800c829c	raw	12	なにのむ？	Drink what?
+800c82aa	800c829c	raw	12	なにのむ？	Drinks?
 800c82b6	800c829c	raw	10	にちよう	Sunday
 800c82c0	800c829c	raw	10	にゅーす	News
-800c82ca	800c829c	raw	8	のーと	Notebook
+800c82ca	800c829c	raw	8	のーと	Notes
 800c82d2	800c829c	raw	12	はげあたま	Bald Head
 800c82de	800c829c	raw	8	はてな	Huh?
 800c82e6	800c829c	raw	14	ひっさつわざ	Finisher
 800c82f4	800c829c	raw	16	ふすまのすきま	Door Gap
-800c8304	800c829c	raw	10	へんしん	Transform
-800c830e	800c829c	raw	10	ほうかご	After School
+800c8304	800c829c	raw	10	へんしん	Change!
+800c830e	800c829c	raw	10	ほうかご	Recess
 800c8318	800c8318	raw	14	むかしばなし	Folk Tale
 800c8326	800c8318	raw	12	もうじゅう	Beast
 800c8332	800c8318	raw	10	りょうり	Cooking
@@ -523,12 +523,12 @@
 800c8376	800c8318	raw	12	おといじり	Sound Play
 800c8382	800c8318	raw	10	かいふく	Recovery
 800c838c	800c8318	raw	12	かきごおり	Shaved Ice
-800c8398	800c8398	raw	14	カトリセンコ	Mosquito Coil
+800c8398	800c8398	raw	14	カトリセンコ	Mozzie Coil
 800c83a6	800c8398	raw	14	きふじんよう	For Ladies
 800c83b4	800c8398	raw	10	カラオケ	Karaoke
 800c83be	800c8398	raw	12	９かいうら	Back of 9F
 800c83ca	800c8398	raw	12	きょだいか	Giantify
-800c83d6	800c8398	raw	10	クロしげ	Kuroshige
+800c83d6	800c8398	raw	10	クロしげ	Kurosige
 800c83e0	800c8398	raw	12	ことばじり	Last Word
 800c83ec	800c8398	raw	8	コビン	Kobin
 800c83f4	800c8398	raw	8	コビン	Kobin
@@ -544,9 +544,9 @@
 800c8460	800c841e	raw	10	つっこみ	Comeback
 800c846a	800c841e	raw	10	つっこみ	Comeback
 800c8474	800c841e	raw	8	テレビ	TV
-800c847c	800c841e	raw	8	てんち	Heaven and Earth
+800c847c	800c841e	raw	8	てんち	Cosmos
 800c8484	800c841e	raw	8	でんわ	Phone
-800c848c	800c841e	raw	12	ながれぼし	Shooting Star
+800c848c	800c841e	raw	12	ながれぼし	Meteor
 800c8498	800c8498	raw	14	にのみやくん	Ninomiya
 800c84a6	800c8498	raw	14	にのみやさん	Mr. Ninomiya
 800c84b4	800c8498	raw	16	にのみやちゃん	Lil Ninomiya
@@ -555,28 +555,28 @@
 800c84dc	800c8498	raw	12	ばくしょう	Big Laugh
 800c84e8	800c8498	raw	8	バトル	Battle
 800c84f0	800c8498	raw	8	バンド	Band
-800c84f8	800c8498	raw	12	ひみつきち	Secret Base
-800c8504	800c8498	raw	6	ひも	String
+800c84f8	800c8498	raw	12	ひみつきち	Hideout
+800c8504	800c8498	raw	6	ひも	Cord
 800c850a	800c8498	raw	10	びんびん	Tingly
 800c8514	800c8498	raw	18	フーセンおじさん	Balloon Man
 800c8526	800c8498	raw	16	ブラックホール	Black Hole
 800c8536	800c8498	raw	8	まきば	Ranch
-800c853e	800c8498	raw	8	まつり	Festival
-800c8546	800c8498	raw	8	まんぼ	Sunfish
+800c853e	800c8498	raw	8	まつり	Fest
+800c8546	800c8498	raw	8	まんぼ	Mambo
 800c854e	800c8498	raw	18	もうじゅうキング	Beast King
 800c8560	800c8498	raw	12	もようがえ	Redecorate
 800c856c	800c8498	raw	12	もようがえ	Redecorate
 800c8578	800c8498	raw	10	モリモリ	Hearty
-800c8582	800c8498	raw	10	やきいも	Baked Yam
-800c858c	800c8498	raw	8	りきし	Sumo Wrestler
+800c8582	800c8498	raw	10	やきいも	Hot yam
+800c858c	800c8498	raw	8	りきし	Sumo
 800c8594	800c8498	raw	16	れんだだいおう	Mash King
-800c85a4	800c8498	raw	12	ろてんぶろ	Outdoor Bath
+800c85a4	800c8498	raw	12	ろてんぶろ	Hot spring
 800c85b0	800c8498	raw	10	わきやく	Sidekick
 800c85ba	800c8498	raw	16	ステレオ・モノ	Stereo/Mono
 800c85ca	800c8498	raw	18	ブルブルドーザー	Shimmy Dozer
-800c85dc	800c8498	raw	6	ひも	String
-800c85e2	800c8498	raw	6	ひも	String
-800c85e8	800c8498	raw	6	ひも	String
+800c85dc	800c8498	raw	6	ひも	Cord
+800c85e2	800c8498	raw	6	ひも	Cord
+800c85e8	800c8498	raw	6	ひも	Cord
 800c85ee	800c8498	raw	16	インベダンペイ	Invader Dampei
 800c85fe	800c8498	raw	14	せがれラリー	Sonny Rally
 800c860c	800c8498	raw	14	ママノボりん	Mom Climbin'
@@ -594,9 +594,9 @@
 800c86c6	800c8498	raw	16	ことばのかけら	Word Scrap
 800c86d6	800c8498	raw	16	ことばのかけら	Word Scrap
 800c86e6	800c8498	raw	16	ことばのかけら	Word Scrap
-800c86f6	800c8498	raw	10	しょくご	After Meal
-800c8700	800c8498	raw	10	しょくご	After Meal
-800c870a	800c8498	raw	10	しょくご	After Meal
+800c86f6	800c8498	raw	10	しょくご	Full up
+800c8700	800c8498	raw	10	しょくご	Full up
+800c870a	800c8498	raw	10	しょくご	Full up
 800c8714	800c8714	code	16	まず、このおとを{01}ききなさい	First, listen{01}to this sound
 800c8724	800c8724	code	4	・・・	...
 800c8728	800c8728	code	24	いまのおとがする{01}モノに{01}さわってきなさい	Go touch the{01}thing that makes{01}that sound
@@ -2375,7 +2375,7 @@
 800cd68e	800cd68e	code	12	コードネーム{01}ＭＯＮ	Alias{01}MON
 800cd69a	800cd69a	code	12	コードネーム{01}ＢＡＬ	Alias{01}BAL
 800cd6a6	800cd6a6	code	10	ながれにまかせろ！	Flow with it!
-800cd6b0	800cd6b0	code	10	うちゅうをさがせ！	Search space!
+800cd6b0	800cd6b0	code	10	うちゅうをさがせ！	Seek space!
 800cd6ba	800cd6ba	code	18	ブラックホール{01}があやしいぞ！	Black Hole{01}looks fishy!
 800cd6cc	800cd6cc	code	16	＊ボタンを{01}れんだするな！	Don't mash{01}the ＊ button!
 800cd6dc	800cd6dc	code	16	ブラックホールに{01}すわれろ！	Sucked in{01}Black Hole!
@@ -2435,7 +2435,7 @@
 800cd956	800cd956	code	14	ラブ{01}あかいいときれる	Love{01}String snaps
 800cd964	800cd964	code	16	ラッキーポイント{01}もくせい	Lucky Point{01}Jupiter
 800cd974	800cd974	code	10	きょうの{01}Ａがた	Today's{01}Type A
-800cd97e	800cd97e	code	16	モノマネが{01}よいでしょう。	Mimicry is{01}a good idea.
+800cd97e	800cd97e	code	16	モノマネが{01}よいでしょう。	Try{01}mimicry.
 800cd98e	800cd98e	code	14	マネー{01}こずかいていし	Money{01}Allowance halted
 800cd99c	800cd99c	code	16	ラッキーカラー{01}たぶんあか？	Lucky Color{01}Red, maybe?
 800cd9ac	800cd9ac	code	12	ラブ{01}１しょう２はい	Love{01}1W 2L
@@ -2463,10 +2463,10 @@
 800cdb1e	800cdb1e	code	18	ラッキーしごと{01}にんじゃ（いが）	Lucky Job{01}Ninja
 800cdb30	800cdb30	code	16	ラッキーフレンド{01}すずきくん	Lucky Friend{01}Suzuki
 800cdb40	800cdb40	code	10	では、またあした	See you tomorrow
-800cdb4a	800cdb4a	code	14	１２ばん{01}マンボります！	No. 12{01}Mambo!
+800cdb4a	800cdb4a	code	14	１２ばん{01}マンボります！	#12{01}Mambo!
 800cdb58	800cdb58	code	6	ステレオ	Stereo
 800cdb5e	800cdb5e	code	6	モノラル	Mono
-800cdb64	800cdb64	code	16	なかにてがみが{01}はいっていた	There was a{01}letter inside
+800cdb64	800cdb64	code	16	なかにてがみが{01}はいっていた	A letter{01}was inside
 800cdb74	800cdb74	code	14	♪アフロ♪{01}♪空デカ♪	~Afro~{01}Big
 800cdb82	800cdb82	code	4	パパー	Pa!
 800cdb86	800cdb86	code	10	きんにくさいこー	Muscles Rule
@@ -2475,7 +2475,7 @@
 800cdbc0	800cdbc0	code	18	いしきがだんだん{01}うすれてきた。	My mind is{01}slowly fading.
 800cdbd2	800cdbd2	code	8	「メロンあじ」	"Melon"
 800cdbda	800cdbda	code	22	きょうはあのこと、{01}はじめてのデート。	Today: my first{01}date with her.
-800cdbf0	800cdbf0	code	28	えいがをみたあと、{01}ふたりでこうえんへ{01}いった。	After the movie,{01}we went to the{01}park together.
+800cdbf0	800cdbf0	code	28	えいがをみたあと、{01}ふたりでこうえんへ{01}いった。	After the film,{01}we went to{01}the park.
 800cdc0c	800cdc0c	code	30	はじめてのキス。{01}ぼくはドキドキ。{01}あまいメロンあじ。	First kiss.{01}Thump-thump.{01}Sweet melon.
 800cdc2a	800cdc2a	code	10	あのこのなまえは…	Her name is...
 800cdc34	800cdc34	code	20	ささきいじろう{01}４８さい{01}バツイチ	Ijiro S.{01}48{01}Divorced
@@ -2530,10 +2530,10 @@
 800cdfe4	800cdfe4	code	8	「アズキあじ」	"Azuki"
 800cdfec	800cdfec	code	24	むしあつい{01}はなびたいかいの{01}ひに、おれは	On a muggy{01}fireworks show{01}day, I
 800ce004	800ce004	code	22	アズキあじの{01}かきごおりを{01}たべたさ。	Ate azuki{01}shaved ice,{01}yup.
-800ce01a	800ce01a	code	8	まずかったさ。	It was gross.
+800ce01a	800ce01a	code	8	まずかったさ。	Gross.
 800ce022	800ce022	code	18	でも{01}がんばって{01}たべたさ。	But I{01}forced it{01}down.
 800ce034	800ce034	code	14	おなかを{01}こわしたさ。	Belly paid{01}for it.
-800ce042	800ce042	code	22	とうとう{01}びょういんへ{01}はこばれたさ。	In the end,{01}I got carried{01}to a hospital.
+800ce042	800ce042	code	22	とうとう{01}びょういんへ{01}はこばれたさ。	In the end,{01}I went to{01}hospital.
 800ce058	800ce058	code	22	これってどっかで{01}きいたこと{01}あるゾ？	Haven't I heard{01}this before?
 800ce06e	800ce06e	code	4	おわり	End
 800ce072	800ce072	code	24	わたなべやすひと{01}のにっきより{01}ばっすい	Yasuhito W.{01}Diary{01}Excerpt
@@ -2542,9 +2542,9 @@
 800ce094	800ce094	code	20	キミは{01}せきぞうこわし{01}ドキッ！	You broke{01}a statue{01}Gulp!
 800ce0a8	800ce0a8	code	6	ふっかつ	Rise
 800ce0ae	800ce0ae	code	6	しっぱい	Failed
-800ce0b4	800ce0b4	code	16	なかにてがみが{01}はいっていた	There was a{01}letter inside
+800ce0b4	800ce0b4	code	16	なかにてがみが{01}はいっていた	A letter{01}was inside
 800ce0c4	800ce0c4	code	22	♪シャアせんよう♪{01}♪空空バス空空空♪	~Char's Own~{01}Bus
-800ce0da	800ce0da	code	16	なかにてがみが{01}はいっていた	There was a{01}letter inside
+800ce0da	800ce0da	code	16	なかにてがみが{01}はいっていた	A letter{01}was inside
 800ce0ea	800ce0ea	code	20	♪さがさないで♪{01}♪空空ください♪	~Don't Search~{01}~ Please ~
 800ce0fe	800ce0fe	code	18	あなたのひみつを{01}あてちゃうよ鳩	I'll guess your{01}secret鳩
 800ce110	800ce110	code	8	Ｈのかいすう	H Count
@@ -2558,8 +2558,8 @@
 800ce16c	800ce16c	code	4	…まだ	Not yet
 800ce170	800ce170	code	14	なんびきか{01}うまれてるよ	A few have{01}been born
 800ce17e	800ce17e	code	14	５ひき{01}とっぱしました	5 got{01}through
-800ce18c	800ce18c	code	14	１０ぴき{01}とっぱしました	10 got{01}through
-800ce19a	800ce19a	code	14	１５ひき{01}とっぱしました	15 got{01}through
+800ce18c	800ce18c	code	14	１０ぴき{01}とっぱしました	10{01}got by
+800ce19a	800ce19a	code	14	１５ひき{01}とっぱしました	15{01}got by
 800ce1a8	800ce1a8	code	22	「まきばおう」{01}の{01}しょうごうをえた	Earned the title{01}"Pasture King"
 800ce1be	800ce1be	code	8	せけんのてんち	Ups{01}Downs
 800ce1c6	800ce1c6	code	4	ふつう	Norm
@@ -2577,7 +2577,7 @@
 800ce26a	800ce26a	code	24	あなたこそは{01}ほんとうの{01}せがれマスター	You are the{01}true{01}Sonny Master
 800ce282	800ce282	code	22	そんなあなたに{01}とっておきの{01}ひみつ	A special{01}secret for{01}you
 800ce298	800ce298	code	18	ほしのかなたの{01}むすめにあいて	Meet the girl{01}beyond the stars
-800ce2aa	800ce2aa	code	18	さらなるかなたの{01}せいれいさがせ	Find the spirit{01}further beyond
+800ce2aa	800ce2aa	code	18	さらなるかなたの{01}せいれいさがせ	Seek spirit{01}beyond
 800ce2bc	800ce2bc	code	14	３１００{01}たどりつくとき	Reaching{01}3100
 800ce2ca	800ce2ca	code	22	「セ」のつく{01}ボタンが{01}こううんをよぶ	The "Se" button{01}brings{01}good luck
 800ce2e0	800ce2e0	code	16	５つのしょうごう{01}めざして	Aim for all{01}5 titles
@@ -2588,7 +2588,7 @@
 800ce326	800ce326	code	12	ものずきな{01}やつめ	What a weirdo{01}you are
 800ce332	800ce332	code	20	おまえが{01}つよいのは{01}よくわかった	I see that{01}you're strong
 800ce346	800ce346	code	4	しかし	But
-800ce34a	800ce34a	code	20	おれいに{01}おれさまと{01}しょうぶだ！	As thanks,{01}you get to{01}fight me!
+800ce34a	800ce34a	code	20	おれいに{01}おれさまと{01}しょうぶだ！	As thanks,{01}fight me!
 800ce35e	800ce35e	code	10	せがれのこうげき	Sonny attacks
 800ce368	800ce368	code	14	ミス！{01}あたらなかった	Miss!{01}It didn't hit
 800ce376	800ce376	code	20	１ポイントの{01}ダメージを{01}あたえた	Dealt 1 point{01}of damage
@@ -2613,20 +2613,20 @@
 800ce480	800ce480	code	14	ゲージ{01}鳩鳩鳩鳩鳩鳩ー	Gauge{01}鳩鳩鳩鳩鳩鳩--
 800ce48e	800ce48e	code	14	ゲージ{01}鳩鳩鳩鳩鳩鳩鳩	Gauge{01}鳩鳩鳩鳩鳩鳩鳩
 800ce49c	800ce49c	code	8	おつかれさん！	Good work!
-800ce4a4	800ce4a4	code	8	ブルブルＯＮ	Rumble ON
-800ce4ac	800ce4ac	code	8	ブルブルＯＦＦ	Rumble OFF
+800ce4a4	800ce4a4	code	8	ブルブルＯＮ	Rumble on
+800ce4ac	800ce4ac	code	8	ブルブルＯＦＦ	Rumble off
 800ce4b4	800ce4b4	code	10	もえつきようかな	Maybe burn out
-800ce4be	800ce4be	code	10	くるまよいしよかな	Maybe car-sick
+800ce4be	800ce4be	code	10	くるまよいしよかな	Carsick?
 800ce4c8	800ce4c8	code	8	のぼろうかな	Climb?
-800ce4d0	800ce4d0	code	8	そろえようかな	Maybe line up
-800ce4d8	800ce4d8	code	8	ふんばろうかな	Maybe brace
+800ce4d0	800ce4d0	code	8	そろえようかな	Line up?
+800ce4d8	800ce4d8	code	8	ふんばろうかな	Brace?
 800ce4e0	800ce4e0	code	14	ランジェリーパブ{01}{01}	Lingerie Pub{01}{01}
 800ce4ee	800ce4ee	code	14	{01}{01}「フロントホック」	{01}{01}"Front Clasp"
 800ce4fc	800ce4fc	code	14	スーパーロボット{01}{01}	Super Robot{01}{01}
 800ce50a	800ce50a	code	12	{01}{01}「ザ空セール」	{01}{01}"The Sale"
 800ce516	800ce516	code	26	ラスボスは{01}しょうとく。{01}れきしＰＲＧゲーム	Last boss:{01}Shotoku.{01}History RPG
 800ce530	800ce530	code	12	「しょうとくたいじ」	"Slay Shotoku"
-800ce53c	800ce53c	code	14	かんどうれんあい{01}えいが	Touching romance{01}movie
+800ce53c	800ce53c	code	14	かんどうれんあい{01}えいが	Sob{01}story
 800ce54a	800ce54a	code	24	あるひとつぜん{01}タイが{01}だいこんらんに？	One day, all of{01}Thailand{01}is in chaos?
 800ce562	800ce562	code	10	「タイパニック」	"Thai Panic"
 800ce56c	800ce56c	code	14	わふうレストラン{01}{01}	Japanese Eatery{01}{01}

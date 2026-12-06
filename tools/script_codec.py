@@ -51,7 +51,7 @@ copy:
     addiu $t3, $t3, 1
     sw $t3, 0($a1)
     addiu $a2, $a2, 1
-    j EXTRET
+    jr $ra
     sw $a2, 0($a0)
 esc:
     move $t1, $a2
@@ -72,36 +72,20 @@ jumplow:
     nop
 """
 
-# Tail return (the list readers decode a string, then read on past its NUL): the first JUMP of a string saves
-# where it was (its NUL, JUMP lo hi 00); when the decoded text reaches a NUL elsewhere, the decoder goes back there.
-# The two pieces live in dead code the glyph hooks left in both renderers (build.RENDERERS); RET in ticker slack.
+# A jump that lands on a NUL ends the string there (the decoder stores that NUL as its position and returns):
+# overflow tails of the stage menu lists end with a jump back to their slot's NUL, so the list reader goes on
+# to the next string. No global state: the game decodes several strings at once (text + prompts).
+# EXTJMP lives in dead code the glyph hooks left in a renderer (build.RENDERERS).
 MENU_END = 0x800C818E   # stage menu records (title, "Txx xx", word lists) end where the raw word list starts
-EXTRET, EXTJMP, RET = 0x8002BFF0, 0x8002C5E0, 0x800358DC
-EXT_END = {EXTRET: 0x8002C01C, EXTJMP: 0x8002C60C}
-EXTRET_ASM = """
+EXTJMP, EXTJMP_END = 0x8002C5E0, 0x8002C60C
+EXTJMP_ASM = """
+    move $a2, $t2
     lbu $v0, 0($a2)
-    lui $t0, %hi(RET)
-    lw $v1, %lo(RET)($t0)
-    bne $v0, $zero, out
     nop
-    beq $v1, $zero, out
-    sw $zero, %lo(RET)($t0)
-    move $a2, $v1
+    bne $v0, $zero, TOP
     sw $a2, 0($a0)
-out:
     jr $ra
     nop
-"""
-EXTJMP_ASM = """
-    lui $t0, %hi(RET)
-    lw $v1, %lo(RET)($t0)
-    addiu $t3, $a2, 3
-    bne $v1, $zero, skip
-    move $a2, $t2
-    sw $t3, %lo(RET)($t0)
-skip:
-    j TOP
-    sw $a2, 0($a0)
 """
 
 LOW = 0x80010000   # index entries below 0x8000 point at LOW + 2*v (EXE slot slack), others at BASE + 2*v
@@ -213,10 +197,14 @@ def list_continuations(rows):
     return out
 
 
-def put_jump(exe, at, a):
+def jump_bytes(a):
     op, rel = (JUMP, a - BASE) if a >= BASE else (LJUMP, a - LOW)
     assert not rel & 1 and 0 <= rel < 0x20000, hex(a)
-    struct.pack_into('<BHB', exe, at - FILE0, op, rel // 2, 0)
+    return struct.pack('<BH', op, rel // 2)
+
+
+def put_jump(exe, at, a):
+    exe[at - FILE0:at - FILE0 + 4] = jump_bytes(a) + b'\0'
 
 
 def layout(exe, rows, outputs, low=()):
@@ -239,41 +227,67 @@ def layout(exe, rows, outputs, low=()):
     exe[lo - FILE0:hi - FILE0] = bytes(hi - lo)
     space, tails, errors, placed = Space(), [], [], {}
     for h, end in zip(heads, ends):
-        p = h
-        members = blocks[h]
-        for idx, a in enumerate(members):
-            kind, o = outputs[a]
-            last = idx == len(members) - 1
-            if enc[a] is None:
-                data = o + b'\0'
-            else:
-                data = b''.join(enc[a]) + b'\0'
-            # same text already placed: jump to it (the decoder comes back to the jump's NUL, so lists read on)
-            if enc[a] is not None and o in placed and len(data) > 4 and end - p >= 4:
-                put_jump(exe, p, placed[o])
-                p += 4
-                continue
-            if p + len(data) <= end or (enc[a] is None):
-                if enc[a] is not None and not p & 1 and p + len(data) <= end:
-                    placed.setdefault(o, p)
-                if p + len(data) > end:
-                    errors.append(f'{a:08x}: {kind} string does not fit its block'); data = data[:end - p]
-                exe[p - FILE0:p - FILE0 + len(data)] = data
-                p += len(data)
-                continue
-            if not last:
-                errors.append(f'{a:08x}: list string overflows block {h:08x} (shorten it or its siblings)')
-                # still write what fits, jump tail so it stays readable
-            room = end - p - 4  # keep JUMP lo hi NUL
-            if room < 0:
-                errors.append(f'{a:08x}: no room even for a jump in block {h:08x}'); p = end; continue
-            units, used, k_ = enc[a], 0, 0
-            while k_ < len(units) and used + len(units[k_]) <= room:
-                used += len(units[k_]); k_ += 1
-            head_bytes = b''.join(units[:k_])
-            exe[p - FILE0:p - FILE0 + len(head_bytes)] = head_bytes
-            tails.append((p + len(head_bytes), units[k_:]))
-            p = end
+        members, force = blocks[h], set()
+        while True:   # redone with an earlier member forced into a tail when a jump-back would need an odd NUL
+            p, btails, bplaced, berrors, redo = h, [], {}, [], False
+            for idx, a in enumerate(members):
+                kind, o = outputs[a]
+                last = idx == len(members) - 1
+                data = o + b'\0' if enc[a] is None else b''.join(enc[a]) + b'\0'
+                # same text already placed: jump to it (outside the menu lists, which read on past each NUL)
+                if enc[a] is not None and o in placed and len(data) > 4 and end - p >= 4 and h >= MENU_END:
+                    put_jump(exe, p, placed[o])
+                    p += 4
+                    continue
+                if kind == 'raw':   # word-list names are read in place by index (0x80025FC0, no decoding)
+                    if p > a or len(data) > slots[a]:
+                        berrors.append(f'{a:08x}: raw name does not fit its own slot ({len(data)} > {slots[a]})')
+                    exe[max(p, a) - FILE0:a + slots[a] - FILE0] = bytes(a + slots[a] - max(p, a))
+                    p = max(p, a)
+                    data = data[:slots[a]]
+                    if a + len(data) + 4 <= a + slots[a]:   # the rest of the slot: free space (names are read by index)
+                        space.add(a + len(data), a + slots[a])
+                    exe[p - FILE0:p - FILE0 + len(data)] = data
+                    p = a + slots[a]
+                    continue
+                if a not in force and (p + len(data) <= end or enc[a] is None):
+                    if enc[a] is not None and not p & 1 and p + len(data) <= end:
+                        bplaced.setdefault(o, p)
+                    if p + len(data) > end:
+                        berrors.append(f'{a:08x}: {kind} string does not fit its block'); data = data[:end - p]
+                    exe[p - FILE0:p - FILE0 + len(data)] = data
+                    p += len(data)
+                    continue
+                if not last and a not in force:
+                    berrors.append(f'{a:08x}: list string overflows block {h:08x} (shorten it or its siblings)')
+                room = end - p - 4  # keep JUMP lo hi NUL
+                if room < 0:
+                    prev = [m for m in members[:idx] if enc[m] is not None and m not in force]
+                    if h < MENU_END and prev:
+                        force.add(prev[-1]); redo = True; break
+                    berrors.append(f'{a:08x}: no room even for a jump in block {h:08x}'); p = end; break
+                units, used, k_ = enc[a], 0, 0
+                while a not in force and k_ < len(units) and used + len(units[k_]) <= room:
+                    used += len(units[k_]); k_ += 1
+                back = None
+                if h < MENU_END:   # jump back to an even NUL right after this slot's jump: at+3 (or at+4 if last)
+                    while k_ and (p + used + 3) & 1 and (not last or p + used + 4 >= end):
+                        k_ -= 1; used -= len(units[k_])
+                    back = p + used + 3 + ((p + used + 3) & 1)
+                    if back & 1 or (back > p + used + 3 and (not last or back >= end)):
+                        prev = [m for m in members[:idx] if enc[m] is not None and m not in force]
+                        if prev:
+                            force.add(prev[-1]); redo = True; break
+                        berrors.append(f'{a:08x}: no even NUL for the jump back in block {h:08x}')
+                head_bytes = b''.join(units[:k_])
+                exe[p - FILE0:p - FILE0 + len(head_bytes)] = head_bytes
+                btails.append((p + len(head_bytes), units[k_:] + ([jump_bytes(back)] if back else [])))
+                p = p + used + 4 if not last else end
+            if not redo:
+                break
+        tails += btails; errors += berrors
+        for o, at in bplaced.items():
+            placed.setdefault(o, at)
         if end not in continues:   # a stage-menu word list reads on into the next block: padding stays NUL
             space.add(p, end)
     lowspace = Space()
@@ -298,10 +312,11 @@ def layout(exe, rows, outputs, low=()):
     for at, units in sorted(tails, key=lambda t: -sum(map(len, t[1]))):
         while True:
             rest = b''.join(units)
-            a = alloc(len(rest) + 1)
+            end_ = b'' if units[-1][:1] in (bytes([JUMP]), bytes([LJUMP])) and len(units[-1]) == 3 else b'\0'
+            a = alloc(len(rest) + len(end_))
             if a is not None:
                 put_jump(exe, at, a)
-                exe[a - FILE0:a - FILE0 + len(rest) + 1] = rest + b'\0'
+                exe[a - FILE0:a - FILE0 + len(rest) + len(end_)] = rest + end_
                 break
             big = max([space, lowspace], key=lambda sp: sp.biggest())
             if big.biggest() < 6:
@@ -339,31 +354,28 @@ def emulate(exe, addr, table=TABLE):
 
 def next_string(exe, addr):
     """Where the list reader (sequential decode, then past the NUL) lands after this string."""
-    p, ret = addr, None
+    p = addr
     while exe[p - FILE0]:
         b = exe[p - FILE0]
         if b == 1:
             p += 2
         elif b in (JUMP, LJUMP):
-            ret = ret or p + 3     # the decoder comes back to this JUMP's NUL (EXTJMP/EXTRET)
             p = (BASE if b == JUMP else LOW) + 2 * (exe[p - FILE0 + 1] | exe[p - FILE0 + 2] << 8)
         else:
             p += 1
-    return (ret or p) + 1
+    return p + 1
 
 
 def patch_decoder(exe, table):
     import mips
-    syms = {'TABLEM4': table - 4, 'BASE': BASE, 'EXTRET': EXTRET, 'EXTJMP': EXTJMP, 'RET': RET}
+    syms = {'TABLEM4': table - 4, 'BASE': BASE, 'EXTJMP': EXTJMP}
     code, s = mips.assemble(DECODER_ASM, DECODER, syms)
     assert len(code) <= DECODER_END - DECODER, len(code)
     exe[DECODER - FILE0:DECODER - FILE0 + len(code)] = code
     syms['TOP'] = s['top']
-    for at, src in ((EXTRET, EXTRET_ASM), (EXTJMP, EXTJMP_ASM)):
-        c, _ = mips.assemble(src, at, syms)
-        assert at + len(c) <= EXT_END[at], hex(at)
-        exe[at - FILE0:at - FILE0 + len(c)] = c
-    exe[RET - FILE0:RET - FILE0 + 4] = bytes(4)
+    c, _ = mips.assemble(EXTJMP_ASM, EXTJMP, syms)
+    assert EXTJMP + len(c) <= EXTJMP_END
+    exe[EXTJMP - FILE0:EXTJMP - FILE0 + len(c)] = c
 
 
 def outputs_from_tsv(encode_en):
@@ -392,8 +404,8 @@ def apply(exe, encode_en, low=()):
     errors, stats = layout(exe, rows, outs, low)
     patch_decoder(exe, stats['table'])
     import numpy as np
-    allowed = [(xs.TEXT_LO, xs.TEXT_HI), (TABLE, TABLE + 2 * NCODES), (DECODER, DECODER_END), (RET, RET + 4)] + \
-        [tuple(g) for g in low] + list(EXT_END.items())
+    allowed = [(xs.TEXT_LO, xs.TEXT_HI), (TABLE, TABLE + 2 * NCODES), (DECODER, DECODER_END), (EXTJMP, EXTJMP_END)] + \
+        [tuple(g) for g in low]
     for i in np.flatnonzero(np.frombuffer(before, np.uint8) != np.frombuffer(bytes(exe), np.uint8)):
         a = int(i) + FILE0
         if not any(x <= a < y for x, y in allowed):
@@ -412,6 +424,10 @@ def apply(exe, encode_en, low=()):
                     errors.append(f'{a:08x}: decodes wrong')
                 p = next_string(exe, p)
             else:
+                if k == 'raw':   # pinned at its own address (read by index); the slot's rest may hold other text
+                    if p > a:
+                        errors.append(f'{a:08x}: raw name not at its address')
+                    p = a
                 if exe[p - FILE0:p - FILE0 + len(want) + 1] != want + b'\0':
                     errors.append(f'{a:08x}: {k} bytes moved')
                 p += len(want) + 1
