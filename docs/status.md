@@ -47,9 +47,10 @@
    through all pages; route in docs/re/text.md). SGRTIMAZ.BIN has no Japanese UI labels left to redraw.
    Fixed 2026-12-06: the scene-text decoder read registers in R3000 load delay slots (wrong dictionary entries; hung on the settings
    screen). mips.assemble now rejects load-delay hazards.
-6. Debug tool: tools/debug/warp.sh REC (warp.lua swaps the first stage menu record; record = the script block
-   after each "Txx xx", whose map then loads). Verified: rec 5 -> T05, rec 12 -> T12 played in English.
-   Circle-mash takes the first reel options only: other phrase branches need routes with down presses.
+6. Debug tool: tools/debug/warp.sh REC (warp.lua moves the script pointer, gp+0x65c, at the first menu opcode
+   0x0301 [rec, k, k reel sizes] to stage REC's own opcode, so its real menu and script run). PICK=n takes the
+   n-th option of every reel. tools/debug/tour.sh OUT "1 2 3" = all 48 stages x picks, 3 emulators at a time.
+   (Before 2026-12-06 evening the warp swapped only the record and kept rec 1's 2-reel layout: 3rd reels missing.)
    Tour of all 48 records (work/qa/tour) reviewed 2026-12-06: list garbling fixed (overflow tails return to the
    string's NUL), 48 mis-classified lines translated, essay reels reworked (docs/essay-brief.md).
    A stage's third menu row showing the next list item ("Hmm...") is the original's behaviour.

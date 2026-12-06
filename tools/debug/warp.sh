@@ -2,7 +2,7 @@
 # warp.sh REC OUTDIR [FRAMES] [MASH]: play stage menu record REC (1..48, see warp.lua) on the current build from the
 # house, pressing circle every MASH frames (default 150) for FRAMES frames (default 3000), shots every 50.
 # The house savestate is made once per build (cold boot + work/qa/ng_house.txt) and kept in work/qa/states/.
-# Env CUE = another build. Prints the run's log (menus, scripts, maps).
+# Env CUE = another build, PICK = reel option to take (1..3, default 1), EVERY = shot interval. Prints the run's log (menus, scripts, maps).
 set -e
 R="$(cd "$(dirname "$0")/../.." && pwd)"; REC="$1"; OUT="$2"; FRAMES="${3:-3000}"; MASH="${4:-150}"
 CUE="${CUE:-$R/build/Segare Ijiri (English).cue}"
@@ -20,7 +20,7 @@ if [ ! -f "$STATE" ]; then
   rm -rf "$OUT.boot"
 fi
 # from the house: circle opens the trinket screen, cross closes it, then circle reaches the first stage menu
-CARD="$CARD" CUE="$CUE" "$R/tools/run.sh" "$OUT" --debugger --script "$R/tools/debug/warp.lua" --var "REC=$REC" \
+CARD="$CARD" CUE="$CUE" "$R/tools/run.sh" "$OUT" --debugger --script "$R/tools/debug/warp.lua" --var "REC=$REC" --var "PICK=${PICK:-1}" \
   --state-in "$STATE" --route-str "4 circle;200 -;4 cross;200 -;60 right;100 -;4 circle;150 -" \
-  --mash "$MASH" --mash-key circle --frames "$FRAMES" --shot-every 50 >/dev/null
+  --mash "$MASH" --mash-key circle --frames "$FRAMES" --shot-every "${EVERY:-50}" >/dev/null
 grep -v '^frame' "$OUT/log.txt"
