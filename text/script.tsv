@@ -27,14 +27,14 @@
 800c740c	800c740c	code	11	どんなこが{01}すき？	Your type?
 800c7417	800c740c	ascii	7	T03 03	
 800c741e	800c741e	code	7	はかまの{02}	Hakama{02}
-800c7425	800c741e	code	7	はくばの{02}	Whorse{02}
+800c7425	800c741e	code	7	はくばの{02}	White horse{02}
 800c742c	800c741e	code	7	やくばの{02}	Town hall{02}
 800c7433	800c741e	code	5	おう{05}	King{05}
-800c7438	800c741e	code	6	おうじ{05}	Pr.{05}
-800c743e	800c741e	code	5	おじ{05}	Uncle{05}
-800c7443	800c741e	code	7	さま{11}{03}	Lord{11}{03}
-800c744a	800c741e	code	7	マン{11}{03}	Man{11}{03}
-800c7451	800c741e	code	7	たま{11}{03}	Ball{11}{03}
+800c7438	800c741e	code	6	おうじ{05}	Prin{05}
+800c743e	800c741e	code	5	おじ{05}	Gran{05}
+800c7443	800c741e	code	7	さま{11}{03}	ce{11}{03}
+800c744a	800c741e	code	7	マン{11}{03}	Kong{11}{03}
+800c7451	800c741e	code	7	たま{11}{03}	ny{11}{03}
 800c7458	800c7458	code	16	ひっさつわざを{01}かんがえて！	Think up a{01}finishing move!
 800c7468	800c7458	ascii	7	T04 04	
 800c746f	800c7458	code	7	スーパー{02}	Super{02}
@@ -59,12 +59,12 @@
 800c7518	800c7518	code	10	やみあがり{14}{03}	Cured{14}{03}
 800c7522	800c7522	code	13	ナンバー{01}するとねん？	What's the{01}number, pal?
 800c752f	800c7522	ascii	7	T06 06	
-800c7536	800c7522	code	5	いち{05}	One{05}
-800c753b	800c7522	code	5	さん{05}	Three{05}
-800c7540	800c7522	code	4	ご{05}	Five{05}
-800c7544	800c7522	code	5	ごは{01}	Goha{01}
-800c7549	800c7522	code	6	ごうは{01}	Gouha{01}
-800c754f	800c7522	code	6	ばんは{01}	Banha{01}
+800c7536	800c7522	code	5	いち{05}	Pi{05}
+800c753b	800c7522	code	5	さん{05}	Four{05}
+800c7540	800c7522	code	4	ご{05}	Half{05}
+800c7544	800c7522	code	5	ごは{01}	e{01}
+800c7549	800c7522	code	6	ごうは{01}	th{01}
+800c754f	800c7522	code	6	ばんは{01}	pipe{01}
 800c7555	800c7522	code	8	うまい{11}{01}	Tasty{11}{01}
 800c755d	800c7522	code	8	きれい{11}{01}	Pretty{11}{01}
 800c7565	800c7522	code	9	かたい{11}{01}	Hard{11}{01}
@@ -92,35 +92,35 @@
 800c7623	800c75ce	code	11	ちょっぷする{15}{03}	chop it{15}{03}
 800c762e	800c762e	code	8	なんだこれは？	What is this?
 800c7636	800c762e	ascii	7	T09 09	
-800c763d	800c762e	code	5	えい{05}	Ei{05}
-800c7642	800c762e	code	5	ちん{05}	Chin{05}
-800c7647	800c762e	code	5	うん{05}	Un{05}
-800c764c	800c762e	code	4	り{05}	ri{05}
-800c7650	800c762e	code	4	こ{05}	ko{05}
-800c7654	800c762e	code	4	ち{05}	chi{05}
-800c7658	800c762e	code	9	あん{11}{10}{01}	An{11}{10}{01}
-800c7661	800c762e	code	10	じゃん{11}{10}{01}	Jan{11}{10}{01}
-800c766b	800c762e	code	11	しゃん{11}{10}{01}	Shan{11}{10}{01}
+800c763d	800c762e	code	5	えい{05}	Al{05}
+800c7642	800c762e	code	5	ちん{05}	Pe{05}
+800c7647	800c762e	code	5	うん{05}	Po{05}
+800c764c	800c762e	code	4	り{05}	ie{05}
+800c7650	800c762e	code	4	こ{05}	ni{05}
+800c7654	800c762e	code	4	ち{05}	op{05}
+800c7658	800c762e	code	9	あん{11}{10}{01}	n{11}{10}{01}
+800c7661	800c762e	code	10	じゃん{11}{10}{01}	s{11}{10}{01}
+800c766b	800c762e	code	11	しゃん{11}{10}{01}	y{11}{10}{01}
 800c7676	800c7676	code	13	なにが{01}あるんだっけ？	What was{01}there?
 800c7683	800c7676	ascii	7	T10 10	
-800c768a	800c7676	code	5	うん{05}	Un{05}
-800c768f	800c7676	code	5	めん{05}	Men{05}
-800c7694	800c7676	code	5	ちん{05}	Chin{05}
-800c7699	800c7676	code	5	どう{01}	Dou{01}
-800c769e	800c769e	code	4	こ{01}	Ko{01}
-800c76a2	800c769e	code	4	ち{01}	Chi{01}
-800c76a6	800c769e	code	7	かい{16}{01}	Kai{16}{01}
-800c76ad	800c769e	code	7	さい{16}{01}	Sai{16}{01}
+800c768a	800c7676	code	5	うん{05}	Po{05}
+800c768f	800c7676	code	5	めん{05}	So{05}
+800c7694	800c7676	code	5	ちん{05}	Pl{05}
+800c7699	800c7676	code	5	どう{01}	lo{01}
+800c769e	800c769e	code	4	こ{01}	op{01}
+800c76a2	800c769e	code	4	ち{01}	o{01}
+800c76a6	800c769e	code	7	かい{16}{01}	Cup{16}{01}
+800c76ad	800c769e	code	7	さい{16}{01}	Fest{16}{01}
 800c76b4	800c769e	code	10	めんだん{16}{01}	Talk{16}{01}
 800c76be	800c76be	code	16	「さよなら」{01}いっちゃうよ？	Gonna say{01}"Goodbye"?
 800c76ce	800c76be	ascii	7	T11 11	
-800c76d5	800c76be	code	5	しん{05}	Shin{05}
-800c76da	800c76be	code	5	にん{05}	Nin{05}
-800c76df	800c76be	code	5	ちん{05}	Chin{05}
-800c76e4	800c76be	code	5	ぼう{01}	Bou{01}
-800c76e9	800c76be	code	5	ぽう{01}	Pou{01}
-800c76ee	800c76be	code	5	ぽこ{01}	Poko{01}
-800c76f3	800c76be	code	9	たまらん{13}{01}	Can't stand it{13}{01}
+800c76d5	800c76be	code	5	しん{05}	Pa{05}
+800c76da	800c76be	code	5	にん{05}	Ni{05}
+800c76df	800c76be	code	5	ちん{05}	Pe{05}
+800c76e4	800c76be	code	5	ぼう{01}	tience{01}
+800c76e9	800c76be	code	5	ぽう{01}	nja{01}
+800c76ee	800c76be	code	5	ぽこ{01}	nis{01}
+800c76f3	800c76be	code	9	たまらん{13}{01}	Runs out{13}{01}
 800c76fc	800c76be	code	9	しずまん{13}{01}	Won't sink{13}{01}
 800c7705	800c76be	code	9	だまらん{13}{01}	Won't shut up{13}{01}
 800c770e	800c770e	code	11	なにして{01}あそぶ？	What shall we{01}play?
@@ -138,7 +138,7 @@
 800c776f	800c7768	ascii	7	T13 13	
 800c7776	800c7768	code	7	かーさん{05}	Mom{05}
 800c777d	800c7768	code	7	とーさん{05}	Dad{05}
-800c7784	800c7768	code	7	ウンババ{05}	Unbaba{05}
+800c7784	800c7768	code	7	ウンババ{05}	Unbaba?{05}
 800c778b	800c7768	code	6	あれ？{01}	Huh?{01}
 800c7791	800c7768	code	5	ああ{01}	Ah{01}
 800c7796	800c7768	code	5	おれ{01}	Me{01}
@@ -158,26 +158,26 @@
 800c7804	800c77b6	code	10	せがれぱん{18}{03}	Sonny-Pan{18}{03}
 800c780e	800c780e	code	14	もちあげて{01}ちょうだい。	Please lift{01}me up.
 800c781c	800c781c	ascii	7	T15 15	
-800c7823	800c781c	code	4	せ{05}	Se{05}
-800c7827	800c781c	code	4	お{05}	O{05}
-800c782b	800c781c	code	4	ほ{05}	Ho{05}
-800c782f	800c781c	code	4	ー{05}	-{05}
-800c7833	800c781c	code	4	い{05}	I{05}
-800c7837	800c781c	code	4	ら{05}	Ra{05}
-800c783b	800c781c	code	6	の{19}{01}	No{19}{01}
-800c7841	800c781c	code	7	しょ{19}{01}	Sho{19}{01}
-800c7848	800c781c	code	6	っ{19}{01}	Tsu{19}{01}
+800c7823	800c781c	code	4	せ{05}	He{05}
+800c7827	800c781c	code	4	お{05}	Al{05}
+800c782b	800c781c	code	4	ほ{05}	Th{05}
+800c782f	800c781c	code	4	ー{05}	av{05}
+800c7833	800c781c	code	4	い{05}	le{05}
+800c7837	800c781c	code	4	ら{05}	er{05}
+800c783b	800c781c	code	6	の{19}{01}	e{19}{01}
+800c7841	800c781c	code	7	しょ{19}{01}	y-oop{19}{01}
+800c7848	800c781c	code	6	っ{19}{01}	e!{19}{01}
 800c784e	800c784e	code	12	なにが{01}おきたのよ？	What on earth{01}happened?
 800c785a	800c784e	ascii	7	T16 16	
-800c7861	800c784e	code	6	きょう{05}	Kyo{05}
-800c7867	800c784e	code	6	ちょう{05}	Cho{05}
-800c786d	800c784e	code	6	しょう{05}	Sho{05}
-800c7873	800c784e	code	5	あく{01}	Aku{01}
-800c7878	800c784e	code	5	はご{01}	Hago{01}
-800c787d	800c784e	code	6	じゃく{01}	Jaku{01}
-800c7883	800c784e	code	7	はん{1a}{01}	Han{1a}{01}
-800c788a	800c784e	code	8	じゃん{1a}{01}	Jan{1a}{01}
-800c7892	800c784e	code	8	まん{1a}{01}	Man{1a}{01}
+800c7861	800c784e	code	6	きょう{05}	Ar{05}
+800c7867	800c784e	code	6	ちょう{05}	Mu{05}
+800c786d	800c784e	code	6	しょう{05}	Ro{05}
+800c7873	800c784e	code	5	あく{01}	son{01}
+800c7878	800c784e	code	5	はご{01}	rder{01}
+800c787d	800c784e	code	6	じゃく{01}	mance{01}
+800c7883	800c784e	code	7	はん{1a}{01}	ring{1a}{01}
+800c788a	800c784e	code	8	じゃん{1a}{01}	case{1a}{01}
+800c7892	800c784e	code	8	まん{1a}{01}	scam{1a}{01}
 800c789a	800c789a	code	16	ＣＧってなに？{01}おしえてよ。	What's CG?{01}Tell me.
 800c78aa	800c789a	ascii	7	T17 17	
 800c78b1	800c789a	code	10	コンピューター{02}	Computer{02}
@@ -192,34 +192,34 @@
 800c78fc	800c78fc	code	16	むかしばなしの{01}タイトルは？	What's the title{01}of the folktale?
 800c790c	800c78fc	ascii	7	T18 18	
 800c7913	800c78fc	code	5	つる{05}	Crane{05}
-800c7918	800c7918	code	6	うさぎ{05}	Hare{05}
-800c791e	800c791e	code	5	うら{05}	Ura{05}
+800c7918	800c7918	code	6	うさぎ{05}	Bunny {05}
+800c791e	800c791e	code	5	うら{05}	Urashi{05}
 800c7923	800c791e	code	4	の{01}	of{01}
 800c7927	800c791e	code	4	と{01}	and{01}
-800c792b	800c791e	code	5	しま{01}	shima{01}
+800c792b	800c791e	code	5	しま{01}	ma{01}
 800c7930	800c791e	code	10	おんがえし{1b}{01}	Gratitude{1b}{01}
 800c793a	800c791e	code	7	かめ{1b}{01}	Turtle{1b}{01}
 800c7941	800c791e	code	9	たろう{1b}{01}	Taro{1b}{01}
 800c794a	800c794a	code	14	だれかが{01}のぞいている！	Somebody's{01}peeking!
 800c7958	800c794a	ascii	7	T19 19	
 800c795f	800c794a	code	6	びじょ{05}	Beauty{05}
-800c7965	800c794a	code	6	こわい{05}	Scary{05}
-800c796b	800c794a	code	4	の{01}	of{01}
-800c796f	800c794a	code	4	と{01}	and{01}
-800c7973	800c794a	code	4	よ{01}	yo{01}
-800c7977	800c794a	code	9	やじゅう{1c}{01}	Beast{1c}{01}
+800c7965	800c794a	code	6	こわい{05}	Scared{05}
+800c796b	800c794a	code	4	の{01}	 of{01}
+800c796f	800c794a	code	4	と{01}	 and{01}
+800c7973	800c794a	code	4	よ{01}	!{01}
+800c7977	800c794a	code	9	やじゅう{1c}{01}	the Beast{1c}{01}
 800c7980	800c794a	code	10	まんじゅう{1c}{01}	Bean bun{1c}{01}
 800c798a	800c798a	code	8	いま、なんじ？	What time{01}is it?
 800c7992	800c798a	ascii	7	T20 20	
-800c7999	800c798a	code	6	いちじ{02}	1 PM{02}
-800c799f	800c798a	code	5	にじ{02}	2 PM{02}
+800c7999	800c798a	code	6	いちじ{02}	At one point{02}
+800c799f	800c798a	code	5	にじ{02}	2:30{02}
 800c79a4	800c798a	code	6	さんじ{02}	Three o'clock{02}
-800c79aa	800c798a	code	11	はどうなることか{01}	will end up how?{01}
-800c79b5	800c798a	code	9	はレインボー{01}	is a rainbow{01}
+800c79aa	800c798a	code	11	はどうなることか{01}	it looked bad{01}
+800c79b5	800c798a	code	9	はレインボー{01}	is tooth-hurty{01}
 800c79be	800c798a	code	11	はおやつのじかん{01}	is snack time{01}
 800c79c9	800c798a	code	10	とおもった{1d}{03}	I thought{1d}{03}
 800c79d3	800c798a	code	10	とならった{1d}{03}	I learned{1d}{03}
-800c79dd	800c798a	code	11	ときまった{1d}{03}	decided{1d}{03}
+800c79dd	800c798a	code	11	ときまった{1d}{03}	it's law{1d}{03}
 800c79e8	800c79e8	code	4	おっ！	Oh!
 800c79ec	800c79e8	ascii	7	T21 21	
 800c79f3	800c79e8	code	10	いくもうざいを{02}	Hair tonic{02}
@@ -228,17 +228,17 @@
 800c7a10	800c79e8	code	7	はげしく{05}	Fiercely{05}
 800c7a17	800c79e8	code	7	やさしく{05}	Gently{05}
 800c7a1e	800c7a1e	code	7	さみしく{05}	Lonely{05}
-800c7a25	800c7a1e	code	8	みがく{1b}{03}	polish{1b}{03}
-800c7a2d	800c7a1e	code	9	たたく{1b}{03}	pat{1b}{03}
+800c7a25	800c7a1e	code	8	みがく{1b}{03}	 polish{1b}{03}
+800c7a2d	800c7a1e	code	9	たたく{1b}{03}	 pat{1b}{03}
 800c7a36	800c7a36	code	13	なにに{01}しようかなぁ。	What shall{01}I pick...
 800c7a43	800c7a36	ascii	7	T22 22	
-800c7a4a	800c7a36	code	5	やき{05}	Roast{05}
-800c7a4f	800c7a36	code	5	ぶた{05}	Pork{05}
-800c7a54	800c7a36	code	5	にく{05}	Meat{05}
-800c7a59	800c7a36	code	5	そば{05}	Soba{05}
-800c7a5e	800c7a36	code	5	ごと{05}	Whole{05}
-800c7a63	800c7a36	code	8	たべる{17}{01}	Eat{17}{01}
-800c7a6b	800c7a36	code	7	やく{17}{01}	Grill{17}{01}
+800c7a4a	800c7a36	code	5	やき{05}	Fried {05}
+800c7a4f	800c7a36	code	5	ぶた{05}	Whole {05}
+800c7a54	800c7a36	code	5	にく{05}	Ham {05}
+800c7a59	800c7a36	code	5	そば{05}	noodles {05}
+800c7a5e	800c7a36	code	5	ごと{05}	hog {05}
+800c7a63	800c7a36	code	8	たべる{17}{01}	to go{17}{01}
+800c7a6b	800c7a36	code	7	やく{17}{01}	roast{17}{01}
 800c7a72	800c7a72	code	15	さんすうの{01}おじかんです。	It's math{01}time.
 800c7a81	800c7a72	ascii	7	T23 23	
 800c7a88	800c7a72	code	5	ぼう{05}	Stick{05}
@@ -251,8 +251,8 @@
 800c7aae	800c7aae	code	16	キミはどこに{01}しょぞくする？	Which group{01}are you in?
 800c7abe	800c7aae	ascii	7	T24 24	
 800c7ac5	800c7aae	code	7	グリーン{05}	Green{05}
-800c7acc	800c7aae	code	6	かげの{05}	Shadow{05}
-800c7ad2	800c7aae	code	7	うっかり{05}	Careless{05}
+800c7acc	800c7aae	code	6	かげの{05}	Ghost {05}
+800c7ad2	800c7aae	code	7	うっかり{05}	Goofy {05}
 800c7ad9	800c7aae	code	6	ベレー{02}	Beret{02}
 800c7adf	800c7aae	code	7	ぐんだん{02}	Corps{02}
 800c7ae6	800c7aae	code	7	はち米い{02}	Hachibei{02}
@@ -269,7 +269,7 @@
 800c7b40	800c7b10	code	10	うりばです{1a}{03}	Sales{1a}{03}
 800c7b4a	800c7b10	code	10	いればです{1a}{03}	Teeth{1a}{03}
 800c7b54	800c7b10	code	10	ブルマです{1a}{03}	Shorts{1a}{03}
-800c7b5e	800c7b5e	code	6	ここは…？	Where am I
+800c7b5e	800c7b5e	code	6	ここは…？	Where am I...?
 800c7b64	800c7b5e	ascii	7	T25 25	
 800c7b6b	800c7b5e	code	7	いっかい{02}	1F{02}
 800c7b72	800c7b5e	code	7	がったい{02}	Merged{02}
@@ -336,7 +336,7 @@
 800c7d3e	800c7d26	code	9	{1e}はがねの{02}	{1e}Steel{02}
 800c7d47	800c7d26	code	9	{1e}うぶげの{02}	{1e}Downy{02}
 800c7d50	800c7d26	code	11	アン（イギリス）{03}	Anne (England){03}
-800c7d5b	800c7d26	code	10	ナン（インド）{03}	Nan (IN){03}
+800c7d5b	800c7d26	code	10	ナン（インド）{03}	Naan (India){03}
 800c7d65	800c7d26	code	11	チャン（コリャ）{03}	Chan (Huh?){03}
 800c7d70	800c7d70	code	6	だれだろ？	Who's that?
 800c7d76	800c7d70	ascii	7	T32 32	
@@ -408,14 +408,14 @@
 800c7f95	800c7f3c	code	13	おみまいされる{16}{03}	Taking it{16}{03}
 800c7fa2	800c7fa2	code	12	こんやの{01}おかずは？	Tonight's{01}side?
 800c7fae	800c7fa2	ascii	7	T36 36	
-800c7fb5	800c7fa2	code	5	あじ{05}	Fish {05}
-800c7fba	800c7fa2	code	5	にく{05}	Meat {05}
-800c7fbf	800c7fa2	code	4	ひ{05}	Cold {05}
-800c7fc3	800c7fa2	code	4	の{05}	w/{05}
-800c7fc7	800c7fa2	code	4	や{05}	and {05}
-800c7fcb	800c7fa2	code	8	ひらき{12}{01}	Fry{12}{01}
-800c7fd3	800c7fa2	code	8	いため{12}{01}	Fry{12}{01}
-800c7fdb	800c7fa2	code	9	やっこ{12}{01}	Tofu{12}{01}
+800c7fb5	800c7fa2	code	5	あじ{05}	Fish{05}
+800c7fba	800c7fa2	code	5	にく{05}	Meat{05}
+800c7fbf	800c7fa2	code	4	ひ{05}	Tofu{05}
+800c7fc3	800c7fa2	code	4	の{05}	 w/ {05}
+800c7fc7	800c7fa2	code	4	や{05}	 on {05}
+800c7fcb	800c7fa2	code	8	ひらき{12}{01}	chips{12}{01}
+800c7fd3	800c7fa2	code	8	いため{12}{01}	rice{12}{01}
+800c7fdb	800c7fa2	code	9	やっこ{12}{01}	ice{12}{01}
 800c7fe4	800c7fe4	code	7	たいへんだ！	Oh no!
 800c7feb	800c7fe4	ascii	7	T37 37	
 800c7ff2	800c7fe4	code	7	めだかの{02}	Minnow's{02}
@@ -433,19 +433,19 @@
 800c8058	800c801e	code	10	しんやぞく{11}{03}	Night Tribe{11}{03}
 800c8062	800c8062	code	9	おしえちゃおうか	Tell you?
 800c806b	800c8062	ascii	7	T39 39	
-800c8072	800c8062	code	6	せがれ{05}	Sonny{05}
-800c8078	800c8062	code	6	くだん{05}	That Thing{05}
-800c807e	800c8062	code	6	うんこ{05}	Poop{05}
-800c8084	800c8062	code	4	、{01}	,{01}
+800c8072	800c8062	code	6	せがれ{05}	Sonny,{05}
+800c8078	800c8062	code	6	くだん{05}	Kudan,{05}
+800c807e	800c8062	code	6	うんこ{05}	Poop,{05}
+800c8084	800c8062	code	4	、{01}	 {01}
 800c8088	800c8062	code	9	について{1a}{01}	about it{1a}{01}
 800c8091	800c8062	code	9	ともだち{1a}{01}	my friend{1a}{01}
 800c809a	800c8062	code	10	だんめんず{1a}{01}	cross-sections{1a}{01}
 800c80a4	800c80a4	code	9	おしえちゃおうか	Tell you?
 800c80ad	800c80a4	ascii	7	T39 39	
-800c80b4	800c80a4	code	6	せがれ{05}	Sonny{05}
-800c80ba	800c80a4	code	6	くだん{05}	That Thing{05}
-800c80c0	800c80a4	code	6	うんこ{05}	Poop{05}
-800c80c6	800c80a4	code	4	、{01}	,{01}
+800c80b4	800c80a4	code	6	せがれ{05}	Sonny,{05}
+800c80ba	800c80a4	code	6	くだん{05}	Kudan,{05}
+800c80c0	800c80a4	code	6	うんこ{05}	Poop,{05}
+800c80c6	800c80a4	code	4	、{01}	 {01}
 800c80ca	800c80a4	code	9	について{1a}{01}	about it{1a}{01}
 800c80d3	800c80a4	code	9	ともだち{1a}{01}	my friend{1a}{01}
 800c80dc	800c80a4	code	10	だんめんず{1a}{01}	cross-sections{1a}{01}
@@ -454,19 +454,19 @@
 800c80f4	800c80e6	code	10	{1e}でんせつの{02}	{1e}Legendary {02}
 800c80fe	800c80e6	code	5	かん{05}	Can {05}
 800c8103	800c80e6	code	5	おに{05}	Demon {05}
-800c8108	800c80e6	code	5	ゆび{05}	Finger {05}
+800c8108	800c80e6	code	5	ゆび{05}	Thumb {05}
 800c810d	800c80e6	code	5	けり{03}	Kick{03}
 800c8112	800c80e6	code	6	ごっこ{03}	Tag{03}
-800c8118	800c8118	code	6	ずもう{03}	Sumo{03}
+800c8118	800c8118	code	6	ずもう{03}	War{03}
 800c811e	800c811e	code	7	あれしよう！	Let's do that!
 800c8125	800c811e	ascii	7	T40 40	
 800c812c	800c811e	code	10	{1e}でんせつの{02}	{1e}Legendary {02}
 800c8136	800c811e	code	5	かん{05}	Can {05}
 800c813b	800c811e	code	5	おに{05}	Demon {05}
-800c8140	800c811e	code	5	ゆび{05}	Finger {05}
+800c8140	800c811e	code	5	ゆび{05}	Thumb {05}
 800c8145	800c811e	code	5	けり{03}	Kick{03}
 800c814a	800c811e	code	6	ごっこ{03}	Tag{03}
-800c8150	800c811e	code	6	ずもう{03}	Sumo{03}
+800c8150	800c811e	code	6	ずもう{03}	War{03}
 800c8156	800c8156	code	8	なにしよっかな	What'll I do?
 800c815e	800c8156	ascii	8	OPED 00	
 800c8166	800c8156	code	9	うんどうでも{01}	Exercise or{01}
