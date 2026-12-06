@@ -41,7 +41,7 @@ def glyph_rows(ch, glyphs):
     if ch == 'G':
         return G_ROWS
     rows = glyphs.get(ord(ch), glyphs[32])
-    return bold(rows) if ch != ' ' else rows
+    return bold(rows) if ch not in ' mwMW' else rows  # three-stroke letters fill solid when emboldened
 
 
 def patch_texture(tim):
