@@ -1,4 +1,4 @@
-# Status (2026-12-06, build 32502f322ba2 16:44)
+# Status (2026-12-06, build 8f0087e44b4e 22:20)
 
 ## Done
 - Recon: disc layout (`tools/disc.py`), LZW codec byte-exact with the original (`tools/lzw.py`), packs = TIMs
@@ -58,6 +58,12 @@
    pinned at their addresses), stateless tail return (menu tails jump back to a NUL), picture-scene prompt
    0x80150010, born card layout (20-byte line buffers). Open: essay pass 2 (docs/essay2-brief.md), leftover
    pictures (docs/leftover-gfx-brief.md), essay doodles (vector, source unknown).
+   Tours 3-4 (headless native PCSX-Redux, ~1 h for 144 runs; work/qa/tour4): essay pass 3, leftover pictures 2,
+   font G (read as 6) and m/w/M/W (filled solid) fixed, creature card "came from <place>"; all verified in tour 4
+   (docs/verify4-brief.md). Boot route work/qa/ng_house.txt uses "up" on the title (native emulator timing).
+   Open, cosmetic: open Butt Dew lid fine print (T2803/001, erase eats the label border), "Exerc ise?" reel gap,
+   faint blur band behind SPORTS DAY, みたヨ stamp + wedding card during its wipe (known).
+7. Emulator: QA runs on the shared native build ~/develop/tools/pcsx-redux (tools/redux link), -no-ui, no window.
 
 ## Open questions
 - Save template 0x80015300 (digits written in place) and 0x80015388 kept byte layout; verify on a save.
