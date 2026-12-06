@@ -304,6 +304,11 @@ done:
 DEBUG_PRINTF = 0x8002EA20    # jal printf in the MIDI debug printer -> nop
 
 
+# Debug/error printf formats no code points at (sound library errors, debug dumps): free space for text.
+DEAD_STRINGS = [(0x80013E34, 0x80013E5C), (0x80013E60, 0x80013E90), (0x80014764, 0x8001476C), (0x800147C8, 0x800147D0),
+                (0x80014800, 0x8001480C), (0x80014838, 0x80014840), (0x80016370, 0x80016378)]
+
+
 def exe_put(exe, addr, data):
     o = addr - EXE_BASE
     exe[o:o + len(data)] = data
@@ -462,6 +467,7 @@ def patch_strings(exe, rows, pool, marker=False):
         exe_put(exe, addr, bytes(cap))
         exe_put(exe, new, b + b'\0')
         gaps.append([addr, addr + cap])
+    gaps += [list(g) for g in DEAD_STRINGS]
     pool.append(sum(g[1] - g[0] for g in gaps))
     pool.append(gaps)
     return errors

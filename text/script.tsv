@@ -283,17 +283,17 @@
 800c7bbf	800c7bac	ascii	7	T26 26	
 800c7bc6	800c7bac	code	2	あ	A
 800c7bc8	800c7bac	code	2	い	I
-800c7bca	800c7bac	ascii	2	"	
+800c7bca	800c7bac	code	2	む	Mu
 800c7bcc	800c7bac	code	2	け	Ke
-800c7bce	800c7bac	ascii	2	;	
+800c7bce	800c7bac	code	2	ず	Zu
 800c7bd0	800c7bac	code	6	み{18}{01}	Mi{18}{01}
 800c7bd6	800c7bd6	code	19	このこになまえを{01}つけてあげよう。	Give this kid{01}a name.
 800c7be9	800c7bd6	ascii	7	T26 26	
 800c7bf0	800c7bd6	code	2	あ	A
 800c7bf2	800c7bd6	code	2	い	I
-800c7bf4	800c7bd6	ascii	2	"	
+800c7bf4	800c7bd6	code	2	む	Mu
 800c7bf6	800c7bd6	code	2	け	Ke
-800c7bf8	800c7bd6	ascii	2	;	
+800c7bf8	800c7bd6	code	2	ず	Zu
 800c7bfa	800c7bd6	code	6	み{18}{01}	Mi{18}{01}
 800c7c00	800c7c00	code	12	なにに{01}でるんだっけ	What was{01}it for?
 800c7c0c	800c7c00	ascii	7	T27 27	
@@ -338,7 +338,7 @@
 800c7d50	800c7d26	code	11	アン（イギリス）{03}	Anne (England){03}
 800c7d5b	800c7d26	code	10	ナン（インド）{03}	Nan (IN){03}
 800c7d65	800c7d26	code	11	チャン（コリャ）{03}	Chan (Huh?){03}
-800c7d70	800c7d70	ascii	6	>+>,1	
+800c7d70	800c7d70	code	6	だれだろ？	Who's that?
 800c7d76	800c7d70	ascii	7	T32 32	
 800c7d7d	800c7d70	code	8	アラジンと{02}	Aladdin and {02}
 800c7d85	800c7d70	code	8	アパッチと{02}	Apache and {02}
@@ -348,7 +348,7 @@
 800c7da7	800c7d70	code	9	みんぞく{10}{03}	Clan{10}{03}
 800c7db0	800c7d70	code	9	まんぞく{10}{03}	Plan{10}{03}
 800c7db9	800c7d70	code	9	はんそく{10}{03}	Ban{10}{03}
-800c7dc2	800c7dc2	ascii	6	>+>,1	
+800c7dc2	800c7dc2	code	6	だれだろ？	Who's that?
 800c7dc8	800c7dc2	ascii	7	T32 32	
 800c7dcf	800c7dc2	code	8	アラジンと{02}	Aladdin and {02}
 800c7dd7	800c7dc2	code	8	アパッチと{02}	Apache and {02}
@@ -598,10 +598,10 @@
 800c8700	800c8498	raw	10	しょくご	After Meal
 800c870a	800c8498	raw	10	しょくご	After Meal
 800c8714	800c8714	code	16	まず、このおとを{01}ききなさい	First, listen{01}to this sound
-800c8724	800c8724	ascii	4	XXX	
+800c8724	800c8724	code	4	・・・	...
 800c8728	800c8728	code	24	いまのおとがする{01}モノに{01}さわってきなさい	Go touch the{01}thing that makes{01}that sound
 800c8740	800c8740	code	16	まず、このおとを{01}ききなさい	First, listen{01}to this sound
-800c8750	800c8750	ascii	4	XXX	
+800c8750	800c8750	code	4	・・・	...
 800c8754	800c8754	code	24	いまのおとがする{01}モノに{01}さわってきなさい	Go touch the{01}thing that makes{01}that sound
 800c876c	800c876c	code	34	「ほうかご」{01}{01}でクイズをだすわ{01}さぁ{01}いってみなさい！	"After School"{01}{01}Quiz time!{01}Go and{01}have a look!
 800c878e	800c878e	code	36	「しらないヒト」{01}{01}でクイズをだすわ{01}さぁ{01}いってみなさい！	"Stranger"{01}{01}Quiz time!{01}Go and{01}have a look!
@@ -657,7 +657,7 @@
 800c8d3a	800c8d3a	code	8	となりのへや	Next Room
 800c8d42	800c8d42	code	6	つかれるね	What a drag
 800c8d48	800c8d48	code	14	さんすうより{01}ましかな？	Better than{01}math?
-800c8d56	800c8d56	ascii	2	Y	
+800c8d56	800c8d56	code	2	…	...
 800c8d58	800c8d58	code	14	むすめさん{01}げんきかなぁ	How's your{01}daughter?
 800c8d66	800c8d66	code	6	どこだー	Where?
 800c8d6c	800c8d6c	code	22	あっ！{01}そっちにいっちゃ{01}あぶない！	Oh!{01}Don't go there,{01}it's dangerous!
@@ -668,7 +668,7 @@
 800c8dbc	800c8dbc	code	18	おめんライダーー{01}キーーーク！	Masked Rider{01}KIIIICK!
 800c8dce	800c8dce	code	8	みつからない	Can't find it
 800c8dd6	800c8dd6	code	10	みみをすませば…？	Listen up..?
-800c8de0	800c8de0	ascii	4	AY1	
+800c8de0	800c8de0	code	4	で…？	And...?
 800c8de4	800c8de4	code	16	つめたいおやつも{01}いいかもね	Maybe a{01}cold snack
 800c8df4	800c8df4	code	6	これでよし	All set.
 800c8dfa	800c8dfa	code	8	あら！いやだ	Oh, no!
@@ -773,9 +773,9 @@
 800c92d8	800c92d8	code	14	きくーっ！{01}…きみは？	Whoa!{01}...Who are you?
 800c92e6	800c92e6	code	8	とどかなかった	Too short
 800c92ee	800c92ee	code	8	{01}なれんわ！	{01}Can't do it!
-800c92f6	800c92f6	ascii	6	CF/-0	
+800c92f6	800c92f6	code	6	ばべんわ！	Babble!
 800c92fc	800c92fc	code	8	{01}だでんわ！	{01}No way!
-800c9304	800c9304	ascii	6	A/-Y	
+800c9304	800c9304	code	6	でんわ…	Phone...
 800c930a	800c930a	code	10	{01}く、くるしい…	{01}Can't breathe
 800c9314	800c9314	code	6	なにそれ	What's that?
 800c931a	800c931a	code	8	{01}６５０…	{01}650...
@@ -793,7 +793,7 @@
 800c939c	800c939c	code	16	…とりあえず{01}メモっとくか擬	...Noting it{01}for now擬
 800c93ac	800c93ac	code	10	まいったかぁー！	Had enough?!
 800c93b6	800c93b6	code	14	きばせん、{01}でたいな！	Wanna do{01}horse fight!
-800c93c4	800c93c4	ascii	4	>+1	
+800c93c4	800c93c4	code	4	だれ？	Who?
 800c93c8	800c93c8	code	10	{01}で、でかいぞ！	{01}It's h-huge!
 800c93d2	800c93d2	code	14	おつり{01}まちがってるよ	Your change{01}is wrong
 800c93e0	800c93e0	code	10	{01}もよう…もね鳩	{01}Patterns too鳩
@@ -813,7 +813,7 @@
 800c945e	800c945e	code	6	つめたい！	Cold!
 800c9464	800c9464	code	20	やいたら{01}ヤキソバに{01}なるかな？	Grill it, will{01}it be{01}yakisoba?
 800c9478	800c9478	code	8	どうしましょ	What to do?
-800c9480	800c9480	ascii	8	6*6*6*	
+800c9480	800c9480	code	8	ぐるぐるぐる	Round & round
 800c9488	800c9488	code	6	はずれー	Miss!
 800c948e	800c948e	code	8	さっぱりするか	Let's freshen up
 800c9496	800c9496	code	8	とどかない！	Can't reach!
@@ -975,13 +975,13 @@
 800c9b50	800c9b50	code	12	{01}どーこーでーもー	{01}Any-wheeere~
 800c9b5c	800c9b5c	code	8	ぜんぜんダメ	No good
 800c9b64	800c9b64	code	6	でかいよ	It's big
-800c9b6a	800c9b6a	ascii	6	 M MW	
+800c9b6a	800c9b6a	code	6	まぁまぁ。	So-so.
 800c9b70	800c9b70	code	14	そのころ、{01}そらでは…	Meanwhile,{01}in the sky...
 800c9b7e	800c9b7e	code	6	おいおい	Hey, hey
 800c9b84	800c9b84	code	24	らくちんなので{01}おえかきでも{01}しますか。	Easy living, so{01}let's do some{01}drawing.
 800c9b9c	800c9b9c	code	14	げんじつは{01}おにもつだ	Reality is{01}a burden
 800c9baa	800c9baa	code	8	イカンイカン	Oh no!
-800c9bb2	800c9bb2	ascii	6	>#>0	
+800c9bb2	800c9bb2	code	6	だめだ！	No good!
 800c9bb8	800c9bb8	code	20	♪あたーらしーぃ{01}♪あーさがきたー	~A new day~{01}~dawns~
 800c9bcc	800c9bcc	code	8	もういいよ！	Enough!
 800c9bd4	800c9bd4	code	18	よし！{01}じゅんび{01}かんりょう感	OK!{01}Prep is{01}complete感
@@ -1008,13 +1008,13 @@
 800c9cc6	800c9cc6	code	8	{01}そくどは？	{01}How fast?
 800c9cce	800c9cce	code	8	あーつかれた	Ahh, beat.
 800c9cd6	800c9cd6	code	8	げんきモリモリ	Full of pep
-800c9cde	800c9cde	ascii	4	A1	
+800c9cde	800c9cde	code	4	で？	So?
 800c9ce2	800c9ce2	code	6	{01}なに？	{01}What?
 800c9ce8	800c9ce8	code	8	ぬぬぬけない！	It's stuuuck!
 800c9cf0	800c9cf0	code	18	つぎはかべに{01}めりこんでみるか	Next, I'll try{01}getting stuck
 800c9d02	800c9d02	code	14	ひとやすみ{01}ひとやすみ	Break time,{01}break time
 800c9d10	800c9d10	code	8	みつけたぞ！	Found you!
-800c9d18	800c9d18	ascii	4	A1	
+800c9d18	800c9d18	code	4	で？	So?
 800c9d1c	800c9d1c	code	10	だいじけんだヨー	Big trouble!
 800c9d26	800c9d26	code	8	あるいただけ	Walking
 800c9d2e	800c9d2e	code	16	たまいれでも{01}しますか…？	Wanna play{01}ball toss...?
@@ -1084,7 +1084,7 @@
 800c9fae	800c9fae	code	12	{01}はやそうだなぁ。	{01}Looks fast.
 800c9fba	800c9fba	code	4	まずそ	Yuck
 800c9fbe	800c9fbe	code	8	{01}…たべる？	{01}...Eat it?
-800c9fc6	800c9fc6	ascii	6	>+>0	
+800c9fc6	800c9fc6	code	6	だれだ！	Who is it!
 800c9fcc	800c9fcc	code	8	じまんしよう	Let's brag
 800c9fd4	800c9fd4	code	6	よし、ＯＫ	Yep!
 800c9fda	800c9fda	code	12	{01}あしたもうんこ。	{01}Poop again.
@@ -1167,8 +1167,8 @@
 800ca338	800ca338	code	8	たマゴだこりゃ	An egg?
 800ca340	800ca340	code	8	きっついねー	That's harsh
 800ca348	800ca348	code	10	{01}あ、あなたは擬	{01}Oh, you're擬
-800ca352	800ca352	ascii	6	> +0	
-800ca358	800ca358	ascii	4	D/0	
+800ca352	800ca352	code	6	だまれ！	Shut up!
+800ca358	800ca358	code	4	びん！	Bottle!
 800ca35c	800ca35c	code	8	およしなさい	Please stop
 800ca364	800ca364	code	20	にゅーす{01}なんか{01}やってるかな？	I wonder if{01}there's news{01}on?
 800ca378	800ca378	code	6	やめなさい	Stop it
@@ -1299,7 +1299,7 @@
 800ca8c4	800ca8c4	code	6	げっそり	Hollow
 800ca8ca	800ca8ca	code	6	{01}りんご	{01}Apple
 800ca8d0	800ca8d0	code	4	ゴリラ	Ape
-800ca8d4	800ca8d4	ascii	6	()*+,	
+800ca8d4	800ca8d4	code	6	らりるれろ	Lalilulelo
 800ca8da	800ca8da	code	6	テレビだよ	It's TV
 800ca8e0	800ca8e0	code	14	でもちょっと{01}におうヨ	But it smells{01}a bit
 800ca8ee	800ca8ee	code	6	きかせてよ	Tell me
@@ -1447,7 +1447,7 @@
 800cae9c	800cae9c	code	8	きょうは、ご！	Today, 5!
 800caea4	800caea4	code	8	さいごまでみれ	Watch to the end
 800caeac	800caeac	code	8	あかじかくご	Ready for red
-800caeb4	800caeb4	ascii	8	ycyc>'	
+800caeb4	800caeb4	code	8	ホクホクだよ	Fluffy!
 800caebc	800caebc	code	6	いたいの。	Hurts!
 800caec2	800caec2	code	8	{01}じゅうけつ	{01}Gunshot
 800caeca	800caeca	code	8	く、くわれる！	I'm being eaten!
@@ -1460,7 +1460,7 @@
 800caf0a	800caf0a	code	8	では、コレは？	Then this one?
 800caf12	800caf12	code	10	ろてんぶろいこう	Open-air bathing
 800caf1c	800caf1c	code	10	コビンのひみつ…	Kobin's secret
-800caf26	800caf26	ascii	6	`]l]	
+800caf26	800caf26	code	6	オイチイ	Yummy
 800caf2c	800caf2c	code	8	みつかった！	Found it!
 800caf34	800caf34	code	8	ちょうオッケー	Super okay
 800caf3c	800caf3c	code	10	{01}フけるよー。	{01}Getting late.
@@ -1506,7 +1506,7 @@
 800cb0ec	800cb0ec	code	10	くっさいのみもの	Stinky drink
 800cb0f6	800cb0f6	code	10	がっかりするな！	Don't be sad!
 800cb100	800cb100	code	8	かなうといいね	Hope you win
-800cb108	800cb108	ascii	6	4/C+0	
+800cb108	800cb108	code	6	がんばれ！	Go for it!
 800cb10e	800cb10e	code	8	まにあうか？	In time?
 800cb116	800cb116	code	6	がっかり。	Bummer.
 800cb11c	800cb11c	code	6	ほっとけー	Go away!
@@ -1519,7 +1519,7 @@
 800cb15e	800cb15e	code	8	ホントかよー	Seriously?
 800cb166	800cb166	code	10	いいからだしてるね	Nice body you got
 800cb170	800cb170	code	8	なんだよそれー	What's that for?
-800cb178	800cb178	ascii	4	;(0	
+800cb178	800cb178	code	4	ずら！	Yup!
 800cb17c	800cb17c	code	10	めでたしめでたし	Happy ending
 800cb186	800cb186	code	6	キミたち…	You two...
 800cb18c	800cb18c	code	12	いらねー{01}ってかんじ	Don't need it{01}vibe
@@ -1602,7 +1602,7 @@
 800cb442	800cb442	code	8	ＨＰかいふく。	HP back.
 800cb44a	800cb44a	code	8	うらしまです	I'm Urashima
 800cb452	800cb452	code	6	Ｈですね	It's an H
-800cb458	800cb458	ascii	6	gzgz'	
+800cb458	800cb458	code	6	シマシマよ	Stripy!
 800cb45e	800cb45e	code	18	やいてくうか擬{01}（マズソー！）	Grill it擬{01}(Yuck!)
 800cb470	800cb470	code	6	あらやだ	Oh no
 800cb476	800cb476	code	6	かべもやだ	The wall too
@@ -1627,7 +1627,7 @@
 800cb54a	800cb54a	code	10	くらいのこわいの。	A dark scary.
 800cb554	800cb554	code	18	こわがりなのは{01}だれじゃーい！！	Who's the{01}scaredy-cat!!
 800cb566	800cb566	code	8	やじゅうだよ	It's a beast
-800cb56e	800cb56e	ascii	8	D/D/>'	
+800cb56e	800cb56e	code	8	びんびんだよ	Zingy!
 800cb576	800cb576	code	6	こわいよー	Scary!
 800cb57c	800cb57c	code	22	こわかったら{01}だれかに{01}あげちゃえ！	If it's scary,{01}give it to{01}someone!
 800cb592	800cb592	code	10	ごぶじでなにより	Safe. Great.
@@ -1760,7 +1760,7 @@
 800cba4c	800cba4c	code	22	しかし、{01}いぬだと{01}おもっていたら？	Yet if it{01}was a dog?
 800cba62	800cba62	code	8	たまにはね。	Sometimes.
 800cba6a	800cba6a	code	6	のむかー	Drink?
-800cba70	800cba70	ascii	6	ysys	
+800cba70	800cba70	code	6	ホネホネ	Bony bony
 800cba76	800cba76	code	14	ホネホネだん{01}とうじょう	Bone Gang{01}appears
 800cba84	800cba84	code	8	なんてよむ？	How to read it?
 800cba8c	800cba8c	code	14	むすめさんに{01}あいたいな	Want to see{01}my girl
@@ -1827,13 +1827,13 @@
 800cbcaa	800cbcaa	code	8	バンドもいいね	Band's good
 800cbcb2	800cbcb2	code	10	にゅうたいした！	Joined up!
 800cbcbc	800cbcbc	code	8	よし！のめ！	Drink!
-800cbcc4	800cbcc4	ascii	4	]n	
+800cbcc4	800cbcc4	code	4	イテ	Ow
 800cbcc8	800cbcc8	code	8	いらっしゃーい	Welcome!
 800cbcd0	800cbcd0	code	10	せがれがたべたい	Eat Sonny, yum
 800cbcda	800cbcda	code	12	それは{01}たいへんだ！	That's{01}terrible!
 800cbce6	800cbce6	code	6	みてみてー	Look!
 800cbcec	800cbcec	code	8	いくつあるの？	How many?
-800cbcf4	800cbcf4	ascii	8	`z_$:S0	
+800cbcf4	800cbcf4	code	8	オマエもじゃ！	You too!
 800cbcfc	800cbcfc	code	20	ぼく？{01}とおりすがりの{01}ドアエモン	Me? Passing{01}Doraemon
 800cbd10	800cbd10	code	8	おにあいですよ	It suits you
 800cbd18	800cbd18	code	24	わかいころは{01}もっとにあった{01}はずだけど	You looked{01}better when{01}you were young
@@ -1870,7 +1870,7 @@
 800cbe74	800cbe74	code	38	よくみつけたわね{01}{01}さてもんだいです{01}ではまず{01}コレをみなさい。	Nice find{01}{01}Now, a question{01}First, look{01}at this.
 800cbe9a	800cbe9a	code	20	コレにあうように{01}さくぶんしなさい	Write a sentence{01}to go with this
 800cbeae	800cbeae	code	14	アタシー、{01}アケミー。	I'm... {01}Akemi.
-800cbebc	800cbebc	ascii	8	>+1>+1	
+800cbebc	800cbebc	code	8	だれ？だれ？	Who? Who?
 800cbec4	800cbec4	code	14	おちゃ{01}もってきました	I brought{01}tea
 800cbed2	800cbed2	code	10	なにみてんのよー	What are you{01}looking at?
 800cbedc	800cbedc	code	12	{01}しょうかいしてよ	{01}Introduce me
@@ -1945,9 +1945,9 @@
 800cc206	800cc206	code	10	だれが{01}かうの？	Who's{01}buying it?
 800cc210	800cc210	code	6	うぷぷぷぷ	Hehehe
 800cc216	800cc216	code	8	{01}なれんわ！	{01}Can't adapt!
-800cc21e	800cc21e	ascii	6	CF/-0	
+800cc21e	800cc21e	code	6	ばべんわ！	Babble!
 800cc224	800cc224	code	8	{01}だでんわ！	{01}It's a phone!
-800cc22c	800cc22c	ascii	6	A/-Y	
+800cc22c	800cc22c	code	6	でんわ…	Phone...
 800cc232	800cc232	code	10	{01}く、くるしい…	{01}It hurts...
 800cc23c	800cc23c	code	8	すっきりした	Refreshed
 800cc244	800cc244	code	8	さかだちした	Handstand
@@ -1967,7 +1967,7 @@
 800cc2bc	800cc2bc	code	18	ヤツも{01}うんちは{01}するのか？	Does that guy{01}poop{01}too?
 800cc2ce	800cc2ce	code	4	でたっ	Out!
 800cc2d2	800cc2d2	code	16	かくしあじ{01}に{01}どうぞ！！	Hidden taste{01}for you!!
-800cc2e2	800cc2e2	ascii	2	L	
+800cc2e2	800cc2e2	code	2	ぽ	Po
 800cc2e4	800cc2e4	code	10	ぼく、おとこのこ	I'm a boy
 800cc2ee	800cc2ee	code	10	さんちちょくそう	Mountain fresh
 800cc2f8	800cc2f8	code	14	あらいさん{01}にあげよう	Give it to{01}Mr. Arai
@@ -2062,20 +2062,20 @@
 800cc772	800cc772	code	20	コレにあうように{01}さくぶんしなさい	Write a story{01}to go with this
 800cc786	800cc786	code	12	ドキドキ{01}ってかんじ	Like{01}thump-thump
 800cc792	800cc792	code	6	いや？…	Hate it?
-800cc798	800cc798	ascii	4	/1	
+800cc798	800cc798	code	4	ん？	Hm?
 800cc79c	800cc79c	code	10	ドキドキＺだよ。	Thump Z.
 800cc7a6	800cc7a6	code	10	{01}ほうかごだよ。	{01}Dismissed.
 800cc7b0	800cc7b0	code	10	みられてドキドキ	Watched, eek
-800cc7ba	800cc7ba	ascii	4	LR	
+800cc7ba	800cc7ba	code	4	ぽっ	*blush*
 800cc7be	800cc7be	code	12	そして{01}そのころ…	And meanwhile...
 800cc7ca	800cc7ca	code	12	ガスけつで{01}ドキドキ	Butt gas,{01}thump
 800cc7d6	800cc7d6	code	12	おちそうで{01}ドキドキ	Gonna drop,{01}thump
 800cc7e2	800cc7e2	code	14	どうも、{01}はじめまして。	Hello, nice{01}to meet you.
 800cc7f0	800cc7f0	code	6	おどきっ！	Gasp!
 800cc7f6	800cc7f6	code	8	{01}なれんわ！	{01}Can't adapt
-800cc7fe	800cc7fe	ascii	6	CF/-0	
+800cc7fe	800cc7fe	code	6	ばべんわ！	Babble!
 800cc804	800cc804	code	8	{01}だでんわ！	{01}Phone!
-800cc80c	800cc80c	ascii	6	A/-Y	
+800cc80c	800cc80c	code	6	でんわ…	Phone...
 800cc812	800cc812	code	10	{01}く、くるしい…	{01}It h-hurts...
 800cc81c	800cc81c	code	8	ときどき、Ｚ？	Z, ever?
 800cc824	800cc824	code	26	ドキドキして{01}おなかがイタく{01}なってきたよ。	Heart racing{01}and my tummy{01}hurts now.
@@ -2128,7 +2128,7 @@
 800cca5c	800cca5c	code	4	等…	etc...
 800cca60	800cca60	code	6	うまい！	Yum!
 800cca66	800cca66	code	12	れんだ{01}するんだ！	Mash it,{01}mash it!
-800cca72	800cca72	ascii	6	khdn1	
+800cca72	800cca72	code	6	タスケテ？	Help me?
 800cca78	800cca78	code	8	パンツかえとこ	New pants
 800cca80	800cca80	code	10	おみやげにどうぞ	Souvenir!
 800cca8a	800cca8a	code	8	いらっしゃーい	Welcome!
@@ -2174,9 +2174,9 @@
 800ccca8	800ccca8	code	12	そして、たべました。	And I ate it.
 800cccb4	800cccb4	code	16	おなかがいたく{01}なりました。	My tummy{01}started hurting.
 800cccc4	800cccc4	code	8	{01}なれんわ！	{01}Can't adapt
-800ccccc	800ccccc	ascii	6	CF/-0	
+800ccccc	800ccccc	code	6	ばべんわ！	Babble!
 800cccd2	800cccd2	code	8	{01}だでんわ！	{01}Phone!
-800cccda	800cccda	ascii	6	A/-Y	
+800cccda	800cccda	code	6	でんわ…	Phone...
 800ccce0	800ccce0	code	10	{01}く、くるしい…	{01}It h-hurts...
 800cccea	800cccea	code	30	なにをしている{01}ところでしょーか？{01}よこどり５０まん	What are we{01}up to here?{01}Steal 500,000
 800ccd08	800ccd08	code	8	メモっとこ！	Make a note!
@@ -2235,9 +2235,9 @@
 800ccf70	800ccf70	code	10	やつら{01}だれだ感	Who are{01}they!
 800ccf7a	800ccf7a	code	10	そ、そうちょう！	C-Chief!
 800ccf84	800ccf84	code	8	{01}なれんわ！	{01}Can't adapt
-800ccf8c	800ccf8c	ascii	6	CF/-0	
+800ccf8c	800ccf8c	code	6	ばべんわ！	Babble!
 800ccf92	800ccf92	code	8	{01}だでんわ！	{01}Phone!
-800ccf9a	800ccf9a	ascii	6	A/-Y	
+800ccf9a	800ccf9a	code	6	でんわ…	Phone...
 800ccfa0	800ccfa0	code	10	{01}く、くるしい…	{01}It h-hurts...
 800ccfaa	800ccfaa	code	6	あさだっ！	Morning!
 800ccfb0	800ccfb0	code	10	ん？{01}だれだ！！	Hm?{01}Who's it
@@ -2338,7 +2338,7 @@
 800cd4cc	800cd4cc	code	6	はとやん	Hatoyan
 800cd4d2	800cd4d2	code	8	マッシーンＺ	Machine Z
 800cd4da	800cd4da	code	8	さわらないで	Don't touch
-800cd4e2	800cd4e2	ascii	4	BD/	
+800cd4e2	800cd4e2	code	4	どびん	Teapot
 800cd4e6	800cd4e6	code	22	おっちゃんの{01}バーコードは{01}みぐるしい	Old Man's{01}Barcode's{01}Ugly
 800cd4fc	800cd4fc	code	14	おきぬけの{01}ひとことは？	First word{01}on waking?
 800cd50a	800cd50a	code	22	おきゃくさまに{01}げんきよく{01}ごあいさつ	Greet customers{01}cheerfully
@@ -2358,7 +2358,7 @@
 800cd5f2	800cd5f2	code	26	めとめがあったら{01}しんだふりして{01}やりすごせ擬	Eyes meet? Play{01}dead and wait{01}it out擬
 800cd60c	800cd60c	code	6	らくチン	Easy
 800cd612	800cd612	code	16	けっちゃくを{01}つけてやる！	I'll settle{01}this!
-800cd622	800cd622	ascii	4	8D	
+800cd622	800cd622	code	4	ごび	Gobi
 800cd626	800cd626	code	8	ききいっぱつ	Close Call
 800cd62e	800cd62e	code	8	せんしゅうらく	Grand Finale
 800cd636	800cd636	code	6	バイバイ	Bye
@@ -2510,7 +2510,7 @@
 800cde6e	800cde6e	code	4	おわり	End
 800cde72	800cde72	code	20	のぐちリン{01}のにっきより{01}ばっすい	Rin Noguchi{01}Diary{01}Excerpt
 800cde86	800cde86	code	8	「ミルクあじ」	"Milk"
-800cde8e	800cde8e	code	32	あるあついなつのひ{01}かきごおりやが{01}あったのではいった。	
+800cde8e	800cde8e	code	32	あるあついなつのひ{01}かきごおりやが{01}あったのではいった。	Hot day, so{01}I went in an{01}ice shop.
 800cdeae	800cdeae	code	16	「おやじ、{01}ミルクあじで。」	"Old man,{01}milk."
 800cdebe	800cdebe	code	28	するとおやじは{01}いちまいのしゃしん{01}をもってきた。	Then he brought{01}a photograph{01}over.
 800cdeda	800cdeda	code	26	そのしゃしんには{01}かきごおりが{01}うつっていた。	The photo showed{01}a bowl of{01}shaved ice.
@@ -2555,7 +2555,7 @@
 800ce13e	800ce13e	code	12	７かい{01}こえました	More than{01}7 times
 800ce14a	800ce14a	code	24	「すけべだいおう」{01}の{01}しょうごうをえた	Earned the title{01}"Perv King"
 800ce162	800ce162	code	10	そだてた空くだん	Raised Kudan
-800ce16c	800ce16c	ascii	4	Y >	
+800ce16c	800ce16c	code	4	…まだ	Not yet
 800ce170	800ce170	code	14	なんびきか{01}うまれてるよ	A few have{01}been born
 800ce17e	800ce17e	code	14	５ひき{01}とっぱしました	5 got{01}through
 800ce18c	800ce18c	code	14	１０ぴき{01}とっぱしました	10 got{01}through

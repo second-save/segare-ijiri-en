@@ -9,7 +9,7 @@ A block = a string referenced from the bytecode plus the unreferenced strings th
 sequentially). The build keeps every block's start and size, so no reference ever moves.
 Columns: addr, block (addr of its head), kind, slot bytes (to next string, incl. NUL), japanese, english.
 """
-import os, struct, sys
+import os, re, struct, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXE = os.path.join(ROOT, 'work', 'disc', 'SLPM_862.30')
@@ -76,7 +76,8 @@ def rows(d=None):
         raw = decode_raw(s)
         code = decode_code(s, tab)
         # word-list strings are raw Shift-JIS; everything else decodes through the table
-        if all(0x20 <= b < 0x7F for b in s):  # scene/file ids like "OPED OP", "T01 01": not text
+        if re.fullmatch(rb'(T\d\d \d\d|OPED \w\w)', s):  # scene/file ids like "OPED OP", "T01 01": not text
+            # (other all-ASCII strings are text whose codes happen to be printable: ">+>,1" = だれだろ？)
             kind, jp = 'ascii', s.decode()
         elif raw is not None and (code is None or 0x800C818E <= a < 0x800C8714):
             kind, jp = 'raw', raw

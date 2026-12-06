@@ -51,7 +51,7 @@ copy:
     addiu $t3, $t3, 1
     sw $t3, 0($a1)
     addiu $a2, $a2, 1
-    jr $ra
+    j EXTRET
     sw $a2, 0($a0)
 esc:
     move $t1, $a2
@@ -67,8 +67,40 @@ jumplow:
     sll $v0, $v0, 1
     sll $v1, $v1, 9
     or $v0, $v0, $v1
-    addu $a2, $t1, $v0
-    b top
+    addu $t2, $t1, $v0
+    j EXTJMP
+    nop
+"""
+
+# Tail return (the list readers decode a string, then read on past its NUL): the first JUMP of a string saves
+# where it was (its NUL, JUMP lo hi 00); when the decoded text reaches a NUL elsewhere, the decoder goes back there.
+# The two pieces live in dead code the glyph hooks left in both renderers (build.RENDERERS); RET in ticker slack.
+MENU_END = 0x800C818E   # stage menu records (title, "Txx xx", word lists) end where the raw word list starts
+EXTRET, EXTJMP, RET = 0x8002BFF0, 0x8002C5E0, 0x800358DC
+EXT_END = {EXTRET: 0x8002C01C, EXTJMP: 0x8002C60C}
+EXTRET_ASM = """
+    lbu $v0, 0($a2)
+    lui $t0, %hi(RET)
+    lw $v1, %lo(RET)($t0)
+    bne $v0, $zero, out
+    nop
+    beq $v1, $zero, out
+    sw $zero, %lo(RET)($t0)
+    move $a2, $v1
+    sw $a2, 0($a0)
+out:
+    jr $ra
+    nop
+"""
+EXTJMP_ASM = """
+    lui $t0, %hi(RET)
+    lw $v1, %lo(RET)($t0)
+    addiu $t3, $a2, 3
+    bne $v1, $zero, skip
+    move $a2, $t2
+    sw $t3, %lo(RET)($t0)
+skip:
+    j TOP
     sw $a2, 0($a0)
 """
 
@@ -165,6 +197,22 @@ class Space:
         return s
 
 
+def list_continuations(rows):
+    """Block heads a stage-menu word list reads on into: inside a menu record (from the block holding its
+    "Txx xx" id up to the next such block), every later block head. Their preceding padding must stay NUL."""
+    heads = sorted({h for a, h, *_ in rows})
+    rec = {h for a, h, k, n, jp in rows if k == 'ascii'}
+    out, inside = set(), False
+    for h in heads:
+        if h >= MENU_END:
+            break
+        if h in rec:
+            inside = True
+        elif inside:
+            out.add(h)
+    return out
+
+
 def put_jump(exe, at, a):
     op, rel = (JUMP, a - BASE) if a >= BASE else (LJUMP, a - LOW)
     assert not rel & 1 and 0 <= rel < 0x20000, hex(a)
@@ -186,6 +234,7 @@ def layout(exe, rows, outputs, low=()):
         blocks.setdefault(h, []).append(a)
     heads = sorted(blocks)
     ends = heads[1:] + [xs.TEXT_HI]
+    continues = list_continuations(rows)
     lo, hi = xs.TEXT_LO, xs.TEXT_HI
     exe[lo - FILE0:hi - FILE0] = bytes(hi - lo)
     space, tails, errors, placed = Space(), [], [], {}
@@ -199,7 +248,8 @@ def layout(exe, rows, outputs, low=()):
                 data = o + b'\0'
             else:
                 data = b''.join(enc[a]) + b'\0'
-            if enc[a] is not None and last and o in placed and end - p >= 4:  # same text already placed: jump to it
+            # same text already placed: jump to it (the decoder comes back to the jump's NUL, so lists read on)
+            if enc[a] is not None and o in placed and len(data) > 4 and end - p >= 4:
                 put_jump(exe, p, placed[o])
                 p += 4
                 continue
@@ -224,7 +274,8 @@ def layout(exe, rows, outputs, low=()):
             exe[p - FILE0:p - FILE0 + len(head_bytes)] = head_bytes
             tails.append((p + len(head_bytes), units[k_:]))
             p = end
-        space.add(p, end)
+        if end not in continues:   # a stage-menu word list reads on into the next block: padding stays NUL
+            space.add(p, end)
     lowspace = Space()
     for g in low:
         lowspace.add(*g)
@@ -288,23 +339,31 @@ def emulate(exe, addr, table=TABLE):
 
 def next_string(exe, addr):
     """Where the list reader (sequential decode, then past the NUL) lands after this string."""
-    p = addr
+    p, ret = addr, None
     while exe[p - FILE0]:
         b = exe[p - FILE0]
         if b == 1:
             p += 2
         elif b in (JUMP, LJUMP):
+            ret = ret or p + 3     # the decoder comes back to this JUMP's NUL (EXTJMP/EXTRET)
             p = (BASE if b == JUMP else LOW) + 2 * (exe[p - FILE0 + 1] | exe[p - FILE0 + 2] << 8)
         else:
             p += 1
-    return p + 1
+    return (ret or p) + 1
 
 
 def patch_decoder(exe, table):
     import mips
-    code, _ = mips.assemble(DECODER_ASM, DECODER, {'TABLEM4': table - 4, 'BASE': BASE})
+    syms = {'TABLEM4': table - 4, 'BASE': BASE, 'EXTRET': EXTRET, 'EXTJMP': EXTJMP, 'RET': RET}
+    code, s = mips.assemble(DECODER_ASM, DECODER, syms)
     assert len(code) <= DECODER_END - DECODER, len(code)
     exe[DECODER - FILE0:DECODER - FILE0 + len(code)] = code
+    syms['TOP'] = s['top']
+    for at, src in ((EXTRET, EXTRET_ASM), (EXTJMP, EXTJMP_ASM)):
+        c, _ = mips.assemble(src, at, syms)
+        assert at + len(c) <= EXT_END[at], hex(at)
+        exe[at - FILE0:at - FILE0 + len(c)] = c
+    exe[RET - FILE0:RET - FILE0 + 4] = bytes(4)
 
 
 def outputs_from_tsv(encode_en):
@@ -333,7 +392,8 @@ def apply(exe, encode_en, low=()):
     errors, stats = layout(exe, rows, outs, low)
     patch_decoder(exe, stats['table'])
     import numpy as np
-    allowed = [(xs.TEXT_LO, xs.TEXT_HI), (TABLE, TABLE + 2 * NCODES), (DECODER, DECODER_END)] + [tuple(g) for g in low]
+    allowed = [(xs.TEXT_LO, xs.TEXT_HI), (TABLE, TABLE + 2 * NCODES), (DECODER, DECODER_END), (RET, RET + 4)] + \
+        [tuple(g) for g in low] + list(EXT_END.items())
     for i in np.flatnonzero(np.frombuffer(before, np.uint8) != np.frombuffer(bytes(exe), np.uint8)):
         a = int(i) + FILE0
         if not any(x <= a < y for x, y in allowed):
@@ -342,6 +402,7 @@ def apply(exe, encode_en, low=()):
     blocks = {}
     for a, h, *_ in rows:
         blocks.setdefault(h, []).append(a)
+    heads, continues = sorted(blocks), list_continuations(rows)
     for h, ms in blocks.items():
         p = h
         for a in ms:
@@ -354,6 +415,12 @@ def apply(exe, encode_en, low=()):
                 if exe[p - FILE0:p - FILE0 + len(want) + 1] != want + b'\0':
                     errors.append(f'{a:08x}: {k} bytes moved')
                 p += len(want) + 1
+        # lists run on into the next block: past this block's last string and its NUL padding comes the next head
+        nxt = ([x for x in heads if x > h] or [xs.TEXT_HI])[0]
+        while p < nxt and not exe[p - FILE0]:
+            p += 1
+        if p != nxt and nxt in continues:
+            errors.append(f'{ms[-1]:08x}: reading on lands at {p:08x}, not the next string {nxt:08x}')
     stats['translated'] = len(en)
     return errors, stats
 

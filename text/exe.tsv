@@ -1,6 +1,6 @@
 # addr	capacity(bytes incl. NUL)	japanese	english  -- English is ASCII; each byte draws 8 px
-800128b8	16	さくぶん後%s回	%s more, essay
-800128c8	20	さくぶん後%s%s回	%s%s more, essay
+800128b8	16	さくぶん後%s回	Essays left: %s
+800128c8	20	さくぶん後%s%s回	Essays left: %s%s
 800128dc	12	○すすむ	○ Next
 800128e8	12	＊もどる	＊ Back
 800128f4	12	上下えらぶ	上下 Pick

@@ -66,7 +66,7 @@ def run(mem, ram, f, ptr_src, ptr_dst):
         elif m in ('beqz', 'bnez'):
             if (g(ops[0]) == 0) == (m == 'beqz'):
                 target = imm(ops[1])
-        elif m == 'b':
+        elif m in ('b', 'j'):
             target = imm(ops[0])
         elif m == 'jr':
             target = g(ops[0])
