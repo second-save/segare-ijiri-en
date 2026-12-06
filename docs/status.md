@@ -1,4 +1,4 @@
-# Status (2026-12-06)
+# Status (2026-12-06, build 32502f322ba2 16:44)
 
 ## Done
 - Recon: disc layout (`tools/disc.py`), LZW codec byte-exact with the original (`tools/lzw.py`), packs = TIMs
