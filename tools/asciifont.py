@@ -31,7 +31,15 @@ def bold(rows):
     return [(r | (r >> 1)) & 0xFE for r in rows]
 
 
+# Spleen's bold G reads as a 6 at game size (QA): a G with a top arm, a short inner bar and no middle row
+G_ROWS = [int(r.replace('.', '0').replace('#', '1'), 2) for r in
+          '........ ........ .######. ###..##. ###..... ###..... ###..... ###.###. ###..##. ###..##. ###..##. '
+          '.######. ........ ........ ........ ........'.split()]
+
+
 def glyph_rows(ch, glyphs):
+    if ch == 'G':
+        return G_ROWS
     rows = glyphs.get(ord(ch), glyphs[32])
     return bold(rows) if ch != ' ' else rows
 
