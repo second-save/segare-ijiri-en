@@ -8,6 +8,7 @@
 - Extract disc files: `python3 tools/disc.py "rom/Segare Ijiri (Japan) (Track 1).bin" x work/disc`
 - Unpack packs: `python3 tools/unpack_all.py work/disc work/unpacked`
 - Re-extract EXE strings (keeps English): `python3 -X utf8 tools/extract_exe.py`
+- Leftover-Japanese gate (EXE + mini-games; intended runs in text/jp_known/): `tools/jp_scan.sh` (exit 1 = found)
 - Build: `python3 tools/build.py` (`--marker` = string ids) -> `build/Segare Ijiri (English) (Track 1).bin`,
   cue `build/Segare Ijiri (English).cue` (Track 2/3 symlinked from rom/).
 - Boot/QA: `CUE=$PWD/build/...cue tools/run.sh $PWD/work/qa/NAME --route work/qa/r1.txt --frames 2600 --shot-every 150`

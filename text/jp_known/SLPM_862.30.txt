@@ -1,0 +1,21 @@
+0x00323C kana/symbol lookup table for the font
+0x00332F debug printf (font not found)
+0x00333D debug printf
+0x004F4A debug printf (file errors)
+0x004F58 debug printf
+0x004F76 debug printf
+0x004F84 debug printf
+0x004FA2 debug printf
+0x004FDA debug printf
+0x005012 debug printf
+0x006B20 debug printf (CD/XA errors)
+0x006B56 debug printf
+0x006B64 debug printf
+0x006B80 debug printf
+0x006B92 debug printf
+0x006BA7 debug printf
+0x0B6B81 data, not text
+0x14012F data
+0x140143 data
+0x1404FF data
+0x140513 data

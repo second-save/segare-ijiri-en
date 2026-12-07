@@ -1,4 +1,4 @@
-# Status (2026-12-07, build 8fe5ff0fa35f 00:31)
+# Status (2026-12-07, build 5f4f4e276bae)
 
 ## Done
 - Recon: disc layout (`tools/disc.py`), LZW codec byte-exact with the original (`tools/lzw.py`), packs = TIMs
@@ -67,7 +67,17 @@
    Open, cosmetic: faint ghost strokes in the yellow cloud (rec48-p2 f2800, "Someone's talking about me"),
    tiny 荷 remnant dash under BAG.
 7. Emulator: QA runs on the shared native build ~/develop/tools/pcsx-redux (tools/redux link), -no-ui, no window.
+8. Final Japanese scan (2026-12-07, work/scan/final): every disc file and unpacked entry, build vs original
+   (jp_left --orig). Found and fixed: penguin karaoke lyrics (12 lines, EXE 0x800163E8, table 0x80119A24, drawn
+   by 0x8002C0C0, wipe 0x80048594; English at the exact Japanese lengths), Balloon Man ticker bulletin
+   0x800165C4 (sprintf at 0x8004795C -> rewritten ticker), RAN "Current ranking:" (blank number cells kept on
+   cells 8-11), memory-card title prefix 0x80015300 (full-width ＳＥＧＡＲＥ００⇒ＰＬＡＹＥＤ００：００：００⇒, digit
+   offsets 12/30/36/42 unchanged). Left on purpose: font/kana lookup tables, mini-game name-entry kana, ERROR:
+   debug printf, data noise (text/jp_known/). Everything else that hits is pixel/video/audio noise. Script:
+   no Japanese in English column, check_decoder ok. Gate: tools/jp_scan.sh. Not yet seen in-game: the karaoke
+   lyrics (scene not on the warp list) and the Balloon Man bulletin.
 
 ## Open questions
-- Save template 0x80015300 (digits written in place) and 0x80015388 kept byte layout; verify on a save.
+- Save title 0x80015300 (+ ASCII mood suffix 0x80015334..) and 0x80015388 kept byte layout; verify on a real
+  save that the BIOS card manager shows the title (ASCII suffix rendering unverified).
 - MON mini-game kana word tables (0x81a0..) are gameplay data, left Japanese.

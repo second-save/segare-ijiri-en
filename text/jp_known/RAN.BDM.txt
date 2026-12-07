@@ -1,0 +1,2 @@
+0x000148 name-entry kana table
+0x000198 name-entry kana table

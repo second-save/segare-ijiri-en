@@ -1,0 +1,3 @@
+0x000130 name-entry kana table
+0x000180 name-entry kana table
+0x00B61F data
