@@ -35,8 +35,9 @@
    147 frames lose quality (frames already full: item cards, OPEN1). Left Japanese: T26 wallpaper names (4 videos),
    T1624 neon, T0420/T0421 price tag, T0704/T0705 carved カベ, T3304 ろぼ, 3D roof/wall lettering in HS9E, T0210/T0219
    3D ハイ!, T0403 カメン, the せがれいじり logo, and short blurred/transition frames (agent reports).
-   PCSX-Redux shows MDEC glitches/stalls in the intro on the ORIGINAL disc too: FMV playback needs a check in
-   DuckStation or on hardware.
+   PCSX-Redux shows MDEC glitches/stalls in the intro on the ORIGINAL disc too. DuckStation (headless regtest,
+   tools/ds_run.py, 2026-12-07): the opening video plays clean on the English build (work/qa/ds3, new-game route
+   to "Press x to jump"). Other videos not yet checked there (no Lua warp in DuckStation; route/state only).
 3. AN2 animations (57, `tools/an2.py sheet`): frame 0 = play order, frames = 1-bit RLE (00-BF skip b+1, C0-FF
    ink b-BF), 320x240. Line-art character animations, no text seen. The essay-card doodles (みたヨ stamp, おはよう
    T02, 何 T15, つる T21) are NOT AN2 nor any TIM: drawn straight into the framebuffer, likely vector strokes.

@@ -14,6 +14,8 @@
 - Boot/QA: `CUE=$PWD/build/...cue tools/run.sh $PWD/work/qa/NAME --route work/qa/r1.txt --frames 2600 --shot-every 150`
   (headless native PCSX-Redux shared at ~/develop/tools/pcsx-redux: `ln -s ~/develop/tools/pcsx-redux tools/redux`;
   OpenBIOS; scratch memory card work/qa/card1.mcd). Full tour: `tools/debug/tour.sh OUT "1 2 3"`.
+- FMV checks: `python3 tools/ds_run.py OUT --route work/qa/ng_house.txt --frames 6000 --every 30` (headless
+  DuckStation regtest at ~/develop/tools/duckstation, plays MDEC clean where PCSX-Redux glitches; no Lua).
 - Warp to a stage: `tools/debug/warp.sh REC OUTDIR [FRAMES]` (REC 1..48 = stage menu records; first run per build
   makes the house savestate). Tour: work/qa/tour/recNN.
 - VRAM/RAM from a savestate: `.venv/bin/python tools/state_vram.py STATE PREFIX [PNG]`.
