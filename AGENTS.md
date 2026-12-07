@@ -16,6 +16,7 @@
   OpenBIOS; scratch memory card work/qa/card1.mcd). Full tour: `tools/debug/tour.sh OUT "1 2 3"`.
 - FMV checks: `python3 tools/ds_run.py OUT --route work/qa/ng_house.txt --frames 6000 --every 30` (headless
   DuckStation regtest at ~/develop/tools/duckstation, plays MDEC clean where PCSX-Redux glitches; no Lua).
+  Any video: `.venv/bin/python tools/ds_fmv.py OUT T18/T1801.STR` (or `--all`), checks replaced frames.
 - Warp to a stage: `tools/debug/warp.sh REC OUTDIR [FRAMES]` (REC 1..48 = stage menu records; first run per build
   makes the house savestate). Tour: work/qa/tour/recNN.
 - VRAM/RAM from a savestate: `.venv/bin/python tools/state_vram.py STATE PREFIX [PNG]`.

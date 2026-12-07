@@ -37,7 +37,10 @@
    3D ハイ!, T0403 カメン, the せがれいじり logo, and short blurred/transition frames (agent reports).
    PCSX-Redux shows MDEC glitches/stalls in the intro on the ORIGINAL disc too. DuckStation (headless regtest,
    tools/ds_run.py, 2026-12-07): the opening video plays clean on the English build (work/qa/ds3, new-game route
-   to "Press x to jump"). Other videos not yet checked there (no Lua warp in DuckStation; route/state only).
+   to "Press x to jump"). All 72 patched videos checked there (tools/ds_fmv.py --all, work/qa/fmvw.log): a scratch
+   disc swaps the OPEN1 record of the EXE video table (0x800E155C, 12-byte records) for the target video, so the
+   new-game route plays it at ~frame 1680; every replaced frame is found among the shots, mean error <= 14.8 (worst
+   10 eyeballed: right frame, only MDEC blockiness around text, e.g. T2303 STICK, T3803, T1503 SAAAFE).
 3. AN2 animations (57, `tools/an2.py sheet`): frame 0 = play order, frames = 1-bit RLE (00-BF skip b+1, C0-FF
    ink b-BF), 320x240. Line-art character animations, no text seen. The essay-card doodles (みたヨ stamp, おはよう
    T02, 何 T15, つる T21) are NOT AN2 nor any TIM: drawn straight into the framebuffer, likely vector strokes.
