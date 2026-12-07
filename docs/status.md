@@ -1,4 +1,4 @@
-# Status (2026-12-07, build 5f4f4e276bae)
+# Status (2026-12-07, build 1e14d7591fe4)
 
 ## Done
 - Recon: disc layout (`tools/disc.py`), LZW codec byte-exact with the original (`tools/lzw.py`), packs = TIMs
@@ -74,8 +74,13 @@
    cells 8-11), memory-card title prefix 0x80015300 (full-width ＳＥＧＡＲＥ００⇒ＰＬＡＹＥＤ００：００：００⇒, digit
    offsets 12/30/36/42 unchanged). Left on purpose: font/kana lookup tables, mini-game name-entry kana, ERROR:
    debug printf, data noise (text/jp_known/). Everything else that hits is pixel/video/audio noise. Script:
-   no Japanese in English column, check_decoder ok. Gate: tools/jp_scan.sh. Not yet seen in-game: the karaoke
-   lyrics (scene not on the warp list) and the Balloon Man bulletin.
+   no Japanese in English column, check_decoder ok. Gate: tools/jp_scan.sh. Not yet seen in-game: the Balloon
+   Man bulletin.
+   Karaoke verified in-game (work/qa/karaoke, all 3 songs): event warp
+   `WARP_ARGS="--var AT=0x800c61ba --var SONG=0..2" tools/debug/warp.sh 1 OUT 8000` (warp.lua AT = args of a
+   script 0302 event call; stops the circle mash, which quits the karaoke). Each song = 4 lines read BOTTOM-UP
+   from table 0x80119A24 (song 0 = EXE lines 12..9, ending on the "penguin kakaka" refrain). Fixed: the
+   "Quit" label (0x80150428) left stale cells ("Quitag"): 3-cell labels drawn by 0x80045F8C need 6 chars.
 
 ## Open questions
 - Save title 0x80015300 (+ ASCII mood suffix 0x80015334..) and 0x80015388 kept byte layout; verify on a real

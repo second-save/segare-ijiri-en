@@ -306,11 +306,11 @@
 8001645c	28	キミをよぶペンギンかかか	Penguin calls you, kaka!
 80016478	32	いますぐゆく空にしのこよみから	I go now, by the west calendar
 80016498	28	ただのボクのいのりをこえて	Past the prayer of just me
-800164b4	28	とおくにきいたこえのぬしは	The voice I heard afar was
+800164b4	28	とおくにきいたこえのぬしは	The voice I heard far off:
 800164d0	28	ボクのよぶペンギンかかか	The penguin I call, kaka
-800164ec	32	あしたにとぶ空スキなキミだけに	Off to tomorrow, just for you,
+800164ec	32	あしたにとぶ空スキなキミだけに	Fly to tomorrow, just for you!
 8001650c	28	ただのキミのたすけをかりて	With nothing but your help
-80016528	28	はるかにかぞえたヤシのきは	The far palms I counted...
+80016528	28	はるかにかぞえたヤシのきは	Palm trees I counted afar,
 8001656c	24	０１２３４５６７８９	
 800165c4	44	フーセンおじさんはただいま{0a}%sを浮遊中です	Balloon Man is drifting{0a}around. Area: %s
 801502d0	8	ぷー	Pfft
@@ -331,7 +331,7 @@
 8015039c	8	おんも	Outside
 801503b0	8	は～い	Okaaay
 801503f0	8	すすむ	Next  
-80150428	8	やめる	Quit
+80150428	8	やめる	Quit  
 801501dc	4	壁	the wall
 801501e0	8	外周	the outer rim
 801501e8	8	地中	underground

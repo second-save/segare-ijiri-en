@@ -18,6 +18,22 @@ local function find_menu(rec)   -- the args of "01 03 rec k sizes" in the script
 end
 local fr, warped = 0, false
 L.on_frame(function(f) fr = f end)
+-- AT=0x800c61ba: event warp instead. The first stage-menu opcode (0x0301) is run as 0x0302 (event call, handler
+-- 0x80026FFC -> dispatcher 0x800488BC) reading its event number at AT, the args of a real 0302 in the script, so
+-- the script carries on after it. 0x800c61ba = event 20, penguin karaoke; SONG=0..2 picks the song (gp+0x4ec).
+L.on_exec(0x800265E0, function()
+  if not AT or warped then return end
+  local r = PCSX.getRegisters().GPR.n
+  if r.v1 ~= 0x301 then return end
+  warped = true
+  r.v1 = 0x302
+  local p = SP - 0x80000000
+  for i = 0, 3 do mem[p + i] = bit.band(bit.rshift(AT, 8 * i), 0xFF) end
+  if SONG then mem[0x8014FF44 + 0x4ec - 0x80000000] = SONG end
+  MASH = 0   -- circle quits the karaoke: stop mashing once the event runs
+
+  L.log(string.format("warp: event %d at %08x, song %s", u16(AT), AT, tostring(SONG)))
+end)
 L.on_exec(0x80026F64, function()
   if not REC or warped then return end
   local p = SP - 0x80000000
