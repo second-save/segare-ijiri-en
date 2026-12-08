@@ -13,3 +13,14 @@
 9	2,226,28,8	3	0	3x5	アンズアメ!	CANDY!
 10	96,64,21,32	1	0	5x7	小便するな	NO{n}PEE
 10	34,247,28,8	1	3	3x5	一方通行	ONE WAY
+# Mom Quest letter quiz (script 800c8866..800c88f0): the field's 9 kana tiles spell やきにく どらやき えにっき えにっくす.
+# English words with the same letter sharing: READ MORE CANE CANDY (や=R き=E に=A く=D ど=M ら=O え=C っ=N す=Y).
+8	176,112,16,16	4	2	tile	く	D
+8	192,112,16,16	3	2	tile	に	A
+8	208,112,16,16	3	2	tile	え	C
+8	224,112,16,16	3	2	tile	ど	M
+8	240,112,16,16	3	2	tile	ら	O
+8	240,128,16,16	3	2	tile	や	R
+8	240,144,16,16	3	2	tile	き	E
+8	224,128,16,16	4	2	tile	っ	N
+8	224,144,16,16	3	2	tile	す	Y

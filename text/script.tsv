@@ -610,10 +610,10 @@
 800c8800	800c8800	code	34	「ろぼっと」{01}{01}でクイズをだすわ{01}さぁ{01}いってみなさい！	"Robot"{01}{01}Quiz time!{01}Go and{01}have a look!
 800c8822	800c8822	code	34	「おんなのこ」{01}{01}でクイズをだすわ{01}さぁ{01}いってみなさい！	"Girl"{01}{01}Quiz time!{01}Go and{01}have a look!
 800c8844	800c8844	code	34	「しょうかい」{01}{01}でクイズをだすわ{01}さぁ{01}いってみなさい！	"Intro"{01}{01}Quiz time!{01}Go and{01}have a look!
-800c8866	800c8866	code	46	しゅつだいします{01}{01}「やきにく」{01}{01}空空のもじを{01}じゅんばんに{01}空あつめなさい	Quiz time!{01}{01}"STEAK"{01}{01}Collect its{01}letters in{01}order!
-800c8894	800c8894	code	46	しゅつだいします{01}{01}「どらやき」{01}{01}空空のもじを{01}じゅんばんに{01}空あつめなさい	Quiz time!{01}{01}"PANCAKE"{01}{01}Collect its{01}letters in{01}order!
-800c88c2	800c88c2	code	46	しゅつだいします{01}{01}「えにっき」{01}{01}空空のもじを{01}じゅんばんに{01}空あつめなさい	Quiz time!{01}{01}"DIARY"{01}{01}Collect its{01}letters in{01}order!
-800c88f0	800c88f0	code	48	しゅつだいします{01}{01}「えにっくす」{01}{01}空空のもじを{01}じゅんばんに{01}空あつめなさい	Quiz time!{01}{01}"ENIX"{01}{01}Collect its{01}letters in{01}order!
+800c8866	800c8866	code	46	しゅつだいします{01}{01}「やきにく」{01}{01}空空のもじを{01}じゅんばんに{01}空あつめなさい	Quiz time!{01}{01}"READ"{01}{01}Collect its{01}letters in{01}order!
+800c8894	800c8894	code	46	しゅつだいします{01}{01}「どらやき」{01}{01}空空のもじを{01}じゅんばんに{01}空あつめなさい	Quiz time!{01}{01}"MORE"{01}{01}Collect its{01}letters in{01}order!
+800c88c2	800c88c2	code	46	しゅつだいします{01}{01}「えにっき」{01}{01}空空のもじを{01}じゅんばんに{01}空あつめなさい	Quiz time!{01}{01}"CANE"{01}{01}Collect its{01}letters in{01}order!
+800c88f0	800c88f0	code	48	しゅつだいします{01}{01}「えにっくす」{01}{01}空空のもじを{01}じゅんばんに{01}空あつめなさい	Quiz time!{01}{01}"CANDY"{01}{01}Collect its{01}letters in{01}order!
 800c8920	800c8920	code	48	「ばんこく」{01}{01}コレをいれかえて{01}できるなまえの{01}モノをみつけて{01}○ボタンおしてね	"BROAD"{01}{01}Rearrange it to{01}make a name,{01}find that thing{01}and press ○.
 800c8950	800c8950	code	46	「まんじ」{01}{01}コレをいれかえて{01}できるなまえの{01}モノをみつけて{01}○ボタンおしてね	"BOATS"{01}{01}Rearrange it to{01}make a name,{01}find that thing{01}and press ○.
 800c897e	800c897e	code	46	「けいと」{01}{01}コレをいれかえて{01}できるなまえの{01}モノをみつけて{01}○ボタンおしてね	"MERIT"{01}{01}Rearrange it to{01}make a name,{01}find that thing{01}and press ○.

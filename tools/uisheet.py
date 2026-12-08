@@ -4,7 +4,8 @@ elsewhere): redrawn by palette index with crisp pixel fonts, since they are 5-10
 Spec text/gfx/UI.tsv, one row per label:
     entry<TAB>x,y,w,h<TAB>bg<TAB>ink<TAB>font<TAB>japanese<TAB>english
   box  = area filled with index bg (the Japanese is erased), English centred in it with index ink
-  font = 3x5 (caps, digits, ¥ - ! .) or 5x7 (the caps in F57); english lines split by {n}
+  font = 3x5 (caps, digits, ¥ - ! .), 5x7 (the caps in F57), or tile (one 5x7 letter doubled, shaded);
+  english lines split by {n}
 uisheet.py preview OUT.png   before | after of every row (stand-in palette)"""
 import os, sys
 
@@ -74,9 +75,9 @@ def render(font, text):
     return [''.join(('.' if i else '') + g[y] for i, g in enumerate(gs)) for y in range(h)]
 
 
-def load_spec():
+def load_spec(path=SPEC):
     rows = []
-    for n, line in enumerate(open(SPEC, encoding='utf-8'), 1):
+    for n, line in enumerate(open(path, encoding='utf-8'), 1):
         if not line.strip() or line.startswith('#'):
             continue
         e, box, bg, ink, font, jp, en = line.rstrip('\n').split('\t')
@@ -87,12 +88,35 @@ def load_spec():
 def apply(blobs):
     """blobs: decoded SGRTIMAZ entries (bytes); returns the list with the spec rows drawn."""
     out = [bytearray(b) for b in blobs]
-    for n, e, (x, y, w, h), bg, ink, font, jp, en in load_spec():
+    rows = load_spec()
+    if os.environ.get('UI_MARK'):  # debug: extra rows (English '-' = fill only), e.g. to spot where a texture shows
+        rows += load_spec(os.environ['UI_MARK'])
+    for n, e, (x, y, w, h), bg, ink, font, jp, en in rows:
         t = out[e]
 
         def put(px, py, v):
             o = 20 + py * 128 + px // 2
             t[o] = (t[o] & 0xF0 | v) if px % 2 == 0 else (t[o] & 0x0F | v << 4)
+        if en in ('-', '#'):  # '-' fill with bg; '#' checkerboard bg/ink (debug marker)
+            for py in range(y, y + h):
+                for px in range(x, x + w):
+                    put(px, py, ink if en == '#' and (px + py) % 2 else bg)
+            continue
+        if font == 'tile':  # Mom Quest letter tiles: 5x7 doubled, body ink, highlight 1 up-left, shadow down-right
+            big = [''.join(c * 2 for c in r) for r in glyph('5x7', en) for _ in (0, 1)]
+            sh = 0 if bg == 3 else 3  # red tiles shade with 0, green ones with 3 (as the kana did)
+            for py in range(y, y + h):
+                for px in range(x, x + w):
+                    put(px, py, bg)
+            ox, oy = x + (w - 10) // 2 - 1, y + (h - 14) // 2 - 1
+            on = lambda i, j: 0 <= j < 14 and 0 <= i < 10 and big[j][i] == '#'
+            for j in range(15):
+                for i in range(11):
+                    if on(i, j):
+                        put(ox + i, oy + j, 1 if not on(i - 1, j - 1) and (not on(i - 1, j) or not on(i, j - 1)) else ink)
+                    elif on(i - 1, j - 1):
+                        put(ox + i, oy + j, sh)
+            continue
         lines = [render(font, l) for l in en.split('{n}')]
         lh = len(lines[0])
         tw, th = max(len(l[0]) for l in lines), len(lines) * lh + (len(lines) - 1)
