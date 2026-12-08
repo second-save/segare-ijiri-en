@@ -1,4 +1,4 @@
-# Status (2026-12-07, build 49b2e462d8a6)
+# Status (2026-12-07, build 1fe21934a77a)
 
 ## Done
 - Recon: disc layout (`tools/disc.py`), LZW codec byte-exact with the original (`tools/lzw.py`), packs = TIMs
@@ -92,9 +92,15 @@
    with pixel fonts by palette index (tools/uisheet.py, text/gfx/UI.tsv): DANGER, PAL, MOUNTAIN, CRAB x2, BALL,
    TAKOYAKI, ¥300, GOLDFISH, CANDY!, NO PEE, ONE WAY. Mini-game cards via gfx (text/gfx/BDGAME.tsv, TAZ = one
    LZW TIM): MONTT ちびゲーム -> MINI-GAME (logo kept), RANTT rules card -> HOW TO CLEAR / GOAL reached = CLEAR!.
-   Checked on the built disc + boot; none seen in-game yet (no warp to those scenes). Left Japanese until seen in
-   context (listed in UI.tsv header): entry 2 重( ), 万, デ/テ, リサイ.., 不足 NO; entry 3 circled ひ; entry 8 kana
-   tiles くにえどら っや すき.
+   Checked on the built disc + boot; none seen in-game yet (no warp to those scenes).
+   Mom Quest letter quiz (2026-12-08): entry 8 kana tiles くにえどら っやすき are the quiz letters (icon table
+   0x80113300 sprites 269-277, prompts script 800c8866..88f0). Redrawn as letters (uisheet font "tile") spelling
+   READ MORE CANE CANDY with the same letter sharing as やきにく どらやき えにっき えにっくす; prompts changed to match.
+   Not seen in-game (Mom Quest not warped).
+   Still Japanese: textures on 3D house trinket models (EXE model banks 0x8008399c / 0x800e38a8, GsLinkObject ids
+   bank<<12|part): bank 0 part 13 circled ひ (sheet 3), part 142 万, part 237 不足 NO; bank 1 part 22 デテ, part 23
+   重( ). A read-watch tour (tools/debug/objwatch.lua) saw parts 13 and 237 drawn as the house loads (rec23/30/31),
+   never squarely on camera. Entry 2 リサイ.. is used by no model found. Not translated: meaning needs the object.
 
 ## Open questions
 - Save title 0x80015300 (+ ASCII mood suffix 0x80015334..) and 0x80015388 kept byte layout; verify on a real

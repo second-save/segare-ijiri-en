@@ -1,6 +1,6 @@
 # UI sheet labels (SGRTIMAZ.BIN entries, 4bpp by palette index): entry, box, bg index, ink index, font, Japanese, English.
 # tools/uisheet.py; preview: .venv/bin/python tools/uisheet.py preview OUT.png. Entry 7 Mom Quest label: asciifont.patch_ui_sheet.
-# Left Japanese on purpose until seen in context: entry 2 重( ), 万, デ/テ, リサイ.., 不足 NO; entry 3 circled ひ; entry 8 kana tiles くにえどら っや すき.
+# Left Japanese (3D trinket textures, see docs/status.md item 9): entry 2 重( ), 万, デ/テ, リサイ.., 不足 NO; entry 3 circled ひ.
 3	2,66,28,28	0	1	5x7	危	DAN{n}GER
 3	70,238,24,18	0	1	5x7	友	PAL
 5	64,32,32,32	2	1	5x7	やま	MOUN-{n}TAIN
