@@ -63,6 +63,53 @@ def patch_texture(tim):
     return bytes(t)
 
 
+# ママクエチュウ ("Mom Quest in progress") status label in the UI sheet (SGRTIMAZ.BIN entry 7, 4bpp in a 16-bit TIM
+# at VRAM 704,256): box x136-247 y208-223, fill index 1 (green), text/border index 2 (blue). Blocky 7x10 caps with
+# 2-px strokes like the original katakana.
+MQ_GLYPHS = {
+    'M': ['##...##', '###.###', '#######', '##.#.##', '##.#.##', '##...##', '##...##', '##...##', '##...##', '##...##'],
+    'O': ['.#####.', '#######', '##...##', '##...##', '##...##', '##...##', '##...##', '##...##', '#######', '.#####.'],
+    'Q': ['.#####.', '#######', '##...##', '##...##', '##...##', '##...##', '##.#.##', '##..##.', '######.', '.###.##'],
+    'U': ['##...##'] * 8 + ['#######', '.#####.'],
+    'E': ['#######', '#######', '##.....', '##.....', '######.', '######.', '##.....', '##.....', '#######', '#######'],
+    'S': ['.######', '#######', '##.....', '##.....', '######.', '.######', '.....##', '.....##', '#######', '######.'],
+    'T': ['#######', '#######'] + ['..###..'] * 8,
+    'N': ['##...##', '##...##', '###..##', '####.##', '##.####', '##..###', '##...##', '##...##', '##...##', '##...##'],
+    ' ': ['...'] * 10,
+}
+
+
+def mq_label(text='MOM QUEST ON'):
+    """-> rows of 0/1 (1 = ink), letters 2 px apart."""
+    rows = [''] * 10
+    for i, ch in enumerate(text):
+        g = MQ_GLYPHS[ch]
+        rows = [r + ('..' if i else '') + g[y] for y, r in enumerate(rows)]
+    return rows
+
+
+def patch_ui_sheet(tim):
+    """tim: bytes of SGRTIMAZ entry 7. Replaces the Mom Quest label text."""
+    t = bytearray(tim)
+    base, stride = 20, 128
+
+    def put(x, y, v):
+        o = base + y * stride + x // 2
+        t[o] = (t[o] & 0xF0 | v) if x % 2 == 0 else (t[o] & 0x0F | v << 4)
+    rows = mq_label()
+    w = len(rows[0])
+    assert w <= 106, w
+    for y in range(211, 221):  # clear the katakana (interior is x137-246)
+        for x in range(139, 246):
+            put(x, y, 1)
+    x0 = 137 + (110 - w) // 2
+    for y, r in enumerate(rows):
+        for x, c in enumerate(r):
+            if c == '#':
+                put(x0 + x, 211 + y, 2)
+    return bytes(t)
+
+
 if __name__ == '__main__':
     g = load_bdf()
     for ch in 'Ag,':

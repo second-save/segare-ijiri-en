@@ -478,6 +478,7 @@ def patch_font(disc_files):
     ents = pack.entries(d)
     blobs = [lzw.decode(d[a:b])[0] for a, b in ents]
     blobs[1] = asciifont.patch_texture(blobs[1])
+    blobs[7] = asciifont.patch_ui_sheet(blobs[7])
     return rebuild_pack([lzw.encode(b) for b in blobs], len(d))
 
 

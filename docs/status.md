@@ -1,4 +1,4 @@
-# Status (2026-12-07, build 1e14d7591fe4)
+# Status (2026-12-07, build 514d61552e32)
 
 ## Done
 - Recon: disc layout (`tools/disc.py`), LZW codec byte-exact with the original (`tools/lzw.py`), packs = TIMs
@@ -85,6 +85,11 @@
    script 0302 event call; stops the circle mash, which quits the karaoke). Each song = 4 lines read BOTTOM-UP
    from table 0x80119A24 (song 0 = EXE lines 12..9, ending on the "penguin kakaka" refrain). Fixed: the
    "Quit" label (0x80150428) left stale cells ("Quitag"): 3-cell labels drawn by 0x80045F8C need 6 chars.
+9. User playtest (2026-12-08, IMG_5741): Mom Quest status label ママクエチュウ -> MOM QUEST ON. It sits in the UI
+   sheet SGRTIMAZ.BIN entry 7 (4bpp texture inside a 16-bit TIM, VRAM 704,256; box x136-247 y208-223), which
+   every TIM scan missed because they decoded it as 16-bit (asciifont.patch_ui_sheet; verified in house VRAM).
+   Still Japanese, not in any spec: BDGAME MONTT.TAZ (ちびゲーム せがれっと2 title) and RANTT.TAZ
+   (クリアホウホウ / ゴールまでいけばクリア rules card): LZW TIMs, never scanned as pictures.
 
 ## Open questions
 - Save title 0x80015300 (+ ASCII mood suffix 0x80015334..) and 0x80015388 kept byte layout; verify on a real
