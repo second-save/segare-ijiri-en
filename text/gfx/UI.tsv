@@ -1,0 +1,15 @@
+# UI sheet labels (SGRTIMAZ.BIN entries, 4bpp by palette index): entry, box, bg index, ink index, font, Japanese, English.
+# tools/uisheet.py; preview: .venv/bin/python tools/uisheet.py preview OUT.png. Entry 7 Mom Quest label: asciifont.patch_ui_sheet.
+# Left Japanese on purpose until seen in context: entry 2 重( ), 万, デ/テ, リサイ.., 不足 NO; entry 3 circled ひ; entry 8 kana tiles くにえどら っや すき.
+3	2,66,28,28	0	1	5x7	危	DAN{n}GER
+3	70,238,24,18	0	1	5x7	友	PAL
+5	64,32,32,32	2	1	5x7	やま	MOUN-{n}TAIN
+5	137,182,16,5	1	0	3x5	カニ	CRAB
+5	105,184,19,6	1	2	3x5	カニ	CRAB
+9	126,96,35,13	6	0	5x7	ボール	BALL
+9	224,128,32,11	1	0	3x5	タコヤキ	TAKOYAKI
+9	227,154,25,5	1	0	3x5	300エン	¥300
+9	3,163,47,9	3	2	5x7	キンギョスクイ	GOLDFISH
+9	2,226,28,8	3	0	3x5	アンズアメ!	CANDY!
+10	96,64,21,32	1	0	5x7	小便するな	NO{n}PEE
+10	34,247,28,8	1	3	3x5	一方通行	ONE WAY

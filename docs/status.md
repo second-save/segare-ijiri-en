@@ -1,4 +1,4 @@
-# Status (2026-12-07, build 514d61552e32)
+# Status (2026-12-07, build 49b2e462d8a6)
 
 ## Done
 - Recon: disc layout (`tools/disc.py`), LZW codec byte-exact with the original (`tools/lzw.py`), packs = TIMs
@@ -88,8 +88,13 @@
 9. User playtest (2026-12-08, IMG_5741): Mom Quest status label ママクエチュウ -> MOM QUEST ON. It sits in the UI
    sheet SGRTIMAZ.BIN entry 7 (4bpp texture inside a 16-bit TIM, VRAM 704,256; box x136-247 y208-223), which
    every TIM scan missed because they decoded it as 16-bit (asciifont.patch_ui_sheet; verified in house VRAM).
-   Still Japanese, not in any spec: BDGAME MONTT.TAZ (ちびゲーム せがれっと2 title) and RANTT.TAZ
-   (クリアホウホウ / ゴールまでいけばクリア rules card): LZW TIMs, never scanned as pictures.
+   UI-sheet pass (2026-12-08): every SGRTIMAZ entry viewed as 4bpp (entry 6 = palette data). Small labels redrawn
+   with pixel fonts by palette index (tools/uisheet.py, text/gfx/UI.tsv): DANGER, PAL, MOUNTAIN, CRAB x2, BALL,
+   TAKOYAKI, ¥300, GOLDFISH, CANDY!, NO PEE, ONE WAY. Mini-game cards via gfx (text/gfx/BDGAME.tsv, TAZ = one
+   LZW TIM): MONTT ちびゲーム -> MINI-GAME (logo kept), RANTT rules card -> HOW TO CLEAR / GOAL reached = CLEAR!.
+   Checked on the built disc + boot; none seen in-game yet (no warp to those scenes). Left Japanese until seen in
+   context (listed in UI.tsv header): entry 2 重( ), 万, デ/テ, リサイ.., 不足 NO; entry 3 circled ひ; entry 8 kana
+   tiles くにえどら っや すき.
 
 ## Open questions
 - Save title 0x80015300 (+ ASCII mood suffix 0x80015334..) and 0x80015388 kept byte layout; verify on a real

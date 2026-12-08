@@ -3,7 +3,7 @@ back into a copy of the original raw track (same sectors, EDC/ECC redone).
 Usage: build.py [--marker] [--no-gfx] [OUT_BIN]   (--no-gfx: skip the image redraws, for quick text tests)   (default build/Segare Ijiri (English) (Track 1).bin)"""
 import glob, hashlib, json, os, shutil, struct, sys
 sys.path.insert(0, os.path.dirname(__file__))
-import cdsector, lzw, pack, mips, asciifont, gfx, doodle
+import cdsector, lzw, pack, mips, asciifont, gfx, doodle, uisheet
 from disc import Disc, RAW
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -479,6 +479,7 @@ def patch_font(disc_files):
     blobs = [lzw.decode(d[a:b])[0] for a, b in ents]
     blobs[1] = asciifont.patch_texture(blobs[1])
     blobs[7] = asciifont.patch_ui_sheet(blobs[7])
+    blobs = uisheet.apply(blobs)  # small labels: text/gfx/UI.tsv
     return rebuild_pack([lzw.encode(b) for b in blobs], len(d))
 
 
@@ -636,7 +637,7 @@ def patch_graphics(disc):
     out, errors = {}, []
     for tsv in sorted(glob.glob(os.path.join(ROOT, 'text', 'gfx', '*.tsv'))):
         d = os.path.splitext(os.path.basename(tsv))[0]
-        if d == 'EXE':  # doodles compressed in the EXE: doodle.exe_patch
+        if d in ('EXE', 'UI'):  # EXE: doodle.exe_patch; UI: SGRTIMAZ labels, uisheet.apply in patch_font
             continue
         by_pack = {}
         for image in gfx.load_spec(d):
@@ -645,7 +646,7 @@ def patch_graphics(disc):
         for p, images in sorted(by_pack.items()):
             name = f'{d}/{p}'
             src = disc.read_file(name)
-            whole = p.startswith('TOD') and p.endswith('.AZ')  # TODxxF.AZ: one LZW stream, not a pack
+            whole = p.endswith('.TAZ') or p.startswith('TOD') and p.endswith('.AZ')  # one LZW stream, not a pack
             comp = [src] if whole else [src[a:b] for a, b in pack.entries(src)]
             changed = False
             for image in images:

@@ -1,0 +1,9 @@
+# BDGAME mini-game pictures (TAZ = one LZW TIM; work/unpacked/BDGAME/<name>.TAZ/000.bin). The せがれっと2 logo stays (logo rule).
+MONTT.TAZ/000	71,9,40,9	683010	ちびゲーム	MINI-GAME	valign=c size=8 pad=1 outline=none tol=40 to=62,8,56,10
+MON.TAZ/000	none
+MON2.TAZ/000	none
+RAN.TAZ/000	none
+RANTT.TAZ/000	9,9,58,9	F8E060	クリアホウホウ	HOW TO CLEAR	valign=c size=8 pad=1
+RANTT.TAZ/000	15,35,47,19	C85050	ゴール	GOAL	valign=c size=15
+RANTT.TAZ/000	60,34,80,20	C8C8C8	までいけば	reached	valign=c size=15 tol=90
+RANTT.TAZ/000	99,53,47,17	C8C8C8	クリア	= CLEAR!	valign=c size=15 tol=90 pad=1 to=90,53,57,17
