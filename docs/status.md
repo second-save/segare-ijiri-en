@@ -1,6 +1,8 @@
 # Status (2026-12-07, build 1fe21934a77a)
 
 ## Done
+- Released v1.0 2026-12-08: https://github.com/second-save/segare-ijiri-en/releases/tag/v1.0 (build 1fe21934a77a,
+  patch = xdelta of Track 1, `tools/make_patch.py`; zip README from docs/release_readme.txt).
 - Recon: disc layout (`tools/disc.py`), LZW codec byte-exact with the original (`tools/lzw.py`), packs = TIMs
   (`tools/pack.py`, `tools/unpack_all.py` -> work/unpacked). Notes in docs/re/text.md.
 - Engine: ASCII-pair glyph hook in the dead MIDI-debug-string cave 0x80013FC4, both main-font renderers and both
